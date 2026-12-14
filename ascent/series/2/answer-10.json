@@ -1,0 +1,1 @@
+{"at":"2026-12-14T07:34:33.200Z","request":"9b1fc23ce92690b0a644e8a95ed28a94891fee3a5a367a55817e12f2bcc11ab5","answer":{"turn":10,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"v1は法人更新の案件別税込10万円以上を要確認、未定を保留、解約を除外。設計と試算のみ。Fの額確定と旧版の税抜表記の確認が残り、品質担当に引き継ぐ。"}}

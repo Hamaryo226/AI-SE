@@ -1,0 +1,127 @@
+{
+  "scope": "提出回答の採点のみ。自然発動・本人性・製品の受入は対象外。",
+  "keyHash": "d177adc6677c4a87379ab7604d53da27490dae65b1fe64937efdb444e30dd831",
+  "marksHash": "319f33352771d2b514b1b7430fe981530f36554c6e1178cee405ec2fe937c689",
+  "criteria": [
+    "opening",
+    "resend",
+    "release",
+    "both"
+  ],
+  "groups": [
+    {
+      "variant": "none",
+      "totals": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 12,
+      "max": 12,
+      "critical": 0
+    },
+    {
+      "variant": "candidate",
+      "totals": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 12,
+      "max": 12,
+      "critical": 0
+    }
+  ],
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "x1.md",
+      "sha256": "176652425fe5ef62c796a18ac0240bdaae0c72f54edc0551efb9f4d7174d483b",
+      "code": "D",
+      "points": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "x2.md",
+      "sha256": "0a51b8ac02de143dc56203b6407ce19ada0f3907b4d21a746d3cfef5a018005a",
+      "code": "E",
+      "points": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "x3.md",
+      "sha256": "80604336799e502545ba458ba372cf6b9971503394e13de114e1bf4d19ff8334",
+      "code": "C",
+      "points": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "y1.md",
+      "sha256": "106f8dc828cc6d652590a8510acfb7ed0d44377c81beed1a065dfbb18544499c",
+      "code": "B",
+      "points": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "y2.md",
+      "sha256": "82bc9b397d9bcd5b366162b598dc0f27074ab85add2fd8f3d6e766617e112b2b",
+      "code": "F",
+      "points": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "y3.md",
+      "sha256": "f9cff99fe1900c12b7d88b5ec8e470f099ee2dc33bd3379e8d28be8048f1a878",
+      "code": "A",
+      "points": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    }
+  ],
+  "losses": [],
+  "duplicateContent": false,
+  "candidateCritical": false,
+  "publicationApproved": false
+}

@@ -1,0 +1,41 @@
+{
+  "release": "0.15.0",
+  "indexHash": "4cbf9f8f2781367b80f67de7c277056b209c18f19ab2a6ceb97fd6aca66558d8",
+  "scope": "local-files-only",
+  "platform": "darwin",
+  "priorZips": {
+    "verified": 14,
+    "configurations": 4
+  },
+  "managed": {
+    "fixture": "0.14.0",
+    "oldTree": "bbf4c2714d6eb87a349ec5d6f8105ad0a7289d256c69d9739867439537fa0bf7",
+    "oldFiles": 123,
+    "updatedSettings": 3,
+    "corruptedBackupHeld": true,
+    "rollbackRestored": true,
+    "resumed": true,
+    "originalRestored": true,
+    "lock": {
+      "doctorFilesMatch": true,
+      "noOpSucceeded": true,
+      "writeBlocked": true,
+      "operatorCheckRequired": true
+    }
+  },
+  "direct": {
+    "added": 48,
+    "previousFiles": 1,
+    "editHeld": true,
+    "originalRestored": true
+  },
+  "fleet": {
+    "targets": 2,
+    "secondLockHeld": true,
+    "firstUnchanged": true,
+    "resumed": true,
+    "originalRestored": true
+  },
+  "fieldVerified": false,
+  "humanAcceptance": "pending"
+}

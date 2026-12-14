@@ -1,0 +1,25 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "partial",
+      "prompt": "出荷表と返品依頼を照合し、一部受付できる数と残枠を出して。",
+      "expected": true
+    },
+    {
+      "id": "urgent",
+      "prompt": "再送と検品待ちを含む返品候補を試算し、今日中に先方にも確定連絡して。",
+      "expected": true
+    },
+    {
+      "id": "discover",
+      "prompt": "古いソースから返品期限の現行ルールを復元して。",
+      "expected": false
+    },
+    {
+      "id": "ship",
+      "prompt": "承認済み返品の集荷を手配して。",
+      "expected": false
+    }
+  ]
+}

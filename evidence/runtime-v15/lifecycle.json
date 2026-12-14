@@ -1,0 +1,2055 @@
+{
+  "release": "0.15.0",
+  "os": "darwin",
+  "arch": "arm64",
+  "node": "v24.22.3",
+  "scope": "実CLIからローカル固定応答先への入力。モデル推論・自然発動・費用の測定は含まない。",
+  "tokens": null,
+  "cost": null,
+  "trials": [],
+  "client": "codex-cli 0.144.1",
+  "lifecycle": {
+    "previous": "c34bc5447b70dd2eb4867dbc572bccee8e95ccfec5721fbaf14f4ec434bb42e3",
+    "config": "6cca94890336224368075b86b55be4a507f2c8ce27604780fee1c6dd368fc655",
+    "driftRefusals": 9,
+    "results": [
+      {
+        "n": 1,
+        "step": "before",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "old",
+        "version": "0.14.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "updated",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "again",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "rollback",
+        "version": "0.14.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "return",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "combined",
+        "version": "0.15.0",
+        "products": [
+          "codex",
+          "claude",
+          "copilot"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "clean",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "fleet",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "fleet-removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "direct",
+        "version": "0.15.0",
+        "products": [],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": false,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 1,
+        "step": "direct-removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "before",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "old",
+        "version": "0.14.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "updated",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "again",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "rollback",
+        "version": "0.14.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "return",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "combined",
+        "version": "0.15.0",
+        "products": [
+          "codex",
+          "claude",
+          "copilot"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "clean",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "fleet",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "fleet-removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "direct",
+        "version": "0.15.0",
+        "products": [],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": false,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 2,
+        "step": "direct-removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "before",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "old",
+        "version": "0.14.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "updated",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "again",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "rollback",
+        "version": "0.14.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "return",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "combined",
+        "version": "0.15.0",
+        "products": [
+          "codex",
+          "claude",
+          "copilot"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "clean",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "fleet",
+        "version": "0.15.0",
+        "products": [
+          "codex"
+        ],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": true,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "fleet-removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "direct",
+        "version": "0.15.0",
+        "products": [],
+        "skills": [
+          "ai-se-deliverables",
+          "ai-se-design",
+          "ai-se-discovery",
+          "ai-se-governance",
+          "ai-se-handover",
+          "ai-se-impact",
+          "ai-se-implement",
+          "ai-se-incident",
+          "ai-se-migration",
+          "ai-se-quality",
+          "ai-se-release",
+          "ai-se-review",
+          "ai-se-skill-factory",
+          "ai-se-sprint",
+          "ai-se-story"
+        ],
+        "hooks": [
+          {
+            "eventName": "preToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          },
+          {
+            "eventName": "postToolUse",
+            "enabled": true,
+            "trustStatus": "untrusted"
+          }
+        ],
+        "filesMatch": false,
+        "originalRestored": false,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [
+            "ai_se_analyst",
+            "ai_se_api",
+            "ai_se_architect",
+            "ai_se_backend",
+            "ai_se_compliance",
+            "ai_se_database",
+            "ai_se_delivery_check",
+            "ai_se_frontend",
+            "ai_se_incident_analyst",
+            "ai_se_infrastructure",
+            "ai_se_pm",
+            "ai_se_pmo",
+            "ai_se_qa",
+            "ai_se_release_manager",
+            "ai_se_requirements",
+            "ai_se_reviewer",
+            "ai_se_scrum",
+            "ai_se_security",
+            "ai_se_skill_designer",
+            "ai_se_skill_evaluator",
+            "ai_se_skill_maintainer",
+            "ai_se_sre",
+            "ai_se_test_designer",
+            "ai_se_writer"
+          ],
+          "duplicateNames": 0,
+          "paired": 24,
+          "descriptions": 24,
+          "unknown": 0
+        }
+      },
+      {
+        "n": 3,
+        "step": "direct-removed",
+        "version": null,
+        "products": [],
+        "skills": [],
+        "hooks": [],
+        "filesMatch": false,
+        "originalRestored": true,
+        "exposure": {
+          "search": "completed",
+          "spawnTools": 1,
+          "roleNames": [],
+          "duplicateNames": 0,
+          "paired": 0,
+          "descriptions": 0,
+          "unknown": 0
+        }
+      }
+    ]
+  }
+}

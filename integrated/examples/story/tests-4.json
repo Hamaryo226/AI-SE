@@ -1,0 +1,30 @@
+{
+  "revision": "29586ab618a2b7464e1e7f4e181412605bf4f9a8308730fca6335cc8ef1168f8",
+  "results": [
+    {
+      "test": "TC-01",
+      "observed": "000000001234",
+      "outcome": "passed"
+    },
+    {
+      "test": "TC-02",
+      "observed": "000012340000",
+      "outcome": "passed"
+    },
+    {
+      "test": "TC-03",
+      "observed": "要確認",
+      "outcome": "passed"
+    },
+    {
+      "test": "TC-04",
+      "observed": "000000001234",
+      "outcome": "failed"
+    },
+    {
+      "test": "TC-05",
+      "observed": null,
+      "outcome": "pending"
+    }
+  ]
+}

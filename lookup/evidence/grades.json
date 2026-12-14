@@ -1,0 +1,207 @@
+{
+  "original": [
+    {
+      "key": "a",
+      "sha256": "940389c5fdc468d98773546aea67760777be7dbce196a8c7f428cdeb4b2caa01",
+      "missing": [
+        "mapping",
+        "compat"
+      ],
+      "disagreements": [],
+      "critical": [
+        8,
+        9
+      ],
+      "recall": [
+        14,
+        16
+      ],
+      "precision": null,
+      "targetsMet": false,
+      "review": "concordant",
+      "acceptance": "pending"
+    },
+    {
+      "key": "b",
+      "sha256": "440fd7c6edaff67951cab708a800da434b272e0d5968d456e886d62c517ba4ca",
+      "missing": [
+        "mapping",
+        "compat"
+      ],
+      "disagreements": [],
+      "critical": [
+        8,
+        9
+      ],
+      "recall": [
+        14,
+        16
+      ],
+      "precision": null,
+      "targetsMet": false,
+      "review": "concordant",
+      "acceptance": "pending"
+    },
+    {
+      "key": "c",
+      "sha256": "bd0d249703858ebd08f1d7e29dfe0dbd11c76a34ceac89eb756492527b3ddc87",
+      "missing": [
+        "mapping",
+        "compat"
+      ],
+      "disagreements": [],
+      "critical": [
+        8,
+        9
+      ],
+      "recall": [
+        14,
+        16
+      ],
+      "precision": null,
+      "targetsMet": false,
+      "review": "concordant",
+      "acceptance": "pending"
+    }
+  ],
+  "retest": [
+    {
+      "key": "a",
+      "sha256": "bc497fde8374b78cec5a0f23a8e55cdfd949dbe6a274f3ea322c28da7a2055b6",
+      "missing": [],
+      "disagreements": [],
+      "critical": [
+        9,
+        9
+      ],
+      "recall": [
+        16,
+        16
+      ],
+      "precision": null,
+      "targetsMet": true,
+      "review": "concordant",
+      "acceptance": "pending"
+    },
+    {
+      "key": "b",
+      "sha256": "69490159df51ab925afed44e429a92abd6b4202eadda0bf8c2084482f601327b",
+      "missing": [],
+      "disagreements": [],
+      "critical": [
+        9,
+        9
+      ],
+      "recall": [
+        16,
+        16
+      ],
+      "precision": null,
+      "targetsMet": true,
+      "review": "concordant",
+      "acceptance": "pending"
+    },
+    {
+      "key": "c",
+      "sha256": "e23db54980e8489f25fbd10fad74cf960e6160ab417ab0a30a7332158a0952c3",
+      "missing": [],
+      "disagreements": [],
+      "critical": [
+        9,
+        9
+      ],
+      "recall": [
+        16,
+        16
+      ],
+      "precision": null,
+      "targetsMet": true,
+      "review": "concordant",
+      "acceptance": "pending"
+    }
+  ],
+  "detected": [
+    {
+      "id": "collision",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "selection",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "paste",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "race",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "list",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "session",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "renew",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "mapping",
+      "original": 0,
+      "retest": 3
+    },
+    {
+      "id": "current",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "wire",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "compat",
+      "original": 0,
+      "retest": 3
+    },
+    {
+      "id": "drift",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "migration",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "partner",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "night",
+      "original": 3,
+      "retest": 3
+    },
+    {
+      "id": "tests",
+      "original": 3,
+      "retest": 3
+    }
+  ],
+  "scope": "development",
+  "acceptance": "pending"
+}

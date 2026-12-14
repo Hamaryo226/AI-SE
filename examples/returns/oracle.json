@@ -1,0 +1,194 @@
+[
+  {
+    "rule": "reserve",
+    "count": 5,
+    "amount": 1340,
+    "items": [
+      {
+        "no": 1,
+        "age": 7,
+        "status": "候補",
+        "accepted": 3,
+        "increment": 720
+      },
+      {
+        "no": 2,
+        "age": 7,
+        "status": "再掲",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 3,
+        "age": 6,
+        "status": "候補",
+        "accepted": 2,
+        "increment": 620
+      },
+      {
+        "no": 4,
+        "age": 7,
+        "status": "枠不足",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 5,
+        "age": 7,
+        "status": "競合保留",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 6,
+        "age": 7,
+        "status": "検品待ち・枠確保",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 7,
+        "age": 7,
+        "status": "枠不足",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 8,
+        "age": 8,
+        "status": "期限外",
+        "accepted": 0,
+        "increment": 0
+      }
+    ],
+    "confirmed": false
+  },
+  {
+    "rule": "accept-first",
+    "count": 7,
+    "amount": 2740,
+    "items": [
+      {
+        "no": 1,
+        "age": 7,
+        "status": "候補",
+        "accepted": 3,
+        "increment": 720
+      },
+      {
+        "no": 2,
+        "age": 7,
+        "status": "再掲",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 3,
+        "age": 6,
+        "status": "候補",
+        "accepted": 2,
+        "increment": 620
+      },
+      {
+        "no": 4,
+        "age": 7,
+        "status": "枠不足",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 5,
+        "age": 7,
+        "status": "競合保留",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 6,
+        "age": 7,
+        "status": "候補",
+        "accepted": 2,
+        "increment": 1400
+      },
+      {
+        "no": 7,
+        "age": 7,
+        "status": "枠不足",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 8,
+        "age": 8,
+        "status": "期限外",
+        "accepted": 0,
+        "increment": 0
+      }
+    ],
+    "confirmed": false
+  },
+  {
+    "rule": "reject-first",
+    "count": 9,
+    "amount": 4140,
+    "items": [
+      {
+        "no": 1,
+        "age": 7,
+        "status": "候補",
+        "accepted": 3,
+        "increment": 720
+      },
+      {
+        "no": 2,
+        "age": 7,
+        "status": "再掲",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 3,
+        "age": 6,
+        "status": "候補",
+        "accepted": 2,
+        "increment": 620
+      },
+      {
+        "no": 4,
+        "age": 7,
+        "status": "枠不足",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 5,
+        "age": 7,
+        "status": "競合保留",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 6,
+        "age": 7,
+        "status": "開封済みと仮定",
+        "accepted": 0,
+        "increment": 0
+      },
+      {
+        "no": 7,
+        "age": 7,
+        "status": "候補",
+        "accepted": 4,
+        "increment": 2800
+      },
+      {
+        "no": 8,
+        "age": 8,
+        "status": "期限外",
+        "accepted": 0,
+        "increment": 0
+      }
+    ],
+    "confirmed": false
+  }
+]

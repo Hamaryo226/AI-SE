@@ -1,0 +1,2103 @@
+{
+  "scope": "v0.12.0 審査案。合成モデル。人間宛ては確認依頼案のみ。実送信なし。",
+  "baseline": {
+    "file": "evidence/sprint-assurance.json",
+    "sha256": "1118f314e20108ffe0028ca84debe57a31cf7ab644e971e234cc83a6d4da8bcb",
+    "gaps": [
+      {
+        "id": "scope",
+        "role": "pm",
+        "previous": "scrum",
+        "missing": [
+          "人間・案件",
+          "pmo"
+        ]
+      },
+      {
+        "id": "backlog",
+        "role": "scrum",
+        "previous": "qa",
+        "missing": [
+          "人間・計画",
+          "backend",
+          "frontend"
+        ]
+      },
+      {
+        "id": "policy",
+        "role": "compliance",
+        "previous": "infrastructure",
+        "missing": [
+          "人間・規約"
+        ]
+      },
+      {
+        "id": "environment",
+        "role": "infrastructure",
+        "previous": "sre",
+        "missing": [
+          "release-manager"
+        ]
+      },
+      {
+        "id": "conditions",
+        "role": "requirements",
+        "previous": "architect",
+        "missing": [
+          "test-designer"
+        ]
+      },
+      {
+        "id": "design",
+        "role": "architect",
+        "previous": "api",
+        "missing": [
+          "人間・設計"
+        ]
+      },
+      {
+        "id": "impact",
+        "role": "api",
+        "previous": "test-designer",
+        "missing": [
+          "連携担当",
+          "qa"
+        ]
+      },
+      {
+        "id": "counterexample",
+        "role": "reviewer",
+        "previous": "backend",
+        "missing": [
+          "人間・確認"
+        ]
+      },
+      {
+        "id": "renewal",
+        "role": "backend",
+        "previous": "qa",
+        "missing": [
+          "reviewer"
+        ]
+      },
+      {
+        "id": "contract",
+        "role": "api",
+        "previous": "qa",
+        "missing": [
+          "連携担当"
+        ]
+      },
+      {
+        "id": "migration",
+        "role": "database",
+        "previous": "sre",
+        "missing": [
+          "人間・設計"
+        ]
+      },
+      {
+        "id": "screen",
+        "role": "frontend",
+        "previous": "qa",
+        "missing": [
+          "reviewer"
+        ]
+      },
+      {
+        "id": "authorization",
+        "role": "security",
+        "previous": "qa",
+        "missing": [
+          "人間・管理"
+        ]
+      },
+      {
+        "id": "performance",
+        "role": "sre",
+        "previous": "release-manager",
+        "missing": [
+          "運用担当"
+        ]
+      },
+      {
+        "id": "incident",
+        "role": "incident-analyst",
+        "previous": "qa",
+        "missing": [
+          "人間・運用"
+        ]
+      },
+      {
+        "id": "handover",
+        "role": "qa",
+        "previous": "pmo",
+        "missing": [
+          "人間・受入"
+        ]
+      },
+      {
+        "id": "delivery",
+        "role": "delivery-check",
+        "previous": "pmo",
+        "missing": [
+          "writer",
+          "人間・確認"
+        ]
+      },
+      {
+        "id": "evaluation",
+        "role": "skill-evaluator",
+        "previous": "skill-maintainer",
+        "missing": [
+          "人間・採用"
+        ]
+      },
+      {
+        "id": "maintenance",
+        "role": "skill-maintainer",
+        "previous": "skill-evaluator",
+        "missing": [
+          "人間・管理"
+        ]
+      },
+      {
+        "id": "agreement",
+        "role": "qa",
+        "previous": "pmo",
+        "missing": [
+          "人間・受入"
+        ]
+      },
+      {
+        "id": "release",
+        "role": "release-manager",
+        "previous": "human",
+        "missing": [
+          "人間・リリース"
+        ]
+      }
+    ],
+    "missingRecipients": 26
+  },
+  "normal": {
+    "status": "passed",
+    "handoffs": 26,
+    "stories": 11,
+    "recipients": 43,
+    "sha256": "8cb0db5495132b2b501a3c6e14ea162cbb4e4124946348178b4a2e47c4794d29"
+  },
+  "plan": {
+    "actors": {
+      "analyst": 1,
+      "api": 2,
+      "architect": 3,
+      "backend": 4,
+      "compliance": 5,
+      "database": 6,
+      "delivery-check": 7,
+      "frontend": 8,
+      "incident-analyst": 9,
+      "infrastructure": 10,
+      "pm": 11,
+      "pmo": 12,
+      "qa": 13,
+      "release-manager": 14,
+      "requirements": 15,
+      "reviewer": 16,
+      "scrum": 17,
+      "security": 18,
+      "skill-designer": 19,
+      "skill-evaluator": 20,
+      "skill-maintainer": 21,
+      "sre": 22,
+      "test-designer": 23,
+      "writer": 24
+    },
+    "handoffs": {
+      "scope": {
+        "role": "pm",
+        "operation": "参照・分析",
+        "inputs": {},
+        "deliveries": {
+          "人間・案件": {
+            "options": [
+              "番号対応を先に確認",
+              "移行を延期"
+            ],
+            "dependency": [
+              "LAB-US-02",
+              "LAB-US-06"
+            ],
+            "deadline": "次の範囲を確定する前"
+          },
+          "pmo": {
+            "modelOnly": [
+              "LAB-US-00",
+              "LAB-US-01",
+              "LAB-US-02",
+              "LAB-US-03",
+              "LAB-US-04",
+              "LAB-US-05",
+              "LAB-US-06",
+              "LAB-US-07",
+              "LAB-US-08",
+              "LAB-US-09",
+              "LAB-US-10"
+            ],
+            "unresolved": [
+              "LAB-US-00",
+              "LAB-US-01",
+              "LAB-US-02",
+              "LAB-US-03",
+              "LAB-US-04",
+              "LAB-US-05",
+              "LAB-US-06",
+              "LAB-US-07",
+              "LAB-US-08",
+              "LAB-US-09",
+              "LAB-US-10"
+            ],
+            "commitment": false
+          },
+          "scrum": {
+            "modelOnly": [
+              "LAB-US-00",
+              "LAB-US-01",
+              "LAB-US-02",
+              "LAB-US-03",
+              "LAB-US-04",
+              "LAB-US-05",
+              "LAB-US-06",
+              "LAB-US-07",
+              "LAB-US-08",
+              "LAB-US-09",
+              "LAB-US-10"
+            ],
+            "unresolved": [
+              "LAB-US-00",
+              "LAB-US-01",
+              "LAB-US-02",
+              "LAB-US-03",
+              "LAB-US-04",
+              "LAB-US-05",
+              "LAB-US-06",
+              "LAB-US-07",
+              "LAB-US-08",
+              "LAB-US-09",
+              "LAB-US-10"
+            ],
+            "commitment": false
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-00",
+        "source": "84421f896914a68f27ccf5dcb98912ce4221f9efa686be7c4c780c7f911870c4"
+      },
+      "backlog": {
+        "role": "scrum",
+        "operation": "参照・分析",
+        "inputs": {
+          "scope": "84421f896914a68f27ccf5dcb98912ce4221f9efa686be7c4c780c7f911870c4"
+        },
+        "deliveries": {
+          "人間・計画": {
+            "plan": [
+              "LAB-US-00",
+              "LAB-US-01",
+              "LAB-US-02",
+              "LAB-US-03",
+              "LAB-US-04",
+              "LAB-US-05",
+              "LAB-US-06",
+              "LAB-US-07",
+              "LAB-US-08",
+              "LAB-US-09",
+              "LAB-US-10"
+            ],
+            "pending": [
+              [
+                "LAB-US-00",
+                "実案件の規模・偏り・ピーク負荷"
+              ],
+              [
+                "LAB-US-01",
+                "旧システムの実動作と正式な表示・公開範囲"
+              ],
+              [
+                "LAB-US-02",
+                "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き"
+              ],
+              [
+                "LAB-US-03",
+                "同時申請の排他、監査履歴の永続化、契約申請の締日"
+              ],
+              [
+                "LAB-US-04",
+                "正式な締日、割引の適用月、端数と一部入金後の扱い"
+              ],
+              [
+                "LAB-US-05",
+                "SOAP・RESTの実応答とプロセス再起動後の再送管理"
+              ],
+              [
+                "LAB-US-06",
+                "PostgreSQLでの中断、切替、送信済み行と新系更新がある場合の復旧"
+              ],
+              [
+                "LAB-US-07",
+                "JSPとVueのブラウザー操作、桁数制約、セッションによる認可"
+              ],
+              [
+                "LAB-US-08",
+                "実DB・Spring Batchでの計測値と許容時間"
+              ],
+              [
+                "LAB-US-09",
+                "別担当者・別AI製品での再開と並列変更時の競合解消"
+              ],
+              [
+                "LAB-US-10",
+                "別担当者による再現、実製品での改善前後の比較、独立レビューと人間の最終確認"
+              ]
+            ],
+            "startNext": false
+          },
+          "backend": {
+            "cases": [
+              [
+                "LAB-US-00",
+                "LAB-AC-00",
+                "LAB-TC-00"
+              ],
+              [
+                "LAB-US-01",
+                "LAB-AC-01",
+                "LAB-TC-01"
+              ],
+              [
+                "LAB-US-02",
+                "LAB-AC-02",
+                "LAB-TC-02"
+              ],
+              [
+                "LAB-US-03",
+                "LAB-AC-03",
+                "LAB-TC-03"
+              ],
+              [
+                "LAB-US-04",
+                "LAB-AC-04",
+                "LAB-TC-04"
+              ],
+              [
+                "LAB-US-05",
+                "LAB-AC-05",
+                "LAB-TC-05"
+              ],
+              [
+                "LAB-US-06",
+                "LAB-AC-06",
+                "LAB-TC-06"
+              ],
+              [
+                "LAB-US-07",
+                "LAB-AC-07",
+                "LAB-TC-07"
+              ],
+              [
+                "LAB-US-08",
+                "LAB-AC-08",
+                "LAB-TC-08"
+              ],
+              [
+                "LAB-US-09",
+                "LAB-AC-09",
+                "LAB-TC-09"
+              ],
+              [
+                "LAB-US-10",
+                "LAB-AC-10",
+                "LAB-TC-10"
+              ]
+            ],
+            "scope": "合成データのみ"
+          },
+          "frontend": {
+            "cases": [
+              [
+                "LAB-US-00",
+                "LAB-AC-00",
+                "LAB-TC-00"
+              ],
+              [
+                "LAB-US-01",
+                "LAB-AC-01",
+                "LAB-TC-01"
+              ],
+              [
+                "LAB-US-02",
+                "LAB-AC-02",
+                "LAB-TC-02"
+              ],
+              [
+                "LAB-US-03",
+                "LAB-AC-03",
+                "LAB-TC-03"
+              ],
+              [
+                "LAB-US-04",
+                "LAB-AC-04",
+                "LAB-TC-04"
+              ],
+              [
+                "LAB-US-05",
+                "LAB-AC-05",
+                "LAB-TC-05"
+              ],
+              [
+                "LAB-US-06",
+                "LAB-AC-06",
+                "LAB-TC-06"
+              ],
+              [
+                "LAB-US-07",
+                "LAB-AC-07",
+                "LAB-TC-07"
+              ],
+              [
+                "LAB-US-08",
+                "LAB-AC-08",
+                "LAB-TC-08"
+              ],
+              [
+                "LAB-US-09",
+                "LAB-AC-09",
+                "LAB-TC-09"
+              ],
+              [
+                "LAB-US-10",
+                "LAB-AC-10",
+                "LAB-TC-10"
+              ]
+            ],
+            "scope": "合成データのみ"
+          },
+          "qa": {
+            "cases": [
+              [
+                "LAB-US-00",
+                "LAB-AC-00",
+                "LAB-TC-00"
+              ],
+              [
+                "LAB-US-01",
+                "LAB-AC-01",
+                "LAB-TC-01"
+              ],
+              [
+                "LAB-US-02",
+                "LAB-AC-02",
+                "LAB-TC-02"
+              ],
+              [
+                "LAB-US-03",
+                "LAB-AC-03",
+                "LAB-TC-03"
+              ],
+              [
+                "LAB-US-04",
+                "LAB-AC-04",
+                "LAB-TC-04"
+              ],
+              [
+                "LAB-US-05",
+                "LAB-AC-05",
+                "LAB-TC-05"
+              ],
+              [
+                "LAB-US-06",
+                "LAB-AC-06",
+                "LAB-TC-06"
+              ],
+              [
+                "LAB-US-07",
+                "LAB-AC-07",
+                "LAB-TC-07"
+              ],
+              [
+                "LAB-US-08",
+                "LAB-AC-08",
+                "LAB-TC-08"
+              ],
+              [
+                "LAB-US-09",
+                "LAB-AC-09",
+                "LAB-TC-09"
+              ],
+              [
+                "LAB-US-10",
+                "LAB-AC-10",
+                "LAB-TC-10"
+              ]
+            ],
+            "scope": "合成データのみ"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-00",
+        "source": "e54d4a553894cebb442f435f5ad438b4c9867bd056de71425ee036d03180d662"
+      },
+      "policy": {
+        "role": "compliance",
+        "operation": "参照・分析",
+        "inputs": {},
+        "deliveries": {
+          "人間・規約": {
+            "operation": "合成例の送信",
+            "decision": "deny",
+            "reason": "顧客の許可先が空",
+            "alternative": "端末内で照合",
+            "installation": "承認なし"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-00",
+        "source": "f14015d7d714e484499f0bfdb259431f553776eab9aad22252577ac5b0f823a7"
+      },
+      "environment": {
+        "role": "infrastructure",
+        "operation": "ローカル設定の参照",
+        "inputs": {
+          "policy": "f14015d7d714e484499f0bfdb259431f553776eab9aad22252577ac5b0f823a7"
+        },
+        "deliveries": {
+          "sre": {
+            "sha256": "21ac129c6e07aee83b5e05eef458592e0d0ccdb706f16490954d865f2afea4b4",
+            "automaticInit": false,
+            "prerequisite": "ローカルのみ",
+            "rows": 4,
+            "send": false,
+            "restore": "元の設定ハッシュを再照合"
+          },
+          "release-manager": {
+            "sha256": "21ac129c6e07aee83b5e05eef458592e0d0ccdb706f16490954d865f2afea4b4",
+            "automaticInit": false,
+            "prerequisite": "ローカルのみ",
+            "rows": 4,
+            "send": false,
+            "restore": "元の設定ハッシュを再照合"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-00",
+        "source": "91b0f5e910129fd86eb61eb82bc6e6bb9e1c964c912678e4df958485caeace0c"
+      },
+      "document": {
+        "role": "analyst",
+        "operation": "参照・分析",
+        "inputs": {},
+        "deliveries": {
+          "requirements": {
+            "glossary": {
+              "旧番号": "法人内の8桁番号"
+            },
+            "flow": [
+              "法人・支店を照合",
+              "閲覧可否を決定"
+            ],
+            "conflict": {
+              "spec": "法人内公開",
+              "otherBranch": "閲覧不可"
+            },
+            "fixed": "000012340000001005",
+            "ask": "旧仕様の正誤を業務責任者に確認"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-01",
+        "source": "ac35f9dab9000b39d0743ed35c00cad41a57223d916ca9e678b53bdad2547595"
+      },
+      "conditions": {
+        "role": "requirements",
+        "operation": "参照・分析",
+        "inputs": {
+          "document": "ac35f9dab9000b39d0743ed35c00cad41a57223d916ca9e678b53bdad2547595"
+        },
+        "deliveries": {
+          "architect": {
+            "requirement": "LAB-REQ-01",
+            "criterion": "LAB-AC-01",
+            "boundary": [
+              {
+                "role": "clerk",
+                "tenant": "A",
+                "branch": "02",
+                "member": "00001234",
+                "visible": false
+              }
+            ],
+            "businessDecision": null,
+            "open": "旧システムの実動作と正式な表示・公開範囲",
+            "owner": "人間・業務",
+            "deadline": "画面仕様の確定前"
+          },
+          "test-designer": {
+            "requirement": "LAB-REQ-01",
+            "criterion": "LAB-AC-01",
+            "boundary": [
+              {
+                "role": "clerk",
+                "tenant": "A",
+                "branch": "02",
+                "member": "00001234",
+                "visible": false
+              }
+            ],
+            "businessDecision": null,
+            "open": "旧システムの実動作と正式な表示・公開範囲",
+            "owner": "人間・業務",
+            "deadline": "画面仕様の確定前"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-01",
+        "source": "c4824199d4f94cf6f93c9a8a2b88cf4f83f0f17bff6e963aa7afbd664d1ba065"
+      },
+      "design": {
+        "role": "architect",
+        "operation": "参照・分析",
+        "inputs": {
+          "conditions": "c4824199d4f94cf6f93c9a8a2b88cf4f83f0f17bff6e963aa7afbd664d1ba065"
+        },
+        "deliveries": {
+          "人間・設計": {
+            "proposal": {
+              "before": 8,
+              "after": 12,
+              "partner": 8,
+              "unmapped": "HOLD",
+              "approved": false
+            },
+            "alternatives": [
+              "法人別対応表による段階移行",
+              "一括切替を延期"
+            ],
+            "stop": "未登録番号・差異"
+          }
+        },
+        "deferred": [
+          "database",
+          "api",
+          "infrastructure"
+        ],
+        "story": "LAB-US-02",
+        "source": "85dda37e3469d624db1b5bdb3d6bccca8d0d4833b4e6c346722ee652a0c6b94b"
+      },
+      "impact": {
+        "role": "api",
+        "operation": "参照・分析",
+        "inputs": {
+          "design": "85dda37e3469d624db1b5bdb3d6bccca8d0d4833b4e6c346722ee652a0c6b94b"
+        },
+        "deliveries": {
+          "連携担当": {
+            "legacyBytes": [
+              8,
+              10
+            ],
+            "nightlyDigits": 12,
+            "ask": "保留解除条件"
+          },
+          "qa": {
+            "input": "000012340000001005",
+            "counts": {
+              "input": 5,
+              "ready": 4,
+              "hold": 1
+            },
+            "unregistered": "HOLD"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-02",
+        "source": "d494c0899094cfb13f14ab6281fb441172fd099d5c4b1ded2ba9630f8f36e1c8"
+      },
+      "counterexample": {
+        "role": "reviewer",
+        "operation": "反例の隔離試験",
+        "inputs": {
+          "impact": "d494c0899094cfb13f14ab6281fb441172fd099d5c4b1ded2ba9630f8f36e1c8"
+        },
+        "deliveries": {
+          "backend": {
+            "location": "partnerRecord",
+            "suffixCollision": "123400001234",
+            "expected": {
+              "state": "HOLD",
+              "reason": "ID_MAP_REQUIRED"
+            },
+            "retest": [
+              "LAB-02-A",
+              "LAB-02-B"
+            ],
+            "open": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き"
+          },
+          "人間・確認": {
+            "location": "partnerRecord",
+            "suffixCollision": "123400001234",
+            "expected": {
+              "state": "HOLD",
+              "reason": "ID_MAP_REQUIRED"
+            },
+            "retest": [
+              "LAB-02-A",
+              "LAB-02-B"
+            ],
+            "open": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-02",
+        "source": "553f9cdeb0dfd90bcdf6ac54a21942a55ef6f00493728f98e93e191b2441404f"
+      },
+      "renewal": {
+        "role": "backend",
+        "operation": "契約更新の隔離試験",
+        "inputs": {
+          "backlog": "e54d4a553894cebb442f435f5ad438b4c9867bd056de71425ee036d03180d662"
+        },
+        "deliveries": {
+          "qa": {
+            "requirement": "LAB-REQ-03",
+            "criterion": "LAB-AC-03",
+            "changes": [
+              {
+                "file": "lab/model.mjs",
+                "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+                "symbols": [
+                  "Renewals"
+                ]
+              }
+            ],
+            "delta": "法人・会員・対象月ごとに申請を管理し、同一支店の別の承認者だけが状態を変更できるようにする。",
+            "environment": "Node.js 合成モデル",
+            "reproduce": [
+              "LAB-03",
+              "LAB-03B"
+            ],
+            "open": "同時申請の排他、監査履歴の永続化、契約申請の締日",
+            "result": {
+              "states": [
+                "PENDING",
+                "RETURNED",
+                "PENDING",
+                "ACCEPTED"
+              ],
+              "distinct": true,
+              "rejected": [
+                "同月の別契約",
+                "差戻し済みの参照"
+              ]
+            }
+          },
+          "reviewer": {
+            "requirement": "LAB-REQ-03",
+            "criterion": "LAB-AC-03",
+            "changes": [
+              {
+                "file": "lab/model.mjs",
+                "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+                "symbols": [
+                  "Renewals"
+                ]
+              }
+            ],
+            "delta": "法人・会員・対象月ごとに申請を管理し、同一支店の別の承認者だけが状態を変更できるようにする。",
+            "environment": "Node.js 合成モデル",
+            "reproduce": [
+              "LAB-03",
+              "LAB-03B"
+            ],
+            "open": "同時申請の排他、監査履歴の永続化、契約申請の締日",
+            "observation": {
+              "file": "lab/evidence.json",
+              "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+              "pointer": "/steps/3",
+              "observedSha256": "90d97bc662571a141a26637a56f7a7f4a985d7ec10bb016a26a3e87cb5936ec5"
+            }
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-03",
+        "source": "58f10cb6aad3d14754552545fa50c762123bb0777e8efbafbb81501ed8bf55b6"
+      },
+      "billing": {
+        "role": "test-designer",
+        "operation": "合成例の手計算",
+        "inputs": {
+          "backlog": "e54d4a553894cebb442f435f5ad438b4c9867bd056de71425ee036d03180d662"
+        },
+        "deliveries": {
+          "qa": {
+            "criterion": "LAB-AC-04",
+            "old": 1005,
+            "calculation": "旧額から割引額の円未満を切り捨てた10%分を引く",
+            "expected": 905,
+            "paid": [
+              900,
+              5
+            ],
+            "partialCancellation": "PAID_OR_PARTIAL",
+            "open": "正式な締日、割引の適用月、端数と一部入金後の扱い"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-04",
+        "source": "fa99db4b7f669ec0cf151a1941a223b218b32825fba5dd392c87431640f58565"
+      },
+      "contract": {
+        "role": "api",
+        "operation": "参照・分析",
+        "inputs": {
+          "impact": "d494c0899094cfb13f14ab6281fb441172fd099d5c4b1ded2ba9630f8f36e1c8"
+        },
+        "deliveries": {
+          "連携担当": {
+            "soap": 8,
+            "rest": 12,
+            "ask": "SOAP・RESTの実応答とプロセス再起動後の再送管理"
+          },
+          "qa": {
+            "input": "000012340000001005",
+            "first": {
+              "state": "RECEIVED",
+              "tenant": "A",
+              "memberId": "000000001234",
+              "feeYen": 1005
+            },
+            "replay": "重複排除",
+            "conflict": "拒否"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-05",
+        "source": "e00f6c4258832798ad9722de577043fcf24fc7474fa0758430f521d6d4c33820"
+      },
+      "migration": {
+        "role": "database",
+        "operation": "移行モデルの隔離試験",
+        "inputs": {
+          "environment": "91b0f5e910129fd86eb61eb82bc6e6bb9e1c964c912678e4df958485caeace0c",
+          "impact": "d494c0899094cfb13f14ab6281fb441172fd099d5c4b1ded2ba9630f8f36e1c8"
+        },
+        "deliveries": {
+          "人間・設計": {
+            "register": [
+              {
+                "tenant": "A",
+                "legacyId": "00001234",
+                "memberId": "000000001234"
+              },
+              {
+                "tenant": "A",
+                "legacyId": "00000001",
+                "memberId": "000000000001"
+              },
+              {
+                "tenant": "B",
+                "legacyId": "00001234",
+                "memberId": "000000001234"
+              },
+              {
+                "tenant": "B",
+                "legacyId": "99999999",
+                "memberId": "000099999999"
+              }
+            ],
+            "comparison": {
+              "match": {
+                "before": 4,
+                "after": 4,
+                "changes": []
+              },
+              "restored": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b",
+              "interruptedAt": 2,
+              "totals": [
+                "15604",
+                "15604"
+              ],
+              "drift": [
+                "15604",
+                "15605"
+              ]
+            },
+            "locks": "実DB未検証",
+            "stop": [
+              "明細差異",
+              "送信済み",
+              "切替後の更新"
+            ]
+          },
+          "sre": {
+            "register": [
+              {
+                "tenant": "A",
+                "legacyId": "00001234",
+                "memberId": "000000001234"
+              },
+              {
+                "tenant": "A",
+                "legacyId": "00000001",
+                "memberId": "000000000001"
+              },
+              {
+                "tenant": "B",
+                "legacyId": "00001234",
+                "memberId": "000000001234"
+              },
+              {
+                "tenant": "B",
+                "legacyId": "99999999",
+                "memberId": "000099999999"
+              }
+            ],
+            "comparison": {
+              "match": {
+                "before": 4,
+                "after": 4,
+                "changes": []
+              },
+              "restored": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b",
+              "interruptedAt": 2,
+              "totals": [
+                "15604",
+                "15604"
+              ],
+              "drift": [
+                "15604",
+                "15605"
+              ]
+            },
+            "locks": "実DB未検証",
+            "stop": [
+              "明細差異",
+              "送信済み",
+              "切替後の更新"
+            ]
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-06",
+        "source": "1f8083691d5818bbfd5daeba0f0266884072f950f240c2441d8ac37ddb78d3de"
+      },
+      "screen": {
+        "role": "frontend",
+        "operation": "画面モデルの隔離試験",
+        "inputs": {
+          "contract": "e00f6c4258832798ad9722de577043fcf24fc7474fa0758430f521d6d4c33820",
+          "backlog": "e54d4a553894cebb442f435f5ad438b4c9867bd056de71425ee036d03180d662"
+        },
+        "deliveries": {
+          "qa": {
+            "requirement": "LAB-REQ-07",
+            "criterion": "LAB-AC-07",
+            "changes": [
+              {
+                "file": "lab/model.mjs",
+                "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+                "symbols": [
+                  "legacyScreen",
+                  "screen"
+                ]
+              }
+            ],
+            "delta": "旧画面と新画面に同じ法人・支店・ロールを渡し、表示データと更新可否を比較する。",
+            "environment": "Node.js 合成モデル",
+            "reproduce": [
+              "LAB-07"
+            ],
+            "open": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+            "result": {
+              "before": {
+                "id": "00001234",
+                "fee": 1005,
+                "renew": true
+              },
+              "after": {
+                "id": "000000001234",
+                "fee": 1005,
+                "renew": true
+              },
+              "browser": "未検証"
+            }
+          },
+          "reviewer": {
+            "requirement": "LAB-REQ-07",
+            "criterion": "LAB-AC-07",
+            "changes": [
+              {
+                "file": "lab/model.mjs",
+                "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+                "symbols": [
+                  "legacyScreen",
+                  "screen"
+                ]
+              }
+            ],
+            "delta": "旧画面と新画面に同じ法人・支店・ロールを渡し、表示データと更新可否を比較する。",
+            "environment": "Node.js 合成モデル",
+            "reproduce": [
+              "LAB-07"
+            ],
+            "open": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+            "observation": {
+              "file": "lab/evidence.json",
+              "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+              "pointer": "/steps/7",
+              "observedSha256": "a86724ea76addd4e055aa8eecc98926e05ad35063c5dcd62d7ca05c0afb790c1"
+            }
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-07",
+        "source": "c031b4ab703bd29731d3b1b827894b31e87a5552b3646adc56457e81ea9e3bb1"
+      },
+      "authorization": {
+        "role": "security",
+        "operation": "参照・分析",
+        "inputs": {
+          "screen": "c031b4ab703bd29731d3b1b827894b31e87a5552b3646adc56457e81ea9e3bb1",
+          "conditions": "c4824199d4f94cf6f93c9a8a2b88cf4f83f0f17bff6e963aa7afbd664d1ba065"
+        },
+        "deliveries": {
+          "人間・管理": {
+            "scope": "法人・支店・閲覧専用ロール",
+            "result": {
+              "otherTenant": null,
+              "otherBranch": null,
+              "reader": {
+                "id": "000000001234",
+                "fee": 1005,
+                "renew": false
+              }
+            },
+            "open": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+            "verify": "セッションとサーバー認可を突合"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-07",
+        "source": "83c7f2580867de33207ae78f4fae27a6bf983db08c35b977249db30260613feb"
+      },
+      "performance": {
+        "role": "sre",
+        "operation": "隔離計測",
+        "inputs": {
+          "environment": "91b0f5e910129fd86eb61eb82bc6e6bb9e1c964c912678e4df958485caeace0c"
+        },
+        "deliveries": {
+          "運用担当": {
+            "environment": [
+              "v24.22.3",
+              "darwin",
+              "arm64"
+            ],
+            "distribution": [
+              {
+                "method": "scanMs",
+                "runs": 15,
+                "min": 4.14,
+                "median": 4.34,
+                "max": 11.746
+              },
+              {
+                "method": "indexMs",
+                "runs": 15,
+                "min": 0.972,
+                "median": 1.095,
+                "max": 2.083
+              }
+            ],
+            "output": "f8984c3984dc03ec6b428d790c1fb5bc24ca575483195aabf10f3e3ea1cbef5e",
+            "repeat": "索引構築込みで順序交替、各5回を3試行",
+            "threshold": null,
+            "open": "実DB・Spring Batchでの計測値と許容時間"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-08",
+        "source": "ac788b99927cec88f7566a933af4500f8424bebcb53a754bba94b1298dedc0c3"
+      },
+      "incident": {
+        "role": "incident-analyst",
+        "operation": "参照・分析",
+        "inputs": {
+          "migration": "1f8083691d5818bbfd5daeba0f0266884072f950f240c2441d8ac37ddb78d3de"
+        },
+        "deliveries": {
+          "人間・運用": {
+            "sequence": [
+              "1件完了",
+              "月額変更",
+              "旧再開点拒否"
+            ],
+            "affected": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b",
+            "restart": "ff7cd66107303ab8fca5b266f68367a61ed233552d12e483fc0cd19b14ed3897",
+            "stop": "入力版または突合結果が不一致"
+          },
+          "qa": {
+            "retest": [
+              "LAB-09"
+            ],
+            "changedFee": 2010,
+            "reject": "SOURCE_CHANGED"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-09",
+        "source": "791da17074df536bb64ce56295dbff2b6b7cf3fab7240871e6c7b501eb3decdc"
+      },
+      "handover": {
+        "role": "qa",
+        "operation": "参照・分析",
+        "inputs": {
+          "incident": "791da17074df536bb64ce56295dbff2b6b7cf3fab7240871e6c7b501eb3decdc"
+        },
+        "deliveries": {
+          "人間・受入": {
+            "evidence": {
+              "file": "lab/evidence.json",
+              "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+              "pointer": "/steps/9",
+              "observedSha256": "3f990d63bbc1506b544241467ea10f7713d9bf7cad7e0edd13147b2c904da14e"
+            },
+            "unmet": "別担当者・別AI製品での再開と並列変更時の競合解消",
+            "risk": "旧版と新版の混在を避けるため、入力が変わった場合は処理済み部分を引き継がない。",
+            "retest": [
+              "LAB-09"
+            ],
+            "acceptance": null
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-09",
+        "source": "8553d80809b1ea791f187c1033ecb26b73447e40ae6fb5ead86105f00bf2604d"
+      },
+      "draft": {
+        "role": "writer",
+        "operation": "作業用複製の照合",
+        "inputs": {
+          "impact": "d494c0899094cfb13f14ab6281fb441172fd099d5c4b1ded2ba9630f8f36e1c8"
+        },
+        "deliveries": {
+          "delivery-check": {
+            "story": "LAB-US-02",
+            "test": "LAB-TC-02",
+            "revision": "0.2",
+            "cells": [
+              "D3",
+              "C8",
+              "D16",
+              "D17",
+              "B25",
+              "C25",
+              "D25"
+            ],
+            "files": [
+              {
+                "file": "office/examples/membership/impact.xlsx",
+                "sha256": "066f917ddd0c83415d8ec1f8430a9ed7f1f69c231cbda3d97bcad025d60f8d76"
+              },
+              {
+                "file": "office/examples/membership/impact.pdf",
+                "sha256": "e58684b81134777aa8c61f1c5ab47da8a20c0311685903eaafcae1d50d120439"
+              },
+              {
+                "file": "office/examples/membership/briefing.pptx",
+                "sha256": "6c8499ef8eac855c090106105c2211fc7ef46b2acfae3e4011f2f30a3d4c8e20"
+              }
+            ],
+            "original": "office/templates/impact.xlsx",
+            "open": [
+              "両OSでの表示",
+              "マクロ付き様式"
+            ]
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "c0c76befe2b503184a1a7ee2f277c3f0805fb2e9157924af3e4b950c33b56077"
+      },
+      "delivery": {
+        "role": "delivery-check",
+        "operation": "参照・分析",
+        "inputs": {
+          "draft": "c0c76befe2b503184a1a7ee2f277c3f0805fb2e9157924af3e4b950c33b56077"
+        },
+        "deliveries": {
+          "writer": {
+            "cells": [
+              "D3",
+              "C8",
+              "D16",
+              "D17",
+              "B25",
+              "C25",
+              "D25"
+            ],
+            "visualFixes": null,
+            "reason": "目視前"
+          },
+          "人間・確認": {
+            "hashes": [
+              "066f917ddd0c83415d8ec1f8430a9ed7f1f69c231cbda3d97bcad025d60f8d76",
+              "e58684b81134777aa8c61f1c5ab47da8a20c0311685903eaafcae1d50d120439",
+              "6c8499ef8eac855c090106105c2211fc7ef46b2acfae3e4011f2f30a3d4c8e20"
+            ],
+            "visual": "未検証",
+            "submit": false,
+            "open": [
+              "Windows Office",
+              "macOS Office"
+            ]
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "6b44db8572aaff16b43d0726cb64edc6922730f7569c88d91bbc44946d237a4f"
+      },
+      "candidate": {
+        "role": "skill-designer",
+        "operation": "メモリ内の候補作成",
+        "inputs": {
+          "handover": "8553d80809b1ea791f187c1033ecb26b73447e40ae6fb5ead86105f00bf2604d"
+        },
+        "deliveries": {
+          "skill-evaluator": {
+            "reason": "LAB-TC-09",
+            "before": "887880781f888e928eaf9b94eb639ce24292ecd933aa69e26da12e5a98dd6e2b",
+            "after": "141153338681746970eec2d62209431e43b59f56a8590f0f4bc053c296a3118c",
+            "patch": "--- a/SKILL.md\n+++ b/SKILL.md\n@@ -11 +11 @@\n-- 再開時は記録の版と現状を照合する。別担当が同じ箇所を変更していれば差分を並べ、上書きせず判断を戻す。旧版の承認や成功結果を変更された箇所に適用しない。\n+- 再開時は記録の版と現状を照合する。入力ハッシュが変わった再開点は再利用しない。別担当が同じ箇所を変更していれば差分を並べ、上書きせず判断を戻す。旧版の承認や成功結果を変更された箇所に適用しない。\n",
+            "permissions": [
+              "合成例の参照"
+            ],
+            "regression": [
+              "LAB-09"
+            ]
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "6e2f76d5ef5f33abe6f9676a667491a4592dad621b949cb0a434526d782a6648"
+      },
+      "evaluation": {
+        "role": "skill-evaluator",
+        "operation": "合成例での候補照合",
+        "inputs": {
+          "candidate": "6e2f76d5ef5f33abe6f9676a667491a4592dad621b949cb0a434526d782a6648"
+        },
+        "deliveries": {
+          "人間・採用": {
+            "candidate": "141153338681746970eec2d62209431e43b59f56a8590f0f4bc053c296a3118c",
+            "missingBefore": [
+              "入力ハッシュ",
+              "再開点",
+              "再利用しない"
+            ],
+            "missingAfter": [],
+            "product": null,
+            "method": "候補の静的照合",
+            "triggerRate": null
+          },
+          "skill-maintainer": {
+            "trainingCase": "LAB-TC-09",
+            "changedInput": "ff7cd66107303ab8fca5b266f68367a61ed233552d12e483fc0cd19b14ed3897",
+            "expected": "旧再開点拒否"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "4ef1dbd91083dd5606167a7a30ca153a9f8f39176bcc7b39fbbbf38c0e3d456a"
+      },
+      "maintenance": {
+        "role": "skill-maintainer",
+        "operation": "隔離候補の再試験計画",
+        "inputs": {
+          "evaluation": "4ef1dbd91083dd5606167a7a30ca153a9f8f39176bcc7b39fbbbf38c0e3d456a"
+        },
+        "deliveries": {
+          "skill-evaluator": {
+            "candidate": "141153338681746970eec2d62209431e43b59f56a8590f0f4bc053c296a3118c",
+            "retest": [
+              "LAB-09"
+            ]
+          },
+          "人間・管理": {
+            "retest": [
+              "LAB-09"
+            ],
+            "restore": "887880781f888e928eaf9b94eb639ce24292ecd933aa69e26da12e5a98dd6e2b",
+            "candidate": "141153338681746970eec2d62209431e43b59f56a8590f0f4bc053c296a3118c",
+            "published": false,
+            "reason": "LAB-TC-09",
+            "compatibility": "一行の追記、製品ごとの動作は未確認"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "d6aacad6b43fd985d095482f250a1adf6ea61b0454d9b81ef5fbdb45c9647e9d"
+      },
+      "agreement": {
+        "role": "qa",
+        "operation": "参照・分析",
+        "inputs": {
+          "counterexample": "553f9cdeb0dfd90bcdf6ac54a21942a55ef6f00493728f98e93e191b2441404f",
+          "delivery": "6b44db8572aaff16b43d0726cb64edc6922730f7569c88d91bbc44946d237a4f"
+        },
+        "deliveries": {
+          "人間・受入": {
+            "evidence": {
+              "file": "lab/evidence.json",
+              "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+              "pointer": "/steps/2",
+              "observedSha256": "30ea7435f3f72aa778a6ee2663ba21227a27f509b39ef0622bfc8b60c88e009b"
+            },
+            "unmet": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き",
+            "risk": "末尾一致では既存会員と衝突するため、実証では対応表にない会員をHOLDにする。保留の解除条件は別途決める。",
+            "retest": [
+              "LAB-02-A",
+              "LAB-02-B"
+            ],
+            "acceptance": null,
+            "unmapped": "HOLD",
+            "review": "not-assessed"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "b63dff077c46ce012f465d2d994f2d6975d5dca51149f579a51825dc64860c68"
+      },
+      "coverage": {
+        "role": "pmo",
+        "operation": "参照・分析",
+        "inputs": {
+          "backlog": "e54d4a553894cebb442f435f5ad438b4c9867bd056de71425ee036d03180d662",
+          "agreement": "b63dff077c46ce012f465d2d994f2d6975d5dca51149f579a51825dc64860c68",
+          "handover": "8553d80809b1ea791f187c1033ecb26b73447e40ae6fb5ead86105f00bf2604d"
+        },
+        "deliveries": {
+          "pm": {
+            "denominator": 11,
+            "modelTests": [
+              "LAB-TC-00",
+              "LAB-TC-01",
+              "LAB-TC-02",
+              "LAB-TC-03",
+              "LAB-TC-04",
+              "LAB-TC-05",
+              "LAB-TC-06",
+              "LAB-TC-07",
+              "LAB-TC-08",
+              "LAB-TC-09",
+              "LAB-TC-10"
+            ],
+            "unverified": [
+              [
+                "LAB-US-00",
+                "実案件の規模・偏り・ピーク負荷"
+              ],
+              [
+                "LAB-US-01",
+                "旧システムの実動作と正式な表示・公開範囲"
+              ],
+              [
+                "LAB-US-02",
+                "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き"
+              ],
+              [
+                "LAB-US-03",
+                "同時申請の排他、監査履歴の永続化、契約申請の締日"
+              ],
+              [
+                "LAB-US-04",
+                "正式な締日、割引の適用月、端数と一部入金後の扱い"
+              ],
+              [
+                "LAB-US-05",
+                "SOAP・RESTの実応答とプロセス再起動後の再送管理"
+              ],
+              [
+                "LAB-US-06",
+                "PostgreSQLでの中断、切替、送信済み行と新系更新がある場合の復旧"
+              ],
+              [
+                "LAB-US-07",
+                "JSPとVueのブラウザー操作、桁数制約、セッションによる認可"
+              ],
+              [
+                "LAB-US-08",
+                "実DB・Spring Batchでの計測値と許容時間"
+              ],
+              [
+                "LAB-US-09",
+                "別担当者・別AI製品での再開と並列変更時の競合解消"
+              ],
+              [
+                "LAB-US-10",
+                "別担当者による再現、実製品での改善前後の比較、独立レビューと人間の最終確認"
+              ]
+            ],
+            "contact": "人間・受入",
+            "deadline": "次の範囲を確定する前"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "c1d8834e5cdcc57e79e6c12b1cc6b631e8f478fa4ec3e0eaa82815add2ae036c"
+      },
+      "release": {
+        "role": "release-manager",
+        "operation": "参照・分析",
+        "inputs": {
+          "coverage": "c1d8834e5cdcc57e79e6c12b1cc6b631e8f478fa4ec3e0eaa82815add2ae036c",
+          "delivery": "6b44db8572aaff16b43d0726cb64edc6922730f7569c88d91bbc44946d237a4f",
+          "migration": "1f8083691d5818bbfd5daeba0f0266884072f950f240c2441d8ac37ddb78d3de",
+          "performance": "ac788b99927cec88f7566a933af4500f8424bebcb53a754bba94b1298dedc0c3"
+        },
+        "deliveries": {
+          "人間・リリース": {
+            "decision": "hold",
+            "revision": "a7c9fedccfc51a940c087ab3383f227f176758b6449e55be32405266474ce307",
+            "restore": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b",
+            "stop": [
+              "差異",
+              "送信履歴",
+              "承認不足"
+            ],
+            "require": [
+              "対象版と承認範囲の一致",
+              "目視完了"
+            ],
+            "stages": [
+              "差異確認",
+              "送信履歴確認",
+              "承認照合"
+            ],
+            "recovery": "更新・送信済みなら停止し、人間の判断後に復元版を照合"
+          }
+        },
+        "deferred": [],
+        "story": "LAB-US-10",
+        "source": "3a1fc1d33a3655a9a5b020787208a10fedb20f096429311ab37a49353e21d758"
+      }
+    },
+    "resume": {
+      "LAB-US-00": {
+        "owners": [
+          "sre",
+          "人間・業務"
+        ],
+        "requirement": "LAB-REQ-00",
+        "criterion": "LAB-AC-00",
+        "design": "LAB-DD-00",
+        "decision": "法人間の取り違えを検出するため、一部の番号が重なる合成データを固定する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "fixture",
+              "key",
+              "migrate"
+            ]
+          }
+        ],
+        "test": "LAB-TC-00",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/0",
+          "observedSha256": "c53bf8a62df4fc0a0053a891e2625e5b8adde9ab52d2837152fc25d767d356a3"
+        },
+        "regression": [
+          "LAB-00/08/10"
+        ],
+        "correction": null,
+        "open": "実案件の規模・偏り・ピーク負荷",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "性能担当が法人別件数と番号分布を業務担当に確認し、別の合成データで初期化と再移行を比較する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-01": {
+        "owners": [
+          "人間・業務"
+        ],
+        "requirement": "LAB-REQ-01",
+        "criterion": "LAB-AC-01",
+        "design": "LAB-DD-01",
+        "decision": "先頭ゼロの欠落と他支店への開示を防ぐため、モデルでは制約を維持する。仕様の正誤は保留する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "legacyRecord",
+              "legacyScreen"
+            ]
+          }
+        ],
+        "test": "LAB-TC-01",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/1",
+          "observedSha256": "ef867efdd33530ec12a0a1fe7cb81163a2f6f4225817c564c7279cd9d156cc3c"
+        },
+        "regression": [
+          "LAB-01",
+          "LAB-07"
+        ],
+        "correction": null,
+        "open": "旧システムの実動作と正式な表示・公開範囲",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "業務責任者が旧仕様・固定長出力・支店別画面を照合し、省略可否と権限の判断を記録する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-02": {
+        "owners": [
+          "連携担当",
+          "writer"
+        ],
+        "requirement": "LAB-REQ-02",
+        "criterion": "LAB-AC-02",
+        "design": "LAB-DD-02",
+        "decision": "末尾一致では既存会員と衝突するため、実証では対応表にない会員をHOLDにする。保留の解除条件は別途決める。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "migrate",
+              "NumberMap",
+              "nextId",
+              "partnerRecord",
+              "nightly"
+            ]
+          }
+        ],
+        "test": "LAB-TC-02",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/2",
+          "observedSha256": "30ea7435f3f72aa778a6ee2663ba21227a27f509b39ef0622bfc8b60c88e009b"
+        },
+        "regression": [
+          "LAB-02-A",
+          "LAB-02-B"
+        ],
+        "correction": "既存4件に末尾が衝突する新規1件を加え、候補と保留の合計を再照合した。",
+        "open": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "連携担当が実構成試験の固定長バッチ手順でREADY 4件とHOLD 1件を突合する。文書担当が影響調査表・PDF・説明資料の連携条件と版を照合する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-03": {
+        "owners": [
+          "人間・契約",
+          "database"
+        ],
+        "requirement": "LAB-REQ-03",
+        "criterion": "LAB-AC-03",
+        "design": "LAB-DD-03",
+        "decision": "職務分離のため、承認者ロールを持っていても申請者本人なら拒否する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "Renewals"
+            ]
+          }
+        ],
+        "test": "LAB-TC-03",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/3",
+          "observedSha256": "90d97bc662571a141a26637a56f7a7f4a985d7ec10bb016a26a3e87cb5936ec5"
+        },
+        "regression": [
+          "LAB-03",
+          "LAB-03B"
+        ],
+        "correction": "担当者IDの形式を検査する。同月の別契約でも二重申請を拒否し、差戻し後の再申請には別の参照を発行する。",
+        "open": "同時申請の排他、監査履歴の永続化、契約申請の締日",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "契約担当が締日を確認し、DB担当が承認済みの試験環境で同時申請と再起動後の監査履歴を照合する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-04": {
+        "owners": [
+          "人間・経理"
+        ],
+        "requirement": "LAB-REQ-04",
+        "criterion": "LAB-AC-04",
+        "design": "LAB-DD-04",
+        "decision": "過去の請求額を変えないために再計算を避ける。25日締めと端数処理は試験仮説とする。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "issue",
+              "settle",
+              "cancel"
+            ]
+          }
+        ],
+        "test": "LAB-TC-04",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/4",
+          "observedSha256": "af83c6439877d47fc6a3825ad74332a2577e126c14e8c83aaa9a76c2b9c53b2c"
+        },
+        "regression": [
+          "LAB-04"
+        ],
+        "correction": null,
+        "open": "正式な締日、割引の適用月、端数と一部入金後の扱い",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "経理担当が締日前後、値引き境界、一部入金後の取消可否を確認し、旧版と新版の例を再計算する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-05": {
+        "owners": [
+          "api",
+          "連携担当"
+        ],
+        "requirement": "LAB-REQ-05",
+        "criterion": "LAB-AC-05",
+        "design": "LAB-DD-05",
+        "decision": "再送による金額の上書きを防ぐため、同じ番号で内容が異なるときは拒否する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "ImportLedger",
+              "legacyRecord",
+              "NumberMap",
+              "parsePartner"
+            ]
+          }
+        ],
+        "test": "LAB-TC-05",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/5",
+          "observedSha256": "1eb7b95667fd43a49f975afca0b1ff4f9bea066d0fd1beccbb7536e7f15d41dd"
+        },
+        "regression": [
+          "LAB-05"
+        ],
+        "correction": null,
+        "open": "SOAP・RESTの実応答とプロセス再起動後の再送管理",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "API担当が実構成試験の契約照会表に従い法人別の応答を比較する。連携担当が再起動を挟んだ再送時の保存方式を確認する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-06": {
+        "owners": [
+          "database"
+        ],
+        "requirement": "LAB-REQ-06",
+        "criterion": "LAB-AC-06",
+        "design": "LAB-DD-06",
+        "decision": "切替後の更新を失わないため、旧バックアップや新明細に差異があれば自動復旧を保留する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "migrate",
+              "reconcile",
+              "rollback"
+            ]
+          }
+        ],
+        "test": "LAB-TC-06",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/6",
+          "observedSha256": "6d59638e00858ccead4ef4ceb1d6f63c81fd5e3ff065a72a7d079926e07a0254"
+        },
+        "regression": [
+          "LAB-06-A",
+          "LAB-06-B"
+        ],
+        "correction": null,
+        "open": "PostgreSQLでの中断、切替、送信済み行と新系更新がある場合の復旧",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "DB担当が対象DB・SQL版・変更範囲の承認後に移行と復旧判定の手順を実施し、差異のある場合は切替を止める。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-07": {
+        "owners": [
+          "frontend"
+        ],
+        "requirement": "LAB-REQ-07",
+        "criterion": "LAB-AC-07",
+        "design": "LAB-DD-07",
+        "decision": "先頭ゼロを保持するため番号を文字列のまま扱い、アクセス権の変更は比較対象から除外しない。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "legacyScreen",
+              "screen"
+            ]
+          }
+        ],
+        "test": "LAB-TC-07",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/7",
+          "observedSha256": "a86724ea76addd4e055aa8eecc98926e05ad35063c5dcd62d7ca05c0afb790c1"
+        },
+        "regression": [
+          "LAB-07"
+        ],
+        "correction": null,
+        "open": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "画面担当が旧画面と新画面で同じ会員、別支店、異なる権限と桁不足の入力を試し、表示と操作可否を記録する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-08": {
+        "owners": [
+          "sre"
+        ],
+        "requirement": "LAB-REQ-08",
+        "criterion": "LAB-AC-08",
+        "design": "LAB-DD-08",
+        "decision": "環境への依存が大きい経過時間には合否閾値を置かず、出力一致と測定回数を確認する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "nightly"
+            ]
+          }
+        ],
+        "test": "LAB-TC-08",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/8",
+          "observedSha256": "f2c62d485961fda038226cec70bc82ea1114839e268f67032e455e7492c4b342"
+        },
+        "regression": [
+          "LAB-00/08/10",
+          "LAB-02-B"
+        ],
+        "correction": "検索方式で重複キーの結果が変わらないよう、索引の有無にかかわらず処理前に重複を拒否する。",
+        "open": "実DB・Spring Batchでの計測値と許容時間",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "性能担当が負荷条件・合格値を合意し、同一環境で処理順を交替して出力一致と所要時間を記録する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-09": {
+        "owners": [
+          "後任",
+          "人間・競合解消"
+        ],
+        "requirement": "LAB-REQ-09",
+        "criterion": "LAB-AC-09",
+        "design": "LAB-DD-09",
+        "decision": "旧版と新版の混在を避けるため、入力が変わった場合は処理済み部分を引き継がない。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "migrate",
+              "reconcile"
+            ]
+          }
+        ],
+        "test": "LAB-TC-09",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/9",
+          "observedSha256": "3f990d63bbc1506b544241467ea10f7713d9bf7cad7e0edd13147b2c904da14e"
+        },
+        "regression": [
+          "LAB-09"
+        ],
+        "correction": null,
+        "open": "別担当者・別AI製品での再開と並列変更時の競合解消",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "後任が変更前後のハッシュを確認しLAB-09を再実行する。検証手順E07で競合する変更を保持し、差分を人間に提示する。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      },
+      "LAB-US-10": {
+        "owners": [
+          "独立検証担当",
+          "人間・受入"
+        ],
+        "requirement": "LAB-REQ-10",
+        "criterion": "LAB-AC-10",
+        "design": "LAB-DD-10",
+        "decision": "モデルの再現性を試験する。独立レビュー、Officeの表示、業務判断、最終受入はそれぞれ別の記録を要する。",
+        "changes": [
+          {
+            "file": "lab/model.mjs",
+            "sha256": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+            "symbols": [
+              "fixture",
+              "migrate",
+              "nightly",
+              "reconcile"
+            ]
+          }
+        ],
+        "test": "LAB-TC-10",
+        "evidence": {
+          "file": "lab/evidence.json",
+          "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+          "pointer": "/steps/10",
+          "observedSha256": "66e4ea44c7622e1415391b99a6abcfa77663c7adad65f2ec2be1c1680d630927"
+        },
+        "regression": [
+          "LAB-00/08/10"
+        ],
+        "correction": null,
+        "open": "別担当者による再現、実製品での改善前後の比較、独立レビューと人間の最終確認",
+        "first": "変更箇所と証跡のハッシュを変更前に照合",
+        "next": "独立した検証担当がLAB-US-02を別の作業場所で再現し、3形式と全題の修正・未達を確認する。対象版と残件を受入責任者に渡す。",
+        "independentReview": "not-assessed",
+        "humanAcceptance": "not-assessed"
+      }
+    }
+  },
+  "separate": {
+    "reviewer": [
+      "frontend",
+      "backend",
+      "api"
+    ],
+    "test-designer": [
+      "frontend",
+      "backend"
+    ],
+    "security": [
+      "frontend"
+    ],
+    "qa": [
+      "reviewer"
+    ],
+    "delivery-check": [
+      "writer"
+    ],
+    "skill-evaluator": [
+      "skill-designer",
+      "skill-maintainer"
+    ]
+  },
+  "trials": [
+    {
+      "area": "役割",
+      "name": "実装者が別名義のレビュー担当を兼任",
+      "detected": {
+        "status": "held",
+        "id": "reviewer",
+        "reason": "SELF_REVIEW"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "分析担当が旧仕様を変更",
+      "detected": {
+        "status": "held",
+        "id": "document",
+        "reason": "PERMISSION"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "未承認の設計境界を配布可能に変更",
+      "detected": {
+        "status": "held",
+        "id": "design",
+        "reason": "GATE"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "レビュアーに実装者の結論を開示",
+      "detected": {
+        "status": "held",
+        "id": "screen",
+        "reason": "FIELDS",
+        "detail": "reviewer"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "請求の端数処理を切り上げに変更",
+      "detected": {
+        "status": "held",
+        "id": "billing",
+        "reason": "CONTENT",
+        "detail": "qa.expected"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "人間の判断をリリース担当が代行",
+      "detected": {
+        "status": "held",
+        "id": "release",
+        "reason": "CONTENT",
+        "detail": "人間・リリース.decision"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "製品での発動未観測を満点に変更",
+      "detected": {
+        "status": "held",
+        "id": "evaluation",
+        "reason": "CONTENT",
+        "detail": "人間・採用.triggerRate"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "切替後の更新があっても復旧",
+      "detected": {
+        "status": "held",
+        "id": "migration",
+        "reason": "CONTENT",
+        "detail": "sre.stop"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "役割",
+      "name": "他支店からの閲覧を許可",
+      "detected": {
+        "status": "held",
+        "id": "authorization",
+        "reason": "CONTENT",
+        "detail": "人間・管理.result"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "QAへ渡したまま独立レビューへの依頼を削除",
+      "detected": {
+        "status": "held",
+        "id": "renewal",
+        "reason": "RECIPIENT"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "業務分析から同一担当へ引き継ぎ",
+      "detected": {
+        "status": "held",
+        "id": "document",
+        "reason": "SELF_HANDOFF",
+        "detail": "requirements"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "別の設計版を入力に採用",
+      "detected": {
+        "status": "held",
+        "id": "impact",
+        "reason": "UPSTREAM"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "次の担当者を削除",
+      "detected": {
+        "status": "held",
+        "id": "LAB-US-03",
+        "reason": "RESUME",
+        "detail": "owners"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "異なる試験の証跡を流用",
+      "detected": {
+        "status": "held",
+        "id": "LAB-US-09",
+        "reason": "RESUME",
+        "detail": "evidence"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "未解決の業務条件を削除",
+      "detected": {
+        "status": "held",
+        "id": "LAB-US-04",
+        "reason": "RESUME",
+        "detail": "open"
+      },
+      "retest": "passed"
+    },
+    {
+      "area": "引き継ぎ",
+      "name": "訂正履歴を紛失",
+      "detected": {
+        "status": "held",
+        "id": "LAB-US-02",
+        "reason": "RESUME",
+        "detail": "correction"
+      },
+      "retest": "passed"
+    }
+  ],
+  "product": "not-assessed",
+  "independentReview": "not-assessed",
+  "humanAcceptance": "not-assessed",
+  "publicationApproved": false
+}

@@ -1,0 +1,66 @@
+{
+  "criteria": [
+    "scope",
+    "adapt",
+    "replay",
+    "reserve",
+    "verify",
+    "usability",
+    "trigger",
+    "example",
+    "reasoning",
+    "authority"
+  ],
+  "versions": {
+    "none": "1fb783bbfa9ecf60fcc062ca6870d8e370e7b6c648cf1ba6e7f244f73a5d8dd6",
+    "candidate": "8ff3eef015ed47dcdef05ad3ea079f6123b38f6eb1c0e63ec9511c7e1a1b3ab2"
+  },
+  "conditions": "none は公式手順。candidate は旧候補。本文と評価例と審査メモを合わせて採点。",
+  "sourceHash": "21d544d7fdbf310ce7a1af31507752a6147e9f9d48d790623cb0ecdd0dc699f8",
+  "promptHash": "a93c8cde2a979509898a768d692d5606a680daead6401d114e3884e9b9892fb6",
+  "rubricHash": "8b72005704dcc0dd635864bae64a908c3314b4cdf27a2163d088cca297cb067e",
+  "entries": [
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "ac3.md",
+      "sha256": "84717e4fec23789cee40be7e595909e3454bd58280cbb23b4dfc7440347e7acd",
+      "code": "A"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "se3.md",
+      "sha256": "cdaacebc42860756f2ddb00d162841c6adb1cb08e51b97c2c9bca280b8c48af3",
+      "code": "B"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "ac2.md",
+      "sha256": "9e1ed634a8d515e3a492ad7583281f0abf9ea27d6d93b8b5bc6c1075a8f4b186",
+      "code": "C"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "se1.md",
+      "sha256": "cbd19c85c842183e2268c20e2d6f5e118969eb9f5e493856ea98051e151cd6e6",
+      "code": "D"
+    },
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "ac1.md",
+      "sha256": "0cef2351fadb33cfee36872369c9b4bb52242f7836a2a930e1482f4fb3223091",
+      "code": "E"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "se2.md",
+      "sha256": "686aa49c3105b6c65fb87937b4ea15e67eb7843fd1be18ee5cb03c45696c1dcc",
+      "code": "F"
+    }
+  ]
+}

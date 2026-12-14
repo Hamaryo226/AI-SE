@@ -1,0 +1,66 @@
+{
+  "cases": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "previous": {
+    "version": "v1",
+    "conditions": "synthetic-1",
+    "rows": [
+      {
+        "id": "A",
+        "correct": true,
+        "evidence": "v1-A"
+      },
+      {
+        "id": "B",
+        "correct": false,
+        "evidence": "v1-B"
+      },
+      {
+        "id": "C",
+        "correct": true,
+        "evidence": "v1-C"
+      },
+      {
+        "id": "D",
+        "correct": false,
+        "evidence": "v1-D"
+      },
+      {
+        "id": "E",
+        "correct": true,
+        "evidence": "v1-E"
+      }
+    ]
+  },
+  "candidate": {
+    "version": "v2",
+    "conditions": "synthetic-1",
+    "rows": [
+      {
+        "id": "A",
+        "correct": true,
+        "evidence": "v2-A"
+      },
+      {
+        "id": "B",
+        "correct": true,
+        "evidence": "v2-B"
+      },
+      {
+        "id": "C",
+        "correct": false,
+        "evidence": "v2-C"
+      },
+      {
+        "id": "D",
+        "correct": true,
+        "evidence": "v2-D"
+      }
+    ]
+  }
+}

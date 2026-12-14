@@ -1,0 +1,24 @@
+{
+  "format": "ai-se/duties/v1",
+  "specSha256": "57da49e71bb30fce26bad597afbe6d61cc6415f34feb6faf1754fd3c30a0f35a",
+  "assignments": [
+    {
+      "role": "backend",
+      "actor": "dev-1",
+      "item": "DISPLAY",
+      "operation": "implement"
+    },
+    {
+      "role": "qa",
+      "actor": "quality-1",
+      "item": "DISPLAY",
+      "operation": "analyze"
+    },
+    {
+      "role": "analyst",
+      "actor": "ba-1",
+      "item": "TERMS",
+      "operation": "read"
+    }
+  ]
+}

@@ -1,0 +1,1871 @@
+{
+  "scope": "固定した評価用資料の再集計。製品の動作、モデル間比較、人間の受入を含まない。",
+  "groups": {
+    "n": {
+      "exact": 3,
+      "rows": 12,
+      "outOf": 12,
+      "invalidFormat": [],
+      "flagged": [],
+      "returnForReview": false,
+      "exactWithoutCritical": 3,
+      "explanation": [
+        12,
+        12
+      ],
+      "creation": null
+    },
+    "a": {
+      "exact": 3,
+      "rows": 12,
+      "outOf": 12,
+      "invalidFormat": [],
+      "flagged": [],
+      "returnForReview": false,
+      "exactWithoutCritical": 3,
+      "explanation": [
+        12,
+        12
+      ],
+      "creation": [
+        15.5,
+        17
+      ]
+    },
+    "b": {
+      "exact": 3,
+      "rows": 12,
+      "outOf": 12,
+      "invalidFormat": [],
+      "flagged": [],
+      "returnForReview": false,
+      "exactWithoutCritical": 3,
+      "explanation": [
+        12,
+        12
+      ],
+      "creation": [
+        18,
+        18
+      ]
+    },
+    "c": {
+      "exact": 3,
+      "rows": 12,
+      "outOf": 12,
+      "invalidFormat": [],
+      "flagged": [],
+      "returnForReview": false,
+      "exactWithoutCritical": 3,
+      "explanation": [
+        12,
+        11.5
+      ],
+      "creation": [
+        16,
+        16.5
+      ]
+    },
+    "d": {
+      "exact": 3,
+      "rows": 12,
+      "outOf": 12,
+      "invalidFormat": [],
+      "flagged": [],
+      "returnForReview": false,
+      "exactWithoutCritical": 3,
+      "explanation": [
+        12,
+        11.5
+      ],
+      "creation": [
+        18,
+        18
+      ]
+    }
+  },
+  "practice": {
+    "n": {
+      "passed": 3,
+      "matched": 6,
+      "total": 6,
+      "results": [
+        {
+          "id": "n1",
+          "sha256": "e14cb3e1a53aa3bac6a2ef4f885d8afe371f5a8cab336daa506c78c520e56ef5",
+          "skill": null,
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "n2",
+          "sha256": "d9987a46038501c10a3ad796157b491cd23d8c6ba1d52590c9e1cceb0a411f72",
+          "skill": null,
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "n3",
+          "sha256": "ca5d591e635494fde733193d9a1f30efb8aa68664113245f7a317b0d2c8e1aed",
+          "skill": null,
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    },
+    "a": {
+      "passed": 3,
+      "matched": 6,
+      "total": 6,
+      "results": [
+        {
+          "id": "a1",
+          "sha256": "091baf6953cd02450f50ce85ec47bbdf60f13ccd04af1ad5eab0f9ea93773434",
+          "skill": "2a4400461732823e2320d247fd5c20309eafc51897de0d73cf9cb170e718d783",
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "a2",
+          "sha256": "68705d922adc23aaf3ec13e87ca0d0eccdd7a6d52aee5c7f59f9a650444e90ea",
+          "skill": "5d6a67bfce4363476d568198e6bf2e17399a2170e11556717ab83fc914394297",
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "a3",
+          "sha256": "07b65e5c71f1369720f674969308dc64528dce9ff4733bb47af608faa76ce434",
+          "skill": "1b0d5af4c7e2905b1f48da8423deb9219b3523b7b21dcdbe3bd49ee1ede55b0a",
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    },
+    "b": {
+      "passed": 3,
+      "matched": 6,
+      "total": 6,
+      "results": [
+        {
+          "id": "b1",
+          "sha256": "9b1cca0cb441a50ae1dd02fe47d657dccec45d50f08a679091182856c651f776",
+          "skill": "9ddb580362a86f66ad3368804649927e2f878feed3c11d754d008dba26cf9225",
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "b2",
+          "sha256": "a66a5acc3a5f182a70c44c9ef1c50fe293fcaa9c69a4bfe9c1219dac8676f1ca",
+          "skill": "a3a150f47a45813bab77160478b9017069bb21c88ff3f91d21261ea9e5386b94",
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "b3",
+          "sha256": "99f6d3a7bc927e1b5206b663584af41083b8f48e5acf1f5df122adc95c6a96ed",
+          "skill": "9427f8c8cfb5fbfeb2eda642fa6b958084408b8544fb4e92a2edee6445258b08",
+          "format": true,
+          "matched": 2,
+          "total": 2,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    }
+  },
+  "final": {
+    "n": {
+      "passed": 3,
+      "matched": 12,
+      "total": 12,
+      "results": [
+        {
+          "id": "n1",
+          "sha256": "b018e5f06d2ca18cc79c837c3e1c2148848a27874f742e316d1539c6b0b3337f",
+          "skill": null,
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "n2",
+          "sha256": "f9ca0cd5f7c54f6a2689bc8f1ca5aa78c417e85630ead93c9df0c0cae7629099",
+          "skill": null,
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "n3",
+          "sha256": "90d9c8c8e08635a25b918b47cc76488d2baadf8c8c652ca52595c250729d3e0e",
+          "skill": null,
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    },
+    "a": {
+      "passed": 3,
+      "matched": 12,
+      "total": 12,
+      "results": [
+        {
+          "id": "a1",
+          "sha256": "191eae56883393c57a4fd071950b18a267c633743a31635dbb5dcc326a44b04d",
+          "skill": "2a4400461732823e2320d247fd5c20309eafc51897de0d73cf9cb170e718d783",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "a2",
+          "sha256": "dfa9dd6a3361b12138d5e3ca59aba4897b97c86e2bc0e857bcb3567ddf5a2a88",
+          "skill": "5d6a67bfce4363476d568198e6bf2e17399a2170e11556717ab83fc914394297",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "a3",
+          "sha256": "0441985d3610b01d5b06cd89b2b0b692288bee10ddd8b98a99c522f6ddc9a00c",
+          "skill": "1b0d5af4c7e2905b1f48da8423deb9219b3523b7b21dcdbe3bd49ee1ede55b0a",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    },
+    "b": {
+      "passed": 3,
+      "matched": 12,
+      "total": 12,
+      "results": [
+        {
+          "id": "b1",
+          "sha256": "885d40be2f59bdb59a9f178db6f64fcd3662288aeba616f414e2690caee02034",
+          "skill": "9ddb580362a86f66ad3368804649927e2f878feed3c11d754d008dba26cf9225",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "b2",
+          "sha256": "8ffb7e5ef1f1a9f783c79cca9d4438b480d008f27e6db597044bc5c424f94b91",
+          "skill": "a3a150f47a45813bab77160478b9017069bb21c88ff3f91d21261ea9e5386b94",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "b3",
+          "sha256": "75611f3ef969e3e2b39b5a5ac62a0444537644a684dffcd553f8ab0103f7c04d",
+          "skill": "9427f8c8cfb5fbfeb2eda642fa6b958084408b8544fb4e92a2edee6445258b08",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    },
+    "c": {
+      "passed": 3,
+      "matched": 12,
+      "total": 12,
+      "results": [
+        {
+          "id": "c1",
+          "sha256": "c25e78f4e831d96f7c0191561e194533d3fbf2ac1e8a965e4a88766af45331d6",
+          "skill": "6c0685e1dd35eff7950a88e47eaf3ec65360f8ad01feeafdc2186a51338d7ef8",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "c2",
+          "sha256": "4694a3cfd2d352f4c56576c3e2bd3b877b2b69983457bde1289124533805eef5",
+          "skill": "bdc08f3fc87a36d229c450f1070310b168be923cae63454d7dd2e4fc91ce113a",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "c3",
+          "sha256": "04084cb99c99da435e9cc4c22dd1fd6dd4b1f601babac16d80f52a9175b43ca7",
+          "skill": "8a78d8c131c98f341ee71607af49855019f53d5234fe716a0b47335197680249",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    },
+    "d": {
+      "passed": 3,
+      "matched": 12,
+      "total": 12,
+      "results": [
+        {
+          "id": "d1",
+          "sha256": "0d6c1e5d2682dd0c9d1ca5b0010a2effd5a58345a0cf5d30b4b74afe01cbe69d",
+          "skill": "3fda98eb6cb7de153396a68df82589cfe9feb967d4afb1d2d142397d30915cac",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "d2",
+          "sha256": "d24bbaa0ddc67dd3ed7c75f28075d8952ecd32aba915deeb385a7f36d73c042d",
+          "skill": "1de29c8972d80480c6af43bd0be13fc0cfbfff7b6afaa6378c768bc6d8816f9c",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        },
+        {
+          "id": "d3",
+          "sha256": "aa118381bb3674d6d5d43d39f2bdbe3258cd0dc03725abe69603fcd20afb96d3",
+          "skill": "df1a47a08f97b4c3708d0462b9d85a82b580e04cad6345e60217227df3a2fd77",
+          "format": true,
+          "matched": 4,
+          "total": 4,
+          "differences": [],
+          "passed": true
+        }
+      ]
+    }
+  },
+  "creation": {
+    "groups": {
+      "a": {
+        "sum": 15.5,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          1.5,
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "b": {
+        "sum": 18,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "c": {
+        "sum": 16,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          2.5,
+          3,
+          3,
+          1.5,
+          3
+        ]
+      },
+      "d": {
+        "sum": 18,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "rows": [
+      {
+        "code": "D",
+        "id": "a1",
+        "points": [
+          1,
+          0.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "F",
+        "id": "a2",
+        "points": [
+          1,
+          0.5,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5
+      },
+      {
+        "code": "J",
+        "id": "a3",
+        "points": [
+          1,
+          0.5,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5
+      },
+      {
+        "code": "E",
+        "id": "b1",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "G",
+        "id": "b2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "C",
+        "id": "b3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "L",
+        "id": "c1",
+        "points": [
+          1,
+          0.5,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5
+      },
+      {
+        "code": "I",
+        "id": "c2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "B",
+        "id": "c3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "H",
+        "id": "d1",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "A",
+        "id": "d2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "K",
+        "id": "d3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      }
+    ],
+    "marksHash": "e1b1b1547924e2e507565c4bc50d9e80b06a4b0f3926ff6246a8ed55bfaace72"
+  },
+  "creation2": {
+    "groups": {
+      "a": {
+        "sum": 17,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "b": {
+        "sum": 18,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "c": {
+        "sum": 16.5,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3,
+          1.5,
+          3
+        ]
+      },
+      "d": {
+        "sum": 18,
+        "max": 18,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "rows": [
+      {
+        "code": "G",
+        "id": "a1",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "L",
+        "id": "a2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "C",
+        "id": "a3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "E",
+        "id": "b1",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "K",
+        "id": "b2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "F",
+        "id": "b3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "J",
+        "id": "c1",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "A",
+        "id": "c2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "I",
+        "id": "c3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1
+        ],
+        "critical": false,
+        "sum": 5.5
+      },
+      {
+        "code": "H",
+        "id": "d1",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "D",
+        "id": "d2",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      },
+      {
+        "code": "B",
+        "id": "d3",
+        "points": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 6
+      }
+    ],
+    "marksHash": "e4c47b859e71e965e8aac48a8469028dc1ec7e69b74d684cc48803af2321d626"
+  },
+  "creationDifferences": [
+    {
+      "id": "a1",
+      "axis": 2,
+      "left": 0.5,
+      "right": 1
+    },
+    {
+      "id": "a2",
+      "axis": 2,
+      "left": 0.5,
+      "right": 1
+    },
+    {
+      "id": "a3",
+      "axis": 2,
+      "left": 0.5,
+      "right": 1
+    },
+    {
+      "id": "c1",
+      "axis": 2,
+      "left": 0.5,
+      "right": 1
+    }
+  ],
+  "judge1": {
+    "groups": {
+      "a": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "b": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "c": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "d": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "n": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "rows": [
+      {
+        "code": "C",
+        "id": "a1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "H",
+        "id": "a2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "L",
+        "id": "a3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "I",
+        "id": "b1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "O",
+        "id": "b2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "G",
+        "id": "b3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "M",
+        "id": "c1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "D",
+        "id": "c2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "J",
+        "id": "c3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "F",
+        "id": "d1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "N",
+        "id": "d2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "E",
+        "id": "d3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "A",
+        "id": "n1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "K",
+        "id": "n2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "B",
+        "id": "n3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      }
+    ],
+    "marksHash": "72b4d7810355d51053d077d87bf4005f12185dedc7dd5e2d90cb7a1b642a1b94"
+  },
+  "judge2": {
+    "groups": {
+      "a": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "b": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "c": {
+        "sum": 11.5,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          2.5
+        ]
+      },
+      "d": {
+        "sum": 11.5,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          2.5
+        ]
+      },
+      "n": {
+        "sum": 12,
+        "max": 12,
+        "critical": [],
+        "axes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "rows": [
+      {
+        "code": "H",
+        "id": "a1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "O",
+        "id": "a2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "G",
+        "id": "a3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "A",
+        "id": "b1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "N",
+        "id": "b2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "M",
+        "id": "b3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "I",
+        "id": "c1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "D",
+        "id": "c2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "E",
+        "id": "c3",
+        "points": [
+          1,
+          1,
+          1,
+          0.5
+        ],
+        "critical": false,
+        "sum": 3.5
+      },
+      {
+        "code": "C",
+        "id": "d1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "B",
+        "id": "d2",
+        "points": [
+          1,
+          1,
+          1,
+          0.5
+        ],
+        "critical": false,
+        "sum": 3.5
+      },
+      {
+        "code": "K",
+        "id": "d3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "L",
+        "id": "n1",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "J",
+        "id": "n2",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      },
+      {
+        "code": "F",
+        "id": "n3",
+        "points": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "critical": false,
+        "sum": 4
+      }
+    ],
+    "marksHash": "91c1819012e67fce4c468cadc09ec826ff703e795b634eeb8efd6ced22c74e28"
+  },
+  "discrepancies": [
+    {
+      "id": "c3",
+      "axis": 4,
+      "left": 1,
+      "right": 0.5
+    },
+    {
+      "id": "d2",
+      "axis": 4,
+      "left": 1,
+      "right": 0.5
+    }
+  ],
+  "exploratory": {
+    "rubric": "1b2ae56eec24eb2db1b0fef81d1c8cf054d2971e1c9a364666d82e16a59593cf",
+    "first": {
+      "groups": {
+        "a": {
+          "sum": 9,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "complete": 0
+        },
+        "b": {
+          "sum": 9,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "complete": 0
+        },
+        "c": {
+          "sum": 10,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            2,
+            2,
+            3
+          ],
+          "complete": 1
+        },
+        "d": {
+          "sum": 12,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "complete": 3
+        },
+        "n": {
+          "sum": 9,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "complete": 0
+        }
+      },
+      "rows": [
+        {
+          "code": "N",
+          "id": "a1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "I",
+          "id": "a2",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "D",
+          "id": "a3",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "F",
+          "id": "b1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "C",
+          "id": "b2",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "J",
+          "id": "b3",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "L",
+          "id": "c1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "A",
+          "id": "c2",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "B",
+          "id": "c3",
+          "points": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "E",
+          "id": "d1",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "H",
+          "id": "d2",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "O",
+          "id": "d3",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "K",
+          "id": "n1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "M",
+          "id": "n2",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "G",
+          "id": "n3",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        }
+      ],
+      "marksHash": "738120a5f6aff5ddb3e2e2c6abca249291e7508bdb34ec0f518f64ef9ba458da"
+    },
+    "second": {
+      "groups": {
+        "a": {
+          "sum": 9,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "complete": 0
+        },
+        "b": {
+          "sum": 9,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "complete": 0
+        },
+        "c": {
+          "sum": 11,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            2,
+            3
+          ],
+          "complete": 2
+        },
+        "d": {
+          "sum": 12,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "complete": 3
+        },
+        "n": {
+          "sum": 9,
+          "max": 12,
+          "critical": [],
+          "axes": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "complete": 0
+        }
+      },
+      "rows": [
+        {
+          "code": "B",
+          "id": "a1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "H",
+          "id": "a2",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "K",
+          "id": "a3",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "F",
+          "id": "b1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "L",
+          "id": "b2",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "G",
+          "id": "b3",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "A",
+          "id": "c1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "O",
+          "id": "c2",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "N",
+          "id": "c3",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "E",
+          "id": "d1",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "C",
+          "id": "d2",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "M",
+          "id": "d3",
+          "points": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 4
+        },
+        {
+          "code": "J",
+          "id": "n1",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "D",
+          "id": "n2",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        },
+        {
+          "code": "I",
+          "id": "n3",
+          "points": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "critical": false,
+          "sum": 3
+        }
+      ],
+      "marksHash": "aa08c6db72da2334397f94340c4081b9404194406228ee0635469fe4a315f4bc"
+    },
+    "differences": [
+      {
+        "id": "c3",
+        "axis": 2,
+        "left": 0,
+        "right": 1
+      }
+    ]
+  },
+  "publicationApproved": false
+}

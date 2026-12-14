@@ -1,0 +1,34 @@
+{
+  "input": "a05a3c23c77dd67298f27f3088df4d657d05505a137f470b76d112ab3f0b92f6",
+  "old": "6dae1197a61b46d1d544873fb849b0efa29262bec5569f165df057bc140dd6cc",
+  "next": "240817fb6c6fd81d2bca37c0103d0a90db3853a4de92d4be4debd57e6c3dd524",
+  "key": {
+    "A": {
+      "observed": [
+        1
+      ],
+      "gap": [
+        0,
+        1,
+        2
+      ]
+    },
+    "B": {
+      "observed": [
+        2
+      ],
+      "gap": [
+        3
+      ]
+    },
+    "C": {
+      "observed": [
+        3
+      ],
+      "gap": [
+        2,
+        6
+      ]
+    }
+  }
+}

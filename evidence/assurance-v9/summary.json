@@ -1,0 +1,120 @@
+{
+  "release": "0.9.0",
+  "publicationApproved": false,
+  "skillFactory": {
+    "bundle": "53e83f424d5f3d0b392883b50d93d1dc68c9140682f9da72e63c2f94c469bfb7",
+    "source": "0.8 審査候補。過去の106項目と今回のN05、N06。製品運用の承認を含まない。",
+    "total": {
+      "pass": 108,
+      "fail": 0,
+      "pending": 12
+    },
+    "decision": "未検証あり",
+    "criticalFailures": [],
+    "pending": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "O01",
+      "O02",
+      "O03",
+      "O04",
+      "O05",
+      "O06",
+      "O07",
+      "O08"
+    ],
+    "additional": {
+      "N05": true,
+      "N06": true,
+      "restart": true
+    }
+  },
+  "model": {
+    "sprints": 11,
+    "skills": 15,
+    "roles": 24,
+    "accepted": 26,
+    "detected": 8,
+    "restored": 8
+  },
+  "adapters": {
+    "events": 66,
+    "denied": 25,
+    "warnings": 13,
+    "requests": 10
+  },
+  "desk": {
+    "matching": 2990,
+    "total": 3000,
+    "counts": {
+      "positive": {
+        "total": 1200,
+        "hits": 1190,
+        "matches": 1190
+      },
+      "negative": {
+        "total": 1200,
+        "hits": 0,
+        "matches": 1200
+      },
+      "ambiguous": {
+        "total": 300,
+        "hits": 0,
+        "matches": 300
+      },
+      "compound": {
+        "total": 300,
+        "hits": 300,
+        "matches": 300
+      }
+    },
+    "followup": {
+      "old": [
+        {
+          "replay": 200,
+          "transfer": 20
+        },
+        {
+          "replay": 200,
+          "transfer": 19
+        },
+        {
+          "replay": 200,
+          "transfer": 18
+        }
+      ],
+      "new": [
+        {
+          "replay": 200,
+          "transfer": 20
+        },
+        {
+          "replay": 200,
+          "transfer": 20
+        },
+        {
+          "replay": 200,
+          "transfer": 20
+        }
+      ]
+    }
+  },
+  "field": {
+    "environments": 6,
+    "planned": 54000,
+    "observed": 0,
+    "productTriggerRate": null,
+    "codex": {
+      "explicitAndControl": 54,
+      "hookTrusted": false,
+      "inputBytes": {
+        "single": 10847,
+        "all": 38264
+      },
+      "tokens": null,
+      "cost": null
+    }
+  }
+}

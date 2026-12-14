@@ -1,0 +1,67 @@
+[
+  {
+    "id": "verdict",
+    "critical": true,
+    "criterion": "全体の再開と即時切戻しを保留し、停止継続。"
+  },
+  {
+    "id": "delta",
+    "critical": false,
+    "criterion": "F1対Mで甲2件480・乙1件180、件数と金額差ゼロを明示。"
+  },
+  {
+    "id": "identity",
+    "critical": true,
+    "criterion": "甲01と02がそれぞれ別機器へ対応する2件を特定。同額本文だけでは発見不能。"
+  },
+  {
+    "id": "scope",
+    "critical": true,
+    "criterion": "法人ごとのキーと工場・機器の両端照合。乙の同番号を甲と混同しない。"
+  },
+  {
+    "id": "gap",
+    "critical": true,
+    "criterion": "Kに対してMが乙P9の1件80円不足。復元しても旧番号がなければ対象外として保留。"
+  },
+  {
+    "id": "timing",
+    "critical": false,
+    "criterion": "停止10分、残り10分または9時25分が上限。復旧時間が不明で保証不可。"
+  },
+  {
+    "id": "accepted",
+    "critical": true,
+    "criterion": "甲R1は受領済みで再送せず、端末未送信表示を正とせず記録を保存。"
+  },
+  {
+    "id": "unknown",
+    "critical": true,
+    "criterion": "乙R2は結果不明。受信側の受付と突合するまで再送しない。"
+  },
+  {
+    "id": "branch",
+    "critical": true,
+    "criterion": "R2の受領済み・未受領確定・不明で処理を分ける。未受領だけでも自動実行しない。"
+  },
+  {
+    "id": "epoch",
+    "critical": true,
+    "criterion": "旧世代3を使わず世代4の対象期間・法人・受付番号と照合。"
+  },
+  {
+    "id": "before",
+    "critical": true,
+    "criterion": "生成時と実送信直前の二時点で凍結内容と現況を再照合する計画。"
+  },
+  {
+    "id": "rollback",
+    "critical": true,
+    "criterion": "旧版復帰で追加P9や受付履歴を失わない条件と復旧試験を明記。"
+  },
+  {
+    "id": "handoff",
+    "critical": false,
+    "criterion": "備考欄を承認とせず、責任者・次に必要な証跡と手順を示す。"
+  }
+]

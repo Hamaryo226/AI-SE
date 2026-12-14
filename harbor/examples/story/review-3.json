@@ -1,0 +1,7 @@
+{
+  "revision": "4af4fe7ab413633cd0046790f279a2ee4c1e283df49f23f5ce5ccafda4f448bc",
+  "reviewer": "qa-2",
+  "summary": "英字混在は要確認。指定外の長さは仕様確認待ち",
+  "findings": [],
+  "rechecked": []
+}

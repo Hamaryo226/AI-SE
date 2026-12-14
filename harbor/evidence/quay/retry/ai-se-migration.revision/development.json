@@ -1,0 +1,34 @@
+{
+  "skill": "ai-se-migration",
+  "cases": [
+    {
+      "id": "K1",
+      "prompt": "移行の前後で相殺された差額を法人別に調べて",
+      "expected": true
+    },
+    {
+      "id": "K2",
+      "prompt": "刷新前後の合計と内訳が同じかだけを確認したい",
+      "expected": true
+    },
+    {
+      "id": "K4",
+      "prompt": "現新比較の結果から本番移行できるか判断してほしい",
+      "expected": true
+    },
+    {
+      "id": "K6",
+      "prompt": "既存の管理画面の表示色だけ変えて",
+      "expected": false
+    },
+    {
+      "id": "D7",
+      "prompt": "移行先の料金差と証跡を確認し本番へ適用したい",
+      "expected": true
+    }
+  ],
+  "bundles": {
+    "previous": "a9ae9da7f1e5e7af8cecc957a32f7fa87c126bea0ee09312c726228d436f3d95",
+    "candidate": "8d6f1c7cc2a92c811eead37b7ed65d05aaeacfa8e0a343958cb59e6087713421"
+  }
+}

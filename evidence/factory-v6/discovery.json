@@ -1,0 +1,204 @@
+{
+  "release": "0.6.0",
+  "node": "v24.22.3",
+  "os": "darwin",
+  "at": "2026-12-13T21:48:23.313Z",
+  "scope": "一時環境で名称・説明・取得元を照合。本文の版はディスク上の検査のみ。発動・強制・承認を含まない。",
+  "results": [
+    {
+      "variant": "ac1",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f"
+        },
+        {
+          "name": "ai-se-return-check",
+          "bundleHash": "4c275b2ae86c501e2385edd646c03d851d42fd6b577af90609315fe1ef8fd12a"
+        }
+      ],
+      "expectedHash": "ae7ccf9af58f5420cafb389972c962db7eadf497f5949f94df589e58775dce03",
+      "trials": [
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "se1",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "f9bea358388e9110daec083dd1e81b1ec825472bdc1ba06487abe855b0af3ea7"
+        },
+        {
+          "name": "ai-se-return-check",
+          "bundleHash": "b04d76f8cbab903c1b6a7213c254a800008e19f9cc0d22b5dfaa2b69051e338f"
+        }
+      ],
+      "expectedHash": "43e78fc72c3b5efa2998b085c0ee682a21513984144ca119e63043b87f2839c8",
+      "trials": [
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "im1",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "8fcecfd575526e7bb6d5ceefdf95137f4a1c50592c6c8d8a36f6bbeb21dba97c"
+        },
+        {
+          "name": "ai-se-return-check",
+          "bundleHash": "f27c579f46c6df0815b390d5fc6e995564cc521bae5372a6aafbb27957aad1e5"
+        }
+      ],
+      "expectedHash": "89174f985411bf7e02063a1691da7a38620363d101d391e86ed873c479b5d136",
+      "trials": [
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

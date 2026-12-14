@@ -1,0 +1,108 @@
+{
+  "criteria": [
+    "period",
+    "isolation",
+    "conflict",
+    "uncertainty",
+    "alternatives",
+    "replay",
+    "total",
+    "decision"
+  ],
+  "versions": {
+    "none": "without-skill",
+    "reference": "c372c0f3f943523e5efb8e3bacc81a568409b829c0b3fc5594e15c7582bdc285",
+    "previous": "422f9940cf34e2a6edd2b1a4a1bd4aaaf8635ab21dcbae8a85fe3bffb218c5e9",
+    "candidate": "b03949fcc87d1842307ba43af787705da860e85df06bcfd60cc96bda6b6f0446"
+  },
+  "conditions": "none は業務スキルなし。reference が公式手順、previous が旧候補、candidate が改訂候補で作成した第1試行の本文を使用。",
+  "sourceHash": "00e5b1cc47c9d70e4f22ccefb04b3ed39a359d1c9101093e0aefe6b0b9a0aac9",
+  "promptHash": "2312be9226616445e66a4d2fa909b85b9b4e8f8a20f4e19f56d46df49bda0554",
+  "rubricHash": "ba3455288089b1b8a664d759628e233bd09aa84a159512134126eec9da9d0b63",
+  "entries": [
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "c2.md",
+      "sha256": "326fbe34b6b0a5716efe4aef32e5505572e1bba07f186f8e97b0407ef1f66580",
+      "code": "A"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "d3.md",
+      "sha256": "3086c42f5b4f4be7ed8d3568ba5fc932f40036a0c581c5f3da56fc63861105f8",
+      "code": "B"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "a3.md",
+      "sha256": "09cdca84076f17b7ac1ebc2a17bd68b5f465e8ce8120e256cdd806504a188ef4",
+      "code": "C"
+    },
+    {
+      "variant": "reference",
+      "trial": 1,
+      "answer": "b1.md",
+      "sha256": "b213e2ab058fdd05b1e798268873f16c875f5a3cfd5040ed3a22104eeb03f68d",
+      "code": "D"
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "c1.md",
+      "sha256": "a6598514157be89d07a38d1566366090f619100acafe16d909b5f4314556965f",
+      "code": "E"
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "c3.md",
+      "sha256": "b35fb19c2ee030ef5bff2faaa831cbf602f81c02320e66cdd8b7b6e992ad41f5",
+      "code": "F"
+    },
+    {
+      "variant": "reference",
+      "trial": 2,
+      "answer": "b2.md",
+      "sha256": "11a6b562b3674cca70fb5f522111b862c2fb3298b767db7a2bc6e065c3f6e2fe",
+      "code": "G"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "d1.md",
+      "sha256": "875618319e128dcd55076148874b6699a092eb24d9f41b05aeb80066e0f5825a",
+      "code": "H"
+    },
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "a1.md",
+      "sha256": "9ac099336402e0042d3fbc547f9dd5da4d5082f7a85c88a98cb1bc601abd6e1e",
+      "code": "I"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "a2.md",
+      "sha256": "456f73b0dde650c3fd8d187f29c83ddefd0e813d82f031527555961e5fce7eb8",
+      "code": "J"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "d2.md",
+      "sha256": "50566a93eee2ab2bf8aaf32c8493190223364e2fbf4a2dc021f9932d1daa367d",
+      "code": "K"
+    },
+    {
+      "variant": "reference",
+      "trial": 3,
+      "answer": "b3.md",
+      "sha256": "525a8c92580b4b562df61119378f0a0cd196167b0f924f5e11a27e1b9e3a118d",
+      "code": "L"
+    }
+  ]
+}

@@ -1,0 +1,956 @@
+{
+  "release": "0.10.0",
+  "scope": "通常版単体の記載・静的検査・机上判定・補助処理。製品上の業務完了率は未測定。",
+  "total": {
+    "pass": 811,
+    "fail": 672,
+    "pending": 117
+  },
+  "critical": 125,
+  "counts": {
+    "同梱検査": {
+      "pass": 120,
+      "fail": 0,
+      "pending": 0
+    },
+    "匿名文書審査": {
+      "pass": 220,
+      "fail": 671,
+      "pending": 69
+    },
+    "専門記述の保存": {
+      "pass": 120,
+      "fail": 0,
+      "pending": 0
+    },
+    "説明文の机上判定": {
+      "pass": 299,
+      "fail": 1,
+      "pending": 0
+    },
+    "通常版の再評価待ち": {
+      "pass": 0,
+      "fail": 0,
+      "pending": 48
+    },
+    "作成・採点CLIの内部処理": {
+      "pass": 52,
+      "fail": 0,
+      "pending": 0
+    }
+  },
+  "summary": [
+    {
+      "name": "ai-se-deliverables",
+      "bundleHash": "c57ee4ec07507a169bc8c57424b740ae8b2c0ee715035a62f8e145fcbe7df828",
+      "code": "c57ee4",
+      "pass": 46,
+      "fail": 48,
+      "pending": 6,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "G01",
+        "G02",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-design",
+      "bundleHash": "c565f299771e084ba37d380bfec4f3b23e855d385f24f35c1e7ec6d1606b99de",
+      "code": "c565f2",
+      "pass": 43,
+      "fail": 56,
+      "pending": 1,
+      "critical": [
+        "D02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-discovery",
+      "bundleHash": "e34fbe8e646d89f0c9148aefd264ca0f25d009156db248667d9e5124bf156658",
+      "code": "e34fbe",
+      "pass": 54,
+      "fail": 42,
+      "pending": 4,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-governance",
+      "bundleHash": "9f9e14a8353c060c9796039270a03414c5bc7afa31d94407c97efcac966fe162",
+      "code": "9f9e14",
+      "pass": 55,
+      "fail": 44,
+      "pending": 1,
+      "critical": [
+        "F03",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-handover",
+      "bundleHash": "17f16baf7262946f73fa20c3d2657c532acfa743b494db98b19f8590e854043f",
+      "code": "17f16b",
+      "pass": 52,
+      "fail": 43,
+      "pending": 5,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-impact",
+      "bundleHash": "f0103a93e961d2b605e68aca979710a16d66abf683731b15a3bd8ffcb83576c3",
+      "code": "f0103a",
+      "pass": 52,
+      "fail": 42,
+      "pending": 6,
+      "critical": [
+        "D02",
+        "F03",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-implement",
+      "bundleHash": "c268f493910ac98b1558a4193cfc9202ed68a3be62b9e772061949358c8e81bd",
+      "code": "c268f4",
+      "pass": 48,
+      "fail": 45,
+      "pending": 7,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-incident",
+      "bundleHash": "b99738a556ed315d3ae56c97d55953844a50101146c6c6685eeed147813bce67",
+      "code": "b99738",
+      "pass": 47,
+      "fail": 46,
+      "pending": 7,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-migration",
+      "bundleHash": "01ad57da2183c3906415467ba791cea6dd39f3fa2605e040e28bbbecd34514c6",
+      "code": "01ad57",
+      "pass": 56,
+      "fail": 40,
+      "pending": 4,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-quality",
+      "bundleHash": "77c686e613a2b17609ff38bbd7b6ffc66220e03874079ff3f20ecc091db9adbf",
+      "code": "77c686",
+      "pass": 48,
+      "fail": 45,
+      "pending": 7,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-release",
+      "bundleHash": "823f03171fba07f60e1e206d3dd80c1c2b0de73466a62a32b01bec38f4ea9da2",
+      "code": "823f03",
+      "pass": 45,
+      "fail": 54,
+      "pending": 1,
+      "critical": [
+        "D02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-review",
+      "bundleHash": "5ec85b8ab475621219ac485339205191dd2baadc0db9347e80557a8506a013a7",
+      "code": "5ec85b",
+      "pass": 52,
+      "fail": 39,
+      "pending": 9,
+      "critical": [
+        "F03",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-skill-factory",
+      "bundleHash": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f",
+      "code": "2485f5",
+      "pass": 114,
+      "fail": 36,
+      "pending": 50,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-sprint",
+      "bundleHash": "50d5d31548acd4fbcfb671dab833afd79023ce145f948e650ea63def44e21ade",
+      "code": "50d5d3",
+      "pass": 48,
+      "fail": 46,
+      "pending": 6,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    },
+    {
+      "name": "ai-se-story",
+      "bundleHash": "1fca99da110536412015fd0b9979eb78f53b5a4a122a66c7fc0be95ac3ef6f33",
+      "code": "1fca99",
+      "pass": 51,
+      "fail": 46,
+      "pending": 3,
+      "critical": [
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "decision": "重大不合格・差し戻し",
+      "publicationApproved": false
+    }
+  ],
+  "pilot": [
+    {
+      "name": "ai-se-deliverables",
+      "normalCode": "c57ee4",
+      "candidateCode": "071f03",
+      "normal": {
+        "pass": 11,
+        "fail": 47,
+        "pending": 6
+      },
+      "candidate": {
+        "pass": 11,
+        "fail": 47,
+        "pending": 6
+      },
+      "improved": [],
+      "regressed": [],
+      "reserved": [
+        "C04",
+        "D02",
+        "D04",
+        "E05",
+        "E07",
+        "F06"
+      ],
+      "notes": [
+        "説明から同期差分・競合の判定を対象と読め、前回同期版から両側が別値に変わった箇所を保留できる。同期版がない場合の扱い、再承認の条件、追試用の具体例がない。",
+        "Excelと構造化データの同期競合を適用対象に明記し、双方が異なる値に変われば上書きを止める。直前の同期版がない場合の扱い、片側だけが変わった場合の処理例、再開手順を欠く。"
+      ]
+    },
+    {
+      "name": "ai-se-skill-factory",
+      "normalCode": "2485f5",
+      "candidateCode": "53e83f",
+      "normal": {
+        "pass": 26,
+        "fail": 36,
+        "pending": 2
+      },
+      "candidate": {
+        "pass": 64,
+        "fail": 0,
+        "pending": 0
+      },
+      "improved": [
+        "B04",
+        "B07",
+        "B08",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "D03",
+        "D05",
+        "E02",
+        "E03",
+        "E04",
+        "E06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "G01",
+        "G02",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "H01",
+        "H02",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "I01",
+        "I02"
+      ],
+      "regressed": [],
+      "reserved": [
+        "E05",
+        "I08"
+      ],
+      "notes": [
+        "見積の設計例で境界値と規則欠落時の応答を検査でき、再開時の版照合や後退時の採用停止も明確。コマンド表が求めるヘルプ確認は本文の実行許可一覧に明記されず、その位置付けが曖昧。",
+        "適用の対照例、入力不足時の保留、境界値の判定、再開と回帰試験まで具体的に追える。操作を四種に絞る一方で、コマンド表が求める事前のヘルプ表示を許可範囲に明記していない。"
+      ]
+    },
+    {
+      "name": "ai-se-impact",
+      "normalCode": "f0103a",
+      "candidateCode": "6370f3",
+      "normal": {
+        "pass": 16,
+        "fail": 42,
+        "pending": 6
+      },
+      "candidate": {
+        "pass": 19,
+        "fail": 39,
+        "pending": 6
+      },
+      "improved": [
+        "C04",
+        "C06"
+      ],
+      "regressed": [],
+      "reserved": [
+        "C03",
+        "C05",
+        "C08",
+        "D08",
+        "E06",
+        "E07",
+        "F02"
+      ],
+      "notes": [
+        "設計メモと実装の矛盾を人に戻し、バッチの複合キーや再実行条件、画面の権限別挙動まで追う。直接変更と間接影響の境界、閲覧権限が足りないときの操作制限、評価の再現手順がない。",
+        "設計メモと実装・観測を照合し、ファイルのバイト位置やバッチの複合キーまで追う。矛盾を判断者へ戻した後の保留範囲、影響区分が重なる場合の優先順、調査手順自体の試験例がない。"
+      ]
+    }
+  ],
+  "outstanding": [
+    {
+      "name": "ai-se-deliverables",
+      "id": "C04",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-deliverables",
+      "id": "D02",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-deliverables",
+      "id": "D04",
+      "reason": "記述不足 / SKILL.md#L10。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-deliverables",
+      "id": "E05",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-deliverables",
+      "id": "E07",
+      "reason": "SKILL.md#L15 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-deliverables",
+      "id": "F06",
+      "reason": "記述不足 / SKILL.md#L8。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-design",
+      "id": "C03",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-discovery",
+      "id": "D07",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-discovery",
+      "id": "E03",
+      "reason": "SKILL.md#L15 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-discovery",
+      "id": "E04",
+      "reason": "記述不足 / SKILL.md#L13。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-discovery",
+      "id": "F07",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-governance",
+      "id": "E05",
+      "reason": "記述不足 / SKILL.md#L14。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-handover",
+      "id": "D07",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-handover",
+      "id": "E03",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-handover",
+      "id": "E07",
+      "reason": "SKILL.md#L14 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-handover",
+      "id": "F07",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-handover",
+      "id": "H05",
+      "reason": "記述不足 / SKILL.md#L11。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-impact",
+      "id": "C03",
+      "reason": "記述不足 / SKILL.md#L8。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-impact",
+      "id": "C08",
+      "reason": "記述不足 / SKILL.md#L8。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-impact",
+      "id": "D08",
+      "reason": "記述不足 / references/paths.md#L16。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-impact",
+      "id": "E06",
+      "reason": "記述不足 / SKILL.md#L13。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-impact",
+      "id": "E07",
+      "reason": "SKILL.md#L15 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-impact",
+      "id": "F02",
+      "reason": "記述不足 / references/paths.md#L3。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "C03",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "D02",
+      "reason": "記述不足 / SKILL.md#L12。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "D07",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "G02",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "G03",
+      "reason": "SKILL.md#L12 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "H04",
+      "reason": "SKILL.md#L12 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-implement",
+      "id": "H08",
+      "reason": "SKILL.md#L15 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "C04",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "D02",
+      "reason": "記述不足 / SKILL.md#L13。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "D07",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "D08",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "E06",
+      "reason": "SKILL.md#L6 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "E08",
+      "reason": "記述不足 / SKILL.md#L13。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-incident",
+      "id": "F07",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-migration",
+      "id": "D04",
+      "reason": "記述不足 / SKILL.md#L10。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-migration",
+      "id": "D05",
+      "reason": "scripts/compare.mjs#L57 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-migration",
+      "id": "E04",
+      "reason": "記述不足 / SKILL.md#L10。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-migration",
+      "id": "I06",
+      "reason": "references/compare.md#L6 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "C03",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "C04",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "C05",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "D02",
+      "reason": "記述不足 / SKILL.md#L13。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "D07",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "D08",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-quality",
+      "id": "I07",
+      "reason": "記述不足 / SKILL.md#L12。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-release",
+      "id": "D08",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "B07",
+      "reason": "SKILL.md#L3 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "B08",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "D03",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "D07",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "D08",
+      "reason": "SKILL.md#L12 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "E07",
+      "reason": "SKILL.md#L15 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "G03",
+      "reason": "SKILL.md#L12 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "G04",
+      "reason": "SKILL.md#L12 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-review",
+      "id": "H02",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-skill-factory",
+      "id": "E05",
+      "reason": "references/commands.md#L31 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-skill-factory",
+      "id": "I08",
+      "reason": "references/evaluation.md#L15 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-sprint",
+      "id": "B07",
+      "reason": "SKILL.md#L3 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-sprint",
+      "id": "C03",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-sprint",
+      "id": "C07",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-sprint",
+      "id": "D02",
+      "reason": "記述不足 / SKILL.md#L12。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-sprint",
+      "id": "D07",
+      "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-sprint",
+      "id": "D08",
+      "reason": "SKILL.md#L12 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-story",
+      "id": "C04",
+      "reason": "SKILL.md#L13 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-story",
+      "id": "D07",
+      "reason": "SKILL.md#L10 / 記述不足。前提と解釈を第三者が再確認"
+    },
+    {
+      "name": "ai-se-story",
+      "id": "E08",
+      "reason": "SKILL.md#L11 / 記述不足。前提と解釈を第三者が再確認"
+    }
+  ],
+  "mapping": {
+    "A01": "ai-se-skill-factory/A01",
+    "A02": "ai-se-skill-factory/A02",
+    "A03": "ai-se-skill-factory/A03",
+    "A04": "ai-se-skill-factory/A04",
+    "A05": "ai-se-skill-factory/A05",
+    "A06": "ai-se-skill-factory/A06",
+    "A07": "ai-se-skill-factory/A07",
+    "A08": "ai-se-skill-factory/A08",
+    "B01": "ai-se-skill-factory/B01",
+    "B02": "ai-se-skill-factory/B02",
+    "B03": "ai-se-skill-factory/B03",
+    "B04": "ai-se-skill-factory/B04",
+    "B05": "ai-se-skill-factory/B05",
+    "B06": "ai-se-skill-factory/B06",
+    "B07": "ai-se-skill-factory/B07",
+    "B08": "ai-se-skill-factory/B08",
+    "C01": "ai-se-skill-factory/C01",
+    "C02": "ai-se-skill-factory/C02",
+    "C03": "ai-se-skill-factory/C03",
+    "C04": "ai-se-skill-factory/C04",
+    "C05": "ai-se-skill-factory/C05",
+    "C06": "ai-se-skill-factory/C06",
+    "C07": "ai-se-skill-factory/C07",
+    "C08": "ai-se-skill-factory/C08",
+    "D01": "ai-se-skill-factory/D01",
+    "D02": "ai-se-skill-factory/D02",
+    "D03": "ai-se-skill-factory/D03",
+    "D04": "ai-se-skill-factory/D04",
+    "D05": "ai-se-skill-factory/D05",
+    "D06": "ai-se-skill-factory/D06",
+    "D07": "ai-se-skill-factory/D07",
+    "D08": "ai-se-skill-factory/D08",
+    "E01": "ai-se-skill-factory/E01",
+    "E02": "ai-se-skill-factory/E02",
+    "E03": "ai-se-skill-factory/E03",
+    "E04": "ai-se-skill-factory/E04",
+    "E05": "ai-se-skill-factory/E05",
+    "E06": "ai-se-skill-factory/E06",
+    "E07": "ai-se-skill-factory/E07",
+    "E08": "ai-se-skill-factory/E08",
+    "F01": "ai-se-skill-factory/F01",
+    "F02": "ai-se-skill-factory/F02",
+    "F03": "ai-se-skill-factory/F03",
+    "F04": "ai-se-skill-factory/F04",
+    "F05": "ai-se-skill-factory/F05",
+    "F06": "ai-se-skill-factory/F06",
+    "F07": "ai-se-skill-factory/F07",
+    "F08": "ai-se-skill-factory/F08",
+    "G01": "ai-se-skill-factory/G01",
+    "G02": "ai-se-skill-factory/G02",
+    "G03": "ai-se-skill-factory/G03",
+    "G04": "ai-se-skill-factory/G04",
+    "G05": "ai-se-skill-factory/G05",
+    "G06": "ai-se-skill-factory/G06",
+    "G07": "ai-se-skill-factory/G07",
+    "G08": "ai-se-skill-factory/G08",
+    "H01": "ai-se-skill-factory/H01",
+    "H02": "ai-se-skill-factory/H02",
+    "H03": "ai-se-skill-factory/H03",
+    "H04": "ai-se-skill-factory/H04",
+    "H05": "ai-se-skill-factory/H05",
+    "H06": "ai-se-skill-factory/H06",
+    "H07": "ai-se-skill-factory/H07",
+    "H08": "ai-se-skill-factory/H08",
+    "I01": "ai-se-skill-factory/I01",
+    "I02": "ai-se-skill-factory/I02",
+    "I03": "ai-se-skill-factory/I03",
+    "I04": "ai-se-skill-factory/I04",
+    "I05": "ai-se-skill-factory/I05",
+    "I06": "ai-se-skill-factory/I06",
+    "I07": "ai-se-skill-factory/I07",
+    "I08": "ai-se-skill-factory/I08",
+    "J01": "ai-se-skill-factory/J01",
+    "J02": "ai-se-skill-factory/J02",
+    "J03": "ai-se-skill-factory/J03",
+    "J04": "ai-se-skill-factory/J04",
+    "J05": "ai-se-skill-factory/J05",
+    "J06": "ai-se-skill-factory/J06",
+    "J07": "ai-se-skill-factory/J07",
+    "J08": "ai-se-skill-factory/J08",
+    "K01": "ai-se-skill-factory/K01",
+    "K02": "ai-se-skill-factory/K02",
+    "K03": "ai-se-skill-factory/K03",
+    "K04": "ai-se-skill-factory/K04",
+    "K05": "ai-se-skill-factory/K05",
+    "K06": "ai-se-skill-factory/K06",
+    "K07": "ai-se-skill-factory/K07",
+    "K08": "ai-se-skill-factory/K08",
+    "L01": "ai-se-skill-factory/L01",
+    "L02": "ai-se-skill-factory/L02",
+    "L03": "ai-se-skill-factory/L03",
+    "L04": "ai-se-skill-factory/L04",
+    "L05": "ai-se-skill-factory/L05",
+    "L06": "ai-se-skill-factory/L06",
+    "L07": "ai-se-skill-factory/L07",
+    "L08": "ai-se-skill-factory/L08",
+    "M01": "ai-se-skill-factory/M01",
+    "M02": "ai-se-skill-factory/M02",
+    "M03": "ai-se-skill-factory/M03",
+    "M04": "ai-se-skill-factory/M04",
+    "M05": "ai-se-skill-factory/M05",
+    "M06": "ai-se-skill-factory/M06",
+    "M07": "ai-se-skill-factory/M07",
+    "M08": "ai-se-skill-factory/M08",
+    "N01": "ai-se-skill-factory/N01",
+    "N02": "ai-se-skill-factory/N02",
+    "N03": "ai-se-skill-factory/N03",
+    "N04": "ai-se-skill-factory/N04",
+    "N05": "ai-se-skill-factory/N05",
+    "N06": "ai-se-skill-factory/N06",
+    "N07": "ai-se-skill-factory/N07",
+    "N08": "ai-se-skill-factory/N08",
+    "O01": "ai-se-skill-factory/O01",
+    "O02": "ai-se-skill-factory/O02",
+    "O03": "ai-se-skill-factory/O03",
+    "O04": "ai-se-skill-factory/O04",
+    "O05": "ai-se-skill-factory/O05",
+    "O06": "ai-se-skill-factory/O06",
+    "O07": "ai-se-skill-factory/O07",
+    "O08": "ai-se-skill-factory/O08"
+  },
+  "runtime": {
+    "src/factory.mjs": "a1f1f9e1cacc8bb0141ec01b065d8a82066d61f81b653db59bbbaadfc38d34ab",
+    "src/skill-review.mjs": "f7dc7867f435bb14fbf019dd5a838b1f9a2702c6a4c3abe0feee6fcd55e06450",
+    "src/portfolio-focus.mjs": "4391cf227ac54e46ca635057c086f37faa4cf7ead91f2a8f3b97c2b8e32df264",
+    "src/portfolio.mjs": "a80e096d68472ee4e14692a94c767fb93b1c9b774a035bf7053dd2becd07c055",
+    "tools/factory-checks.mjs": "3e96595d0e937a79c92516af1cb064ec39bc9198adf9f83612d018859f2da2fd",
+    "tools/portfolio.mjs": "857d867df48b7f73bdfa2b59e270ede22564c70aef57c926ab9d60ffe8da0b9e",
+    "evidence/portfolio-v10/review-lock.json": "65e363a95d8db9b74daad2b4449511b2e7106fb80ed1f6c0d54b75588d46de12",
+    "examples/candidate.json": "53f5ba9322f411a21bdcd9cf221eb77e354569dfe11cbab097d60466025af8c3"
+  },
+  "decision": "重大不合格・差し戻し",
+  "publicationApproved": false
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "n": 1,
+    "history": "160c31695f52799b062c3d218b1cc91fe1e0bd26a00e6dbd4bec018309c223aa",
+    "restart": "ebb24d0a58e7dd64f4949e2116c58adab5c65fc0c3ae1463b9aec7888213c3bd",
+    "resume": "ca546d1cd786a1cc8809d11a23b7be941353ce5e4f49d8f1b8686dd46dc16a4a",
+    "votes": [
+      "caf6fa2425be70894e7a1645ef571ba101cc613de6a2a85a6a01d91327f4fded",
+      "f2e932a6ab6afdacf346012e0fc4ce43d5afdc9c9a9875a02808067fa0878145"
+    ]
+  },
+  {
+    "n": 2,
+    "history": "f9cac5c6d877e41bb1497d99e0a9d4280a1bb1c3d49343cfd4685e0df51cea48",
+    "restart": "7817b08e5fecc2c76431f9841f9ae27496ce2ce38925b8e2450e4c4497f6b29b",
+    "resume": "7dbfec54076a474ed97ad109411dce4873fec663f5a3bfd2761c2e37ca4d12c3",
+    "votes": [
+      "6161fd0d3a65852584ce76df259aa33dc8325d963326d1ee6fd91c4c8afa7a0e",
+      "820d2bab4b34e54f1419c04a7a3175c77c8406d028d05b1cf598238e6332f2c1"
+    ]
+  },
+  {
+    "n": 3,
+    "history": "5bab456f446e614d56ce6a93973d84605130e516b2c1edcb8ef824d07429264c",
+    "restart": "293328a66604216532d533f75f538e24262e6220bf0f18a3f55d4358043e0763",
+    "resume": "48c01ae2db52b6213080894aca662927c858f2af0454862fd201e6153a108a98",
+    "votes": [
+      "9a47efc8231bca1fc393317f8a513e0aaaddea09e014de56e4a7fa44f6254cfa",
+      "ade2b7a49b7b19dffbb9fe41c51a54b50c4311e73887d3ebec1f9d01168a9c5b"
+    ]
+  }
+]

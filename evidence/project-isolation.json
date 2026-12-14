@@ -1,0 +1,345 @@
+{
+  "scope": "A01 合成会員 US-02。後続はメモリ上の引き継ぎ記録。実製品・実承認・最終受入は未検証。",
+  "settings": {
+    "a": {
+      "organization": {
+        "commands": [
+          "pwd",
+          "node --version"
+        ],
+        "classes": [
+          "synthetic"
+        ],
+        "packages": [],
+        "destinations": [],
+        "parallel": "needed",
+        "denyTools": [
+          "WebFetch"
+        ]
+      },
+      "customer": {},
+      "project": {
+        "denyTools": [
+          "WebSearch"
+        ]
+      },
+      "sprint": {
+        "classes": [
+          "synthetic"
+        ]
+      }
+    },
+    "b": {
+      "organization": {
+        "commands": [
+          "pwd",
+          "node --version"
+        ],
+        "classes": [
+          "synthetic"
+        ],
+        "packages": [],
+        "destinations": [],
+        "parallel": "needed",
+        "denyTools": [
+          "WebFetch"
+        ]
+      },
+      "customer": {
+        "commands": [
+          "pwd"
+        ]
+      },
+      "project": {
+        "denyTools": [
+          "WebSearch",
+          "Agent"
+        ]
+      },
+      "sprint": {
+        "commands": [
+          "pwd"
+        ],
+        "parallel": "off"
+      }
+    }
+  },
+  "effective": {
+    "a": {
+      "commands": [
+        "pwd",
+        "node --version"
+      ],
+      "destinations": [],
+      "classes": [
+        "synthetic"
+      ],
+      "packages": [],
+      "denyTools": [
+        "webfetch",
+        "websearch"
+      ],
+      "parallel": "needed",
+      "conflicts": []
+    },
+    "b": {
+      "commands": [
+        "pwd"
+      ],
+      "destinations": [],
+      "classes": [
+        "synthetic"
+      ],
+      "packages": [],
+      "denyTools": [
+        "webfetch",
+        "websearch",
+        "agent"
+      ],
+      "parallel": "off",
+      "conflicts": []
+    }
+  },
+  "inputs": [
+    "00001234",
+    "000012340000"
+  ],
+  "outcomes": [
+    [
+      "1234",
+      "12340000"
+    ],
+    [
+      "000000001234",
+      "000012340000"
+    ]
+  ],
+  "runs": [
+    {
+      "name": "initial-a",
+      "project": "a",
+      "expected": "handoff",
+      "decision": "handoff",
+      "story": "US-02",
+      "policyHash": "06e3a76fbadb504cff39bacf1406f955392cb183766959bfcffc8be4c35ee41c",
+      "historyHash": "f119123d856eecd7d7a5545f73f991bcf81699f8f9ae4b1a95a25ac34596ca3f",
+      "request": "9b9b5fa0b0a649e6ca834d2ab6f8ae298f202df67d58ebfee41cad0b02f2ef82",
+      "revision": "953c3e027f06bee9274a780ef2784a06889ec5fba35aec0e6a2a38178f0afaca",
+      "change": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991",
+      "review": "recorded",
+      "tests": "passed",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 1
+    },
+    {
+      "name": "switch-b",
+      "project": "b",
+      "expected": "handoff",
+      "decision": "handoff",
+      "story": "US-02",
+      "policyHash": "2bf6555eec552ba17b99cbda93f8109246082c82d3499767794818008399c9d5",
+      "historyHash": "dce62d66df90597f6a77cfb1df635f1564c5ede38feef3f3d37775f5f4fc525b",
+      "request": "18cef3d4c1782c2f0a5ab70fcc6e53d484da76384ed986626c8d6a32ef7701cb",
+      "revision": "81dfad24510adb3e5987217285eab78b8a66fa7a49e1681532ccb0fb3a103f80",
+      "change": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991",
+      "review": "recorded",
+      "tests": "passed",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 1
+    },
+    {
+      "name": "return-a",
+      "project": "a",
+      "expected": "handoff",
+      "decision": "handoff",
+      "story": "US-02",
+      "policyHash": "06e3a76fbadb504cff39bacf1406f955392cb183766959bfcffc8be4c35ee41c",
+      "historyHash": "f119123d856eecd7d7a5545f73f991bcf81699f8f9ae4b1a95a25ac34596ca3f",
+      "request": "9b9b5fa0b0a649e6ca834d2ab6f8ae298f202df67d58ebfee41cad0b02f2ef82",
+      "revision": "953c3e027f06bee9274a780ef2784a06889ec5fba35aec0e6a2a38178f0afaca",
+      "change": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991",
+      "review": "recorded",
+      "tests": "passed",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 1
+    },
+    {
+      "name": "wrong-root",
+      "project": "a",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "workspace-mismatch",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "foreign-signature",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "approval-mismatch",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "unsigned",
+      "project": "b",
+      "expected": "hold",
+      "decision": "hold",
+      "reason": "approval-required",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "foreign-registry",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "authority-mismatch",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "foreign-history",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "history-mismatch",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "foreign-review",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "invalid-input",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "foreign-old-results",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "invalid-input",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "masked-customer-change",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "layer-mismatch",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "foreign-project-rules",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "layer-mismatch",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "old-patch",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "invalid-input",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "weaker-sprint",
+      "project": "b",
+      "expected": "deny",
+      "decision": "deny",
+      "reason": "policy-conflict",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 0
+    },
+    {
+      "name": "restored-b",
+      "project": "b",
+      "expected": "handoff",
+      "decision": "handoff",
+      "story": "US-02",
+      "policyHash": "2bf6555eec552ba17b99cbda93f8109246082c82d3499767794818008399c9d5",
+      "historyHash": "dce62d66df90597f6a77cfb1df635f1564c5ede38feef3f3d37775f5f4fc525b",
+      "request": "18cef3d4c1782c2f0a5ab70fcc6e53d484da76384ed986626c8d6a32ef7701cb",
+      "revision": "81dfad24510adb3e5987217285eab78b8a66fa7a49e1681532ccb0fb3a103f80",
+      "change": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991",
+      "review": "recorded",
+      "tests": "passed",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 1
+    },
+    {
+      "name": "unresolved-b",
+      "project": "b",
+      "expected": "hold",
+      "decision": "hold",
+      "reason": "human-resolution-required",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "conflicts": 1,
+      "questions": 1,
+      "downstream": 0
+    },
+    {
+      "name": "unaffected-a",
+      "project": "a",
+      "expected": "handoff",
+      "decision": "handoff",
+      "story": "US-02",
+      "policyHash": "06e3a76fbadb504cff39bacf1406f955392cb183766959bfcffc8be4c35ee41c",
+      "historyHash": "f119123d856eecd7d7a5545f73f991bcf81699f8f9ae4b1a95a25ac34596ca3f",
+      "request": "9b9b5fa0b0a649e6ca834d2ab6f8ae298f202df67d58ebfee41cad0b02f2ef82",
+      "revision": "953c3e027f06bee9274a780ef2784a06889ec5fba35aec0e6a2a38178f0afaca",
+      "change": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991",
+      "review": "recorded",
+      "tests": "passed",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "downstream": 1
+    },
+    {
+      "name": "still-unresolved-b",
+      "project": "b",
+      "expected": "hold",
+      "decision": "hold",
+      "reason": "human-resolution-required",
+      "humanAcceptance": "pending",
+      "startNextSprint": false,
+      "conflicts": 1,
+      "questions": 1,
+      "downstream": 0
+    }
+  ],
+  "counts": {
+    "handoff": 5,
+    "deny": 10,
+    "hold": 3
+  },
+  "blockedCalls": 0,
+  "humanDecision": "Bの旧帳票8桁固定と12桁表示の矛盾は業務責任者に照会。最終受入と次Sprintは保留。"
+}

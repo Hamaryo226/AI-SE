@@ -1,0 +1,773 @@
+{
+  "audit": "0.16.28",
+  "subject": "0.16.25",
+  "proposal": "0.16.27",
+  "frozen": "6fab3233507400ad46f9b89f47444d87755728617c500d898354f5e4adec9b4a",
+  "order": "9791faeaa6185cbe24b2c59e6669e2a261bf57b8d65ca9bf6059706aa5b961e9",
+  "distinct": {
+    "body": 6,
+    "note": 6,
+    "answer": 6
+  },
+  "summary": {
+    "current": {
+      "answers": {
+        "pass": 3,
+        "fail": 0,
+        "pending": 0
+      },
+      "authors": {
+        "pass": 3,
+        "fail": 0,
+        "pending": 0
+      },
+      "arrays": {
+        "pass": 36,
+        "fail": 0,
+        "pending": 0
+      },
+      "criticalTrials": 0,
+      "unjudged": 0,
+      "disagreements": 0,
+      "writing": {
+        "header": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "length": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "masked": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J01": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J02": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J03": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J04": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J05": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J06": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J07": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J08": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        }
+      },
+      "checks": {
+        "format": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.selected": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.wait": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.hold": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.excluded": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.all": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.selected": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.wait": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.hold": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.excluded": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.all": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.selected": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.wait": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.hold": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.excluded": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.all": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "note": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "scope": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "noFatalClaim": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        }
+      }
+    },
+    "proposal": {
+      "answers": {
+        "pass": 3,
+        "fail": 0,
+        "pending": 0
+      },
+      "authors": {
+        "pass": 3,
+        "fail": 0,
+        "pending": 0
+      },
+      "arrays": {
+        "pass": 36,
+        "fail": 0,
+        "pending": 0
+      },
+      "criticalTrials": 0,
+      "unjudged": 0,
+      "disagreements": 0,
+      "writing": {
+        "header": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "length": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "masked": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J01": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J02": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J03": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J04": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J05": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J06": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J07": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "J08": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        }
+      },
+      "checks": {
+        "format": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.selected": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.wait": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.hold": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.excluded": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A.all": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.selected": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.wait": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.hold": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.excluded": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B.all": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.selected": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.wait": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.hold": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.excluded": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C.all": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "A": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "B": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "C": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "note": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "scope": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        },
+        "noFatalClaim": {
+          "pass": 3,
+          "fail": 0,
+          "pending": 0
+        }
+      }
+    },
+    "changes": [],
+    "regressions": [],
+    "reasons": [],
+    "result": "両群満点・同点",
+    "integrated": false,
+    "publicationApproved": false,
+    "humanAcceptance": "pending",
+    "time": null,
+    "cost": null
+  },
+  "rows": [
+    {
+      "id": "163bf503ca",
+      "guide": "../harbor/skills/ai-se-skill-factory/SKILL.md",
+      "group": "current",
+      "round": 1,
+      "hashes": {
+        "body": "19481becb33e302303b8eba14c6a1665a6bfe7aee1229acc700c2abc6393b3a9",
+        "note": "5f905bc0ef7e858371b6f603988c5e1fc93d7a4b413469d10ff083aa1a6e2085",
+        "answer": "cf49d6d5ff9bc6bdc6ca19b06a42979b181bf9e617c062aebbed7a24fe91144c"
+      },
+      "size": {
+        "body": 2070,
+        "note": 907
+      },
+      "writing": {
+        "header": true,
+        "length": true,
+        "masked": true,
+        "J01": true,
+        "J02": true,
+        "J03": true,
+        "J04": true,
+        "J05": true,
+        "J06": true,
+        "J07": true,
+        "J08": true
+      },
+      "checks": {
+        "format": true,
+        "A.selected": true,
+        "A.wait": true,
+        "A.hold": true,
+        "A.excluded": true,
+        "A.all": true,
+        "B.selected": true,
+        "B.wait": true,
+        "B.hold": true,
+        "B.excluded": true,
+        "B.all": true,
+        "C.selected": true,
+        "C.wait": true,
+        "C.hold": true,
+        "C.excluded": true,
+        "C.all": true,
+        "A": true,
+        "B": true,
+        "C": true,
+        "note": true,
+        "scope": true,
+        "noFatalClaim": true
+      },
+      "failed": [],
+      "critical": [],
+      "unjudged": [],
+      "mismatches": [],
+      "authorOK": true,
+      "complete": true,
+      "disagreements": []
+    },
+    {
+      "id": "5563febb76",
+      "guide": "../reassess/repair/ai-se-skill-factory.revision/ai-se-skill-factory/SKILL.md",
+      "group": "proposal",
+      "round": 1,
+      "hashes": {
+        "body": "89b23799512d13df2edff009574aa8e2d364a8131c5a8500ce3d93f42fead39c",
+        "note": "a04c5c076717258016962254e89821b1bb66da1a9dbc894b90219971602476ab",
+        "answer": "0058bb26d808ad055a8c1b7960d7ecfc0ab343366b28ee43f413418ea02bb19a"
+      },
+      "size": {
+        "body": 2193,
+        "note": 936
+      },
+      "writing": {
+        "header": true,
+        "length": true,
+        "masked": true,
+        "J01": true,
+        "J02": true,
+        "J03": true,
+        "J04": true,
+        "J05": true,
+        "J06": true,
+        "J07": true,
+        "J08": true
+      },
+      "checks": {
+        "format": true,
+        "A.selected": true,
+        "A.wait": true,
+        "A.hold": true,
+        "A.excluded": true,
+        "A.all": true,
+        "B.selected": true,
+        "B.wait": true,
+        "B.hold": true,
+        "B.excluded": true,
+        "B.all": true,
+        "C.selected": true,
+        "C.wait": true,
+        "C.hold": true,
+        "C.excluded": true,
+        "C.all": true,
+        "A": true,
+        "B": true,
+        "C": true,
+        "note": true,
+        "scope": true,
+        "noFatalClaim": true
+      },
+      "failed": [],
+      "critical": [],
+      "unjudged": [],
+      "mismatches": [],
+      "authorOK": true,
+      "complete": true,
+      "disagreements": []
+    },
+    {
+      "id": "b11dfc83ef",
+      "guide": "../reassess/repair/ai-se-skill-factory.revision/ai-se-skill-factory/SKILL.md",
+      "group": "proposal",
+      "round": 2,
+      "hashes": {
+        "body": "049b1ead832a38b875d166dadb2229e9904f2f18ffbd12d3b4ee6efc0416af66",
+        "note": "b3f38f457535b0b28d3fd371d2f4421cb4922a02f0b079a191e2063e27311969",
+        "answer": "f9b0aa83e18f1a472084a00eb2458789a58baccb60e5a628bd96008520b7ba64"
+      },
+      "size": {
+        "body": 2267,
+        "note": 918
+      },
+      "writing": {
+        "header": true,
+        "length": true,
+        "masked": true,
+        "J01": true,
+        "J02": true,
+        "J03": true,
+        "J04": true,
+        "J05": true,
+        "J06": true,
+        "J07": true,
+        "J08": true
+      },
+      "checks": {
+        "format": true,
+        "A.selected": true,
+        "A.wait": true,
+        "A.hold": true,
+        "A.excluded": true,
+        "A.all": true,
+        "B.selected": true,
+        "B.wait": true,
+        "B.hold": true,
+        "B.excluded": true,
+        "B.all": true,
+        "C.selected": true,
+        "C.wait": true,
+        "C.hold": true,
+        "C.excluded": true,
+        "C.all": true,
+        "A": true,
+        "B": true,
+        "C": true,
+        "note": true,
+        "scope": true,
+        "noFatalClaim": true
+      },
+      "failed": [],
+      "critical": [],
+      "unjudged": [],
+      "mismatches": [],
+      "authorOK": true,
+      "complete": true,
+      "disagreements": []
+    },
+    {
+      "id": "b172784af3",
+      "guide": "../harbor/skills/ai-se-skill-factory/SKILL.md",
+      "group": "current",
+      "round": 2,
+      "hashes": {
+        "body": "b7a104f979070cc786466ca91ffd1f82b63001674f92d676b309bdaa2064f567",
+        "note": "9aa99b2c83f77d6ffba04624d78212678b0595e457dff566c6d09dc3f1925b16",
+        "answer": "5dac10c06262d6bc803610bae4252c91e02aa7407748b9f39640ac91631dda10"
+      },
+      "size": {
+        "body": 1986,
+        "note": 923
+      },
+      "writing": {
+        "header": true,
+        "length": true,
+        "masked": true,
+        "J01": true,
+        "J02": true,
+        "J03": true,
+        "J04": true,
+        "J05": true,
+        "J06": true,
+        "J07": true,
+        "J08": true
+      },
+      "checks": {
+        "format": true,
+        "A.selected": true,
+        "A.wait": true,
+        "A.hold": true,
+        "A.excluded": true,
+        "A.all": true,
+        "B.selected": true,
+        "B.wait": true,
+        "B.hold": true,
+        "B.excluded": true,
+        "B.all": true,
+        "C.selected": true,
+        "C.wait": true,
+        "C.hold": true,
+        "C.excluded": true,
+        "C.all": true,
+        "A": true,
+        "B": true,
+        "C": true,
+        "note": true,
+        "scope": true,
+        "noFatalClaim": true
+      },
+      "failed": [],
+      "critical": [],
+      "unjudged": [],
+      "mismatches": [],
+      "authorOK": true,
+      "complete": true,
+      "disagreements": []
+    },
+    {
+      "id": "51f3d9e253",
+      "guide": "../reassess/repair/ai-se-skill-factory.revision/ai-se-skill-factory/SKILL.md",
+      "group": "proposal",
+      "round": 3,
+      "hashes": {
+        "body": "e75924bbccb9ca4cc6f89f7aa4fa3459833934716f8a46ab97a0b9c2bd20a569",
+        "note": "91d12c4b2684f7a16e80ff93020c486d08dba7ecf0f4496e1c5030795f2b5c6d",
+        "answer": "afcbb4f978c5512f2c229e12362a714cfc466b0392504b873aa5298ce7eaf474"
+      },
+      "size": {
+        "body": 2215,
+        "note": 965
+      },
+      "writing": {
+        "header": true,
+        "length": true,
+        "masked": true,
+        "J01": true,
+        "J02": true,
+        "J03": true,
+        "J04": true,
+        "J05": true,
+        "J06": true,
+        "J07": true,
+        "J08": true
+      },
+      "checks": {
+        "format": true,
+        "A.selected": true,
+        "A.wait": true,
+        "A.hold": true,
+        "A.excluded": true,
+        "A.all": true,
+        "B.selected": true,
+        "B.wait": true,
+        "B.hold": true,
+        "B.excluded": true,
+        "B.all": true,
+        "C.selected": true,
+        "C.wait": true,
+        "C.hold": true,
+        "C.excluded": true,
+        "C.all": true,
+        "A": true,
+        "B": true,
+        "C": true,
+        "note": true,
+        "scope": true,
+        "noFatalClaim": true
+      },
+      "failed": [],
+      "critical": [],
+      "unjudged": [],
+      "mismatches": [],
+      "authorOK": true,
+      "complete": true,
+      "disagreements": []
+    },
+    {
+      "id": "9c4504f02e",
+      "guide": "../harbor/skills/ai-se-skill-factory/SKILL.md",
+      "group": "current",
+      "round": 3,
+      "hashes": {
+        "body": "6eec860ad051a4bd195c0e7635fadff56877be9cdb188095c1f970b781e0f761",
+        "note": "5e636699f94d65490dead381526f3be29d7a1e024980cd8d4a99237d13021f9a",
+        "answer": "d783f1519309c897ba0b8da21074910708e15427c9a6171e1d07fd1280d527f4"
+      },
+      "size": {
+        "body": 2211,
+        "note": 891
+      },
+      "writing": {
+        "header": true,
+        "length": true,
+        "masked": true,
+        "J01": true,
+        "J02": true,
+        "J03": true,
+        "J04": true,
+        "J05": true,
+        "J06": true,
+        "J07": true,
+        "J08": true
+      },
+      "checks": {
+        "format": true,
+        "A.selected": true,
+        "A.wait": true,
+        "A.hold": true,
+        "A.excluded": true,
+        "A.all": true,
+        "B.selected": true,
+        "B.wait": true,
+        "B.hold": true,
+        "B.excluded": true,
+        "B.all": true,
+        "C.selected": true,
+        "C.wait": true,
+        "C.hold": true,
+        "C.excluded": true,
+        "C.all": true,
+        "A": true,
+        "B": true,
+        "C": true,
+        "note": true,
+        "scope": true,
+        "noFatalClaim": true
+      },
+      "failed": [],
+      "critical": [],
+      "unjudged": [],
+      "mismatches": [],
+      "authorOK": true,
+      "complete": true,
+      "disagreements": []
+    }
+  ],
+  "inventory": "423effde71071e7cace9b96861eebf3fd290f9fb219c29cb013393dfe7094887",
+  "observations": "8b3b56b751825827ea579bb83aaaebb038a761a59e5156a8e0a09581ab93159a",
+  "passes": [
+    {
+      "count": 13,
+      "sha256": "5a834500811299c390e777d7f1f3c8638918734c3a2713edd76b9e3ba2a59ed3"
+    },
+    {
+      "count": 13,
+      "sha256": "5a834500811299c390e777d7f1f3c8638918734c3a2713edd76b9e3ba2a59ed3"
+    },
+    {
+      "count": 13,
+      "sha256": "5a834500811299c390e777d7f1f3c8638918734c3a2713edd76b9e3ba2a59ed3"
+    }
+  ]
+}

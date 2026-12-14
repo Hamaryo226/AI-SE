@@ -1,0 +1,102 @@
+{
+  "release": "0.16.9",
+  "platform": "darwin",
+  "node": "v24.22.3",
+  "scope": "一時領域の実ファイルを比較。AI製品の認識、組織端末への配布と人間の受入は未確認。",
+  "rootsPerCase": {
+    "direct": 1,
+    "installer": 1,
+    "fleet": 2
+  },
+  "results": [
+    {
+      "products": [
+        "codex"
+      ],
+      "skills": 15,
+      "roles": 24,
+      "files": 51,
+      "layoutHash": "b914bf23decc8549a3b833cb5c298e2038dec75409203e0a1ad7428ee63a72aa",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "skills": 15,
+      "roles": 24,
+      "files": 51,
+      "layoutHash": "5aa312126a6ec2306800b7384d1606ab105809e91d56e9f0811bae178a2e01e4",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "skills": 30,
+      "roles": 48,
+      "files": 100,
+      "layoutHash": "7114d1bfaa33f078385b2a115d1cd12564025a7449b5832c72f6b6903b321031",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "skills": 15,
+      "roles": 24,
+      "files": 51,
+      "layoutHash": "a64d735068b8eb40807bfeb461d68ba6dc778c120997c9b4b932d8cf3df041d2",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "skills": 15,
+      "roles": 48,
+      "files": 76,
+      "layoutHash": "5291e470c907c65313b303d1fef83fb9b36f3d4afcd757e07a349cbce949d3eb",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "skills": 15,
+      "roles": 48,
+      "files": 76,
+      "layoutHash": "2225ee2351d663e937540f82c9e76b9c3953237e178236fa1b296db7c8a28f92",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "skills": 30,
+      "roles": 72,
+      "files": 125,
+      "layoutHash": "78d6b195237599a88ab2d12b2ab7e6e0303e210b13c055b841db6a83f75d344c",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    }
+  ]
+}

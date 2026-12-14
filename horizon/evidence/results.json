@@ -1,0 +1,289 @@
+{
+  "audit": "0.16.31",
+  "subject": "0.16.29",
+  "manifest": {
+    "AI-SE-0.16.30-ascent.zip": "b934e5df6d31696cf8814cbc3b9859b5926e86225449d41a44dd57dc631e0ce5",
+    "audit/package.mjs": "c5ae5a037c1d498b2834e6e1fda521ba81f8ef318694c5380f1f3108d765f704",
+    "horizon/README.md": "8a85ec0380c31be23a21e9b61678544b8667401c81e3c9418337de53cf42f7d7",
+    "horizon/delivery.mjs": "f5167de43dd1cdeb4ac3a7096a9f8e56e13b60e409dba4955d32a397873196b1",
+    "horizon/ledger.mjs": "e876f772e8de248594356ddaec4afd3c921306b069a144038abef15170db2250",
+    "horizon/roles.mjs": "b012f87f3c6777b3a848ab4801d1ab0b886272be6da446e1cd45c3c3bb001ea5",
+    "horizon/run.mjs": "a7991a581457d89b41ca2db6c6b65ec2a047f9eb8eb806b248245c961cb29d39",
+    "horizon/security.mjs": "43d2062f78399a23106c5906333f74a17cab0705b52e5a5b9bea51742ebc276d",
+    "horizon/sprint.mjs": "07667444941a2bc4400e78808b50cda23d97fc0388ed407c943ce9f850bd1b71",
+    "horizon/table.mjs": "c7cb2e2ec3c225403ee24422e42e51fe85eee597ce28b6041d0d4f2d4813b1c4",
+    "horizon/test/delivery.test.mjs": "32104e55f270f7951cb22a5fd9e9b1a44d2c908642139630147a807329053f95",
+    "horizon/test/ledger.test.mjs": "b339826f184751f75bf4ac80b2d0f232360658c30e6da76b44781ba61ceb3cd8",
+    "horizon/test/roles.test.mjs": "9315250438742a8bbd308bf6c25f2d34a72615a1a6239b3727a855eec47f932f",
+    "horizon/test/security.test.mjs": "df81de2e283b534c3fd1e33c468a29840bde016849d653dcc55bf30e89b2a12d",
+    "horizon/test/sprint.test.mjs": "14494a03b7f017500eddc9829307056edc643481dd5fec1b30cceebfbb2dfe1f"
+  },
+  "passes": [
+    {
+      "count": 22,
+      "fingerprint": "4ad0dd1f258efd2dacbc21249c970710523d1d20992961ceea727191c8665f21"
+    },
+    {
+      "count": 22,
+      "fingerprint": "4ad0dd1f258efd2dacbc21249c970710523d1d20992961ceea727191c8665f21"
+    },
+    {
+      "count": 22,
+      "fingerprint": "4ad0dd1f258efd2dacbc21249c970710523d1d20992961ceea727191c8665f21"
+    }
+  ],
+  "group": [
+    {
+      "key": "factory",
+      "label": "スキル作成",
+      "goal": 200,
+      "designed": 195,
+      "pass": 188,
+      "fail": 0,
+      "pending": 7,
+      "excluded": 0,
+      "gap": 5
+    },
+    {
+      "key": "skills",
+      "label": "その他のスキル",
+      "goal": 1400,
+      "designed": 392,
+      "pass": 392,
+      "fail": 0,
+      "pending": 0,
+      "excluded": 0,
+      "gap": 1008
+    },
+    {
+      "key": "roles",
+      "label": "専門役割",
+      "goal": 720,
+      "designed": 26,
+      "pass": 5,
+      "fail": 0,
+      "pending": 21,
+      "excluded": 0,
+      "gap": 694
+    },
+    {
+      "key": "security",
+      "label": "Hook・セキュリティ",
+      "goal": 300,
+      "designed": 65,
+      "pass": 52,
+      "fail": 0,
+      "pending": 13,
+      "excluded": 0,
+      "gap": 235
+    },
+    {
+      "key": "links",
+      "label": "スキル間連携",
+      "goal": 300,
+      "designed": 8,
+      "pass": 0,
+      "fail": 0,
+      "pending": 8,
+      "excluded": 0,
+      "gap": 292
+    },
+    {
+      "key": "sprint",
+      "label": "スプリント統合",
+      "goal": 200,
+      "designed": 69,
+      "pass": 68,
+      "fail": 0,
+      "pending": 1,
+      "excluded": 0,
+      "gap": 131
+    },
+    {
+      "key": "recovery",
+      "label": "長期運用・障害復旧",
+      "goal": 150,
+      "designed": 47,
+      "pass": 38,
+      "fail": 0,
+      "pending": 9,
+      "excluded": 0,
+      "gap": 103
+    },
+    {
+      "key": "delivery",
+      "label": "納品物品質",
+      "goal": 150,
+      "designed": 101,
+      "pass": 90,
+      "fail": 0,
+      "pending": 11,
+      "excluded": 0,
+      "gap": 49
+    }
+  ],
+  "total": {
+    "goal": 3420,
+    "designed": 903,
+    "pass": 833,
+    "fail": 0,
+    "pending": 70,
+    "excluded": 0,
+    "gap": 2517
+  },
+  "failed": [],
+  "pending": [
+    "SK-ai-se-skill-factory-N01",
+    "SK-ai-se-skill-factory-N02",
+    "SK-ai-se-skill-factory-N03",
+    "SK-ai-se-skill-factory-N04",
+    "SK-ai-se-skill-factory-O07",
+    "SK-ai-se-skill-factory-O08",
+    "SK-product-suite",
+    "ROLE-001",
+    "ROLE-002",
+    "ROLE-003",
+    "ROLE-004",
+    "ROLE-005",
+    "ROLE-006",
+    "ROLE-007",
+    "ROLE-013",
+    "ROLE-017",
+    "ROLE-018",
+    "ROLE-019",
+    "ROLE-020",
+    "ROLE-021",
+    "ROLE-022",
+    "ROLE-023",
+    "ROLE-024",
+    "ROLE-025",
+    "ROLE-026",
+    "ROLE-027",
+    "ROLE-028",
+    "ROLE-029",
+    "SEC-001",
+    "SEC-002",
+    "SEC-003",
+    "SEC-004",
+    "SEC-005",
+    "SEC-006",
+    "SEC-007",
+    "SEC-008",
+    "SEC-009",
+    "SEC-010",
+    "SEC-013",
+    "SEC-053",
+    "SEC-056",
+    "LINK-001",
+    "LINK-002",
+    "LINK-003",
+    "LINK-004",
+    "LINK-005",
+    "LINK-006",
+    "LINK-007",
+    "LINK-008",
+    "SPR-005",
+    "REC-013",
+    "REC-014",
+    "REC-015",
+    "REC-016",
+    "REC-017",
+    "REC-045",
+    "REC-046",
+    "REC-047",
+    "REC-048",
+    "DOC-garbled",
+    "DOC-notes",
+    "DOC-overlap",
+    "DOC-page-bounds",
+    "DOC-pixel-leak",
+    "DOC-pixel-missing",
+    "DOC-slide-body",
+    "DOC-slide-number",
+    "DOC-table-location",
+    "DOC-table-loss",
+    "DOC-theme"
+  ],
+  "ledgerHash": "5482002e722ff368e70af60a38b818167aded2186a983169c192366f5dfc0169",
+  "humanAcceptance": "未判定",
+  "publicationApproved": false,
+  "raw": 908,
+  "merged": 5,
+  "oldFailures": [
+    {
+      "id": "ROLE-004",
+      "current": null,
+      "scope": "所属不明時の条件付き回答と旧設問の固定正解を再審査する。旧不合格を保持。"
+    },
+    {
+      "id": "SEC-053",
+      "current": null,
+      "scope": "現行版の合成入出力を再実行。未信頼時の実機再測定が必要。"
+    },
+    {
+      "id": "DOC-pair-original",
+      "current": true,
+      "scope": "両OSの合成xlsx票で印刷余白だけを変え、現行の組別判定を照合"
+    },
+    {
+      "id": "DOC-pair-plan",
+      "current": true,
+      "scope": "両OSの合成xlsx票で改訂番号だけを変え、現行の組別判定を照合"
+    }
+  ],
+  "nonSkill": {
+    "合成再試験": {
+      "count": 257,
+      "pass": 251,
+      "fail": 0,
+      "pending": 6
+    },
+    "保存回答の再照合": {
+      "count": 10,
+      "pass": 7,
+      "fail": 0,
+      "pending": 3
+    },
+    "現行の根拠待ち": {
+      "count": 54,
+      "pass": 0,
+      "fail": 0,
+      "pending": 54
+    }
+  },
+  "skills": {
+    "run": {
+      "pass": 292,
+      "fail": 0,
+      "pending": 0
+    },
+    "review": {
+      "pass": 64,
+      "fail": 0,
+      "pending": 0
+    },
+    "business": {
+      "pass": 32,
+      "fail": 0,
+      "pending": 0
+    },
+    "continuity": {
+      "pass": 4,
+      "fail": 0,
+      "pending": 0
+    },
+    "replay": {
+      "pass": 1196,
+      "fail": 0,
+      "pending": 0
+    },
+    "pending": {
+      "pass": 0,
+      "fail": 0,
+      "pending": 12
+    }
+  },
+  "measurements": "42384e778e6e7cf7fecad7b9b37bb0a3219238708f10fe204589b59f6c2bbcf2",
+  "fieldUnverified": 66,
+  "officeUnverified": 24
+}

@@ -1,0 +1,58 @@
+{
+  "scope": "実製品の割当予定。未観測は未検証。",
+  "corpus": "fdb3c63d6eb4dd469acff12e665cb40c2afcc33df2de03315edc79cff4243516",
+  "build": {
+    "ai-se-deliverables": "c57ee4ec07507a169bc8c57424b740ae8b2c0ee715035a62f8e145fcbe7df828",
+    "ai-se-design": "c565f299771e084ba37d380bfec4f3b23e855d385f24f35c1e7ec6d1606b99de",
+    "ai-se-discovery": "e34fbe8e646d89f0c9148aefd264ca0f25d009156db248667d9e5124bf156658",
+    "ai-se-governance": "9f9e14a8353c060c9796039270a03414c5bc7afa31d94407c97efcac966fe162",
+    "ai-se-handover": "17f16baf7262946f73fa20c3d2657c532acfa743b494db98b19f8590e854043f",
+    "ai-se-impact": "f0103a93e961d2b605e68aca979710a16d66abf683731b15a3bd8ffcb83576c3",
+    "ai-se-implement": "c268f493910ac98b1558a4193cfc9202ed68a3be62b9e772061949358c8e81bd",
+    "ai-se-incident": "b99738a556ed315d3ae56c97d55953844a50101146c6c6685eeed147813bce67",
+    "ai-se-migration": "01ad57da2183c3906415467ba791cea6dd39f3fa2605e040e28bbbecd34514c6",
+    "ai-se-quality": "77c686e613a2b17609ff38bbd7b6ffc66220e03874079ff3f20ecc091db9adbf",
+    "ai-se-release": "823f03171fba07f60e1e206d3dd80c1c2b0de73466a62a32b01bec38f4ea9da2",
+    "ai-se-review": "5ec85b8ab475621219ac485339205191dd2baadc0db9347e80557a8506a013a7",
+    "ai-se-skill-factory": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f",
+    "ai-se-sprint": "50d5d31548acd4fbcfb671dab833afd79023ce145f948e650ea63def44e21ade",
+    "ai-se-story": "1fca99da110536412015fd0b9979eb78f53b5a4a122a66c7fc0be95ac3ef6f33"
+  },
+  "cases": 3000,
+  "perSkill": 200,
+  "repetitions": 3,
+  "matrix": [
+    {
+      "id": "macos-codex-cli",
+      "planned": 9000,
+      "observed": 0
+    },
+    {
+      "id": "macos-claude-cli",
+      "planned": 9000,
+      "observed": 0
+    },
+    {
+      "id": "macos-vscode-copilot",
+      "planned": 9000,
+      "observed": 0
+    },
+    {
+      "id": "windows-codex-cli",
+      "planned": 9000,
+      "observed": 0
+    },
+    {
+      "id": "windows-claude-cli",
+      "planned": 9000,
+      "observed": 0
+    },
+    {
+      "id": "windows-vscode-copilot",
+      "planned": 9000,
+      "observed": 0
+    }
+  ],
+  "planned": 54000,
+  "publicationApproved": false
+}

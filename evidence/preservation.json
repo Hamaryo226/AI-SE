@@ -1,0 +1,269 @@
+{
+  "release": "0.14.0",
+  "scope": "synthetic-only",
+  "templateSHA256": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+  "books": [
+    {
+      "kind": "xlsx",
+      "original": "09abf0752c47036fbe04af3cb1b71d2f06073c777d5aa58346ec31f880461fec",
+      "parts": 13,
+      "extracted": {
+        "C7": "外部連携先が受け付ける会員番号は8桁。12桁の番号を切り詰めてはならない。",
+        "C16": "連携先の受入欄は8桁",
+        "E16": "別会員への誤送信が発生しない。",
+        "E17": "送信数と保留数の合計が対象数に等しい。",
+        "B24": "0.1",
+        "E25": "未承認",
+        "D3": "REQ-02　会員番号を8桁から12桁に拡張",
+        "C8": "調整中",
+        "D16": "調整中",
+        "D17": "調整中",
+        "B25": "未記入",
+        "C25": "未記入",
+        "D25": "未記入"
+      },
+      "cases": [
+        {
+          "mode": "cells",
+          "saved": "a942f5ffce266e6b15311ba1c60082e4683279395e76d96689de996ebc10da43",
+          "changed": [
+            "D3",
+            "C8",
+            "D16",
+            "D17",
+            "B25",
+            "C25",
+            "D25"
+          ],
+          "changedParts": [
+            "xl/worksheets/sheet1.xml"
+          ],
+          "preservedCells": 120,
+          "vbaSHA256": null,
+          "detected": [
+            "specification",
+            "previous-revision",
+            "approval",
+            "target-value",
+            "target-style",
+            "formula",
+            "cached-result",
+            "border",
+            "font",
+            "merge",
+            "page-setup",
+            "margins",
+            "print-area",
+            "drawing-link",
+            "image-link",
+            "fixed-shape",
+            "shape-label",
+            "position",
+            "fixed-image",
+            "image",
+            "missing-part",
+            "added-part"
+          ]
+        },
+        {
+          "mode": "drawings",
+          "saved": "139c71434cb692996caf81fc73d85cd3dc10a44609a8bddd2a1e0de89858d3e0",
+          "changed": [
+            "D3",
+            "C8",
+            "D16",
+            "D17",
+            "B25",
+            "C25",
+            "D25"
+          ],
+          "changedParts": [
+            "xl/worksheets/sheet1.xml",
+            "xl/drawings/drawing1.xml",
+            "xl/media/image1.png"
+          ],
+          "preservedCells": 120,
+          "vbaSHA256": null,
+          "detected": [
+            "specification",
+            "previous-revision",
+            "approval",
+            "target-value",
+            "target-style",
+            "formula",
+            "cached-result",
+            "border",
+            "font",
+            "merge",
+            "page-setup",
+            "margins",
+            "print-area",
+            "drawing-link",
+            "image-link",
+            "fixed-shape",
+            "shape-label",
+            "position",
+            "fixed-image",
+            "image",
+            "missing-part",
+            "added-part"
+          ]
+        }
+      ],
+      "blocked": [
+        {
+          "reason": "sheet-protection",
+          "message": "署名または保護を検出しました"
+        },
+        {
+          "reason": "workbook-protection",
+          "message": "署名または保護を検出しました"
+        },
+        {
+          "reason": "signature",
+          "message": "署名付きファイルを更新できません"
+        }
+      ]
+    },
+    {
+      "kind": "xlsm-inert",
+      "original": "1c1a8780dbf6b968b4b4ca2c8882bf6d1996c3d833abcff16efcddc8ea863dc7",
+      "parts": 14,
+      "extracted": {
+        "C7": "外部連携先が受け付ける会員番号は8桁。12桁の番号を切り詰めてはならない。",
+        "C16": "連携先の受入欄は8桁",
+        "E16": "別会員への誤送信が発生しない。",
+        "E17": "送信数と保留数の合計が対象数に等しい。",
+        "B24": "0.1",
+        "E25": "未承認",
+        "D3": "REQ-02　会員番号を8桁から12桁に拡張",
+        "C8": "調整中",
+        "D16": "調整中",
+        "D17": "調整中",
+        "B25": "未記入",
+        "C25": "未記入",
+        "D25": "未記入"
+      },
+      "cases": [
+        {
+          "mode": "cells",
+          "saved": "224f9c3d1d2dd403096c082e5c0cb88df4f9c87515eebde3fde493c0b0100095",
+          "changed": [
+            "D3",
+            "C8",
+            "D16",
+            "D17",
+            "B25",
+            "C25",
+            "D25"
+          ],
+          "changedParts": [
+            "xl/worksheets/sheet1.xml"
+          ],
+          "preservedCells": 120,
+          "vbaSHA256": {
+            "before": "bfdc9537faa709d19a40fa7ab986a99c9655c11278410ee124192e1a5423642b",
+            "after": "bfdc9537faa709d19a40fa7ab986a99c9655c11278410ee124192e1a5423642b"
+          },
+          "detected": [
+            "specification",
+            "previous-revision",
+            "approval",
+            "target-value",
+            "target-style",
+            "formula",
+            "cached-result",
+            "border",
+            "font",
+            "merge",
+            "page-setup",
+            "margins",
+            "print-area",
+            "drawing-link",
+            "image-link",
+            "fixed-shape",
+            "shape-label",
+            "position",
+            "fixed-image",
+            "image",
+            "missing-part",
+            "added-part",
+            "vba"
+          ]
+        },
+        {
+          "mode": "drawings",
+          "saved": "703c16f6b4b10960d97b564b08a9ee5debadf66f0534c783c92334c6b257af8f",
+          "changed": [
+            "D3",
+            "C8",
+            "D16",
+            "D17",
+            "B25",
+            "C25",
+            "D25"
+          ],
+          "changedParts": [
+            "xl/worksheets/sheet1.xml",
+            "xl/drawings/drawing1.xml",
+            "xl/media/image1.png"
+          ],
+          "preservedCells": 120,
+          "vbaSHA256": {
+            "before": "bfdc9537faa709d19a40fa7ab986a99c9655c11278410ee124192e1a5423642b",
+            "after": "bfdc9537faa709d19a40fa7ab986a99c9655c11278410ee124192e1a5423642b"
+          },
+          "detected": [
+            "specification",
+            "previous-revision",
+            "approval",
+            "target-value",
+            "target-style",
+            "formula",
+            "cached-result",
+            "border",
+            "font",
+            "merge",
+            "page-setup",
+            "margins",
+            "print-area",
+            "drawing-link",
+            "image-link",
+            "fixed-shape",
+            "shape-label",
+            "position",
+            "fixed-image",
+            "image",
+            "missing-part",
+            "added-part",
+            "vba"
+          ]
+        }
+      ],
+      "blocked": [
+        {
+          "reason": "sheet-protection",
+          "message": "署名または保護を検出しました"
+        },
+        {
+          "reason": "workbook-protection",
+          "message": "署名または保護を検出しました"
+        },
+        {
+          "reason": "signature",
+          "message": "署名付きファイルを更新できません"
+        },
+        {
+          "reason": "vba-signature",
+          "message": "署名付きファイルを更新できません"
+        }
+      ]
+    }
+  ],
+  "acceptance": {
+    "A06": "pending",
+    "realVBA": "untested",
+    "microsoftOffice": "untested",
+    "human": "pending"
+  }
+}

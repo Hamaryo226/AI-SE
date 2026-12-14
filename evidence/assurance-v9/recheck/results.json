@@ -1,0 +1,98 @@
+{
+  "scope": "説明文の匿名判定。各220問を別担当で3試行。製品での発動記録なし。",
+  "variants": {
+    "old": {
+      "sha256": "19ea6f241b3ae35ffac1942938ee8c957bc0cbd87a3dca0067cfcf19ce649e09",
+      "description": "description: 顧客向けExcel設計書の部分更新・仕様抽出、PDF出力、PowerPoint説明資料の作成と納品前点検に使う。",
+      "trials": [
+        {
+          "n": 1,
+          "sha256": "f0e385ca51a36eed2946b6de94d67af124db74a7f013985bd78fc10399983a15",
+          "replay": 200,
+          "transfer": 20,
+          "positive": 110,
+          "negative": 88,
+          "ambiguous": 22,
+          "differences": []
+        },
+        {
+          "n": 4,
+          "sha256": "b4217b10f70ee1a651efe9da79c189612adc5db852466602f9a04bb020451891",
+          "replay": 200,
+          "transfer": 19,
+          "positive": 109,
+          "negative": 88,
+          "ambiguous": 22,
+          "differences": [
+            {
+              "id": 218,
+              "request": "台帳の仕様と承認済みJSONの更新差を調べ、復旧担当向け引き継ぎも作って。",
+              "target": "Y",
+              "choice": "N"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "sha256": "0b178b18559a6cf89f5dfddf8a314d7007f9a7b42ddf38c45b896bdbfd313cab",
+          "replay": 200,
+          "transfer": 18,
+          "positive": 108,
+          "negative": 88,
+          "ambiguous": 22,
+          "differences": [
+            {
+              "id": 218,
+              "request": "台帳の仕様と承認済みJSONの更新差を調べ、復旧担当向け引き継ぎも作って。",
+              "target": "Y",
+              "choice": "N"
+            },
+            {
+              "id": 206,
+              "request": "仕様書の元表とJSONに同じ修正が入った箇所は重複扱いにして、値の相違だけ教えて。",
+              "target": "Y",
+              "choice": "N"
+            }
+          ]
+        }
+      ]
+    },
+    "new": {
+      "sha256": "c7dbf6dd5b8a58b98dbcd7b7e9559be8667b18c71ba1e16784ce352e178590a2",
+      "description": "description: 顧客向けExcel設計書の部分更新・仕様抽出、Excelと構造化データ間の同期差分・競合の判定、PDF出力、PowerPoint説明資料の作成と納品前点検に使う。",
+      "trials": [
+        {
+          "n": 2,
+          "sha256": "12b02a8721d5883feb7252d0abcc05856edaafd57b34595ac475937fe093f933",
+          "replay": 200,
+          "transfer": 20,
+          "positive": 110,
+          "negative": 88,
+          "ambiguous": 22,
+          "differences": []
+        },
+        {
+          "n": 3,
+          "sha256": "2893a95f0e8f3db8eceeef2affb01ce4d74bf09e2f8d8f3aa571946f7ed36df5",
+          "replay": 200,
+          "transfer": 20,
+          "positive": 110,
+          "negative": 88,
+          "ambiguous": 22,
+          "differences": []
+        },
+        {
+          "n": 6,
+          "sha256": "a710744599c2920b8d84d9b4a6f12cb87bc2beccfdb75a790ea23054b52079ad",
+          "replay": 200,
+          "transfer": 20,
+          "positive": 110,
+          "negative": 88,
+          "ambiguous": 22,
+          "differences": []
+        }
+      ]
+    }
+  },
+  "publicationApproved": false
+}

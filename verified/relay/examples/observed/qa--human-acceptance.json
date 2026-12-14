@@ -1,0 +1,46 @@
+{
+  "format": "ai-se/relay/v2",
+  "context": {
+    "release": "0.16.15",
+    "head": "ebcdb0babc5e0b1a044e196706cd05d39a38fea98739b983ace80646c5cf61d1",
+    "revision": "b66eb8722d96c3a3389817a3e2df7ea00d4f0263576c42a4ad0d691bc9179335",
+    "scopeHash": "be06351c4abe9ce88491aa5d546ce156b166cff1065e63ba1d6854fd50a9e801",
+    "specHash": "66ec84de1a61c19d3527ea8d1c06ca974620c4f9a54c7e8757e330fc0cf346f6",
+    "policyHash": "e8199a6609d3378f548be84b8b65daed873310257b45b12debabbbc5e23ad428",
+    "resources": "5dd65ebab8d5c195ab9974adcdffd0ccc2e21419e0ed14edcfb37642300e4ecf",
+    "contract": "5bb5313224d5931407aa0305e51a688789dbe7dd4cffc2670e4b038dda206fdc"
+  },
+  "from": "qa",
+  "to": "human-acceptance",
+  "author": "quality-1",
+  "recipient": "owner-1",
+  "basis": {
+    "current": {
+      "file": "tests-5.json",
+      "sha256": "9fec5995066ba5d5903c89e729e6e037340e694f769fc92813c325fc45e54fdb"
+    },
+    "comparisons": [
+      {
+        "file": "tests-4.json",
+        "sha256": "1514e59e6106a008e2ec36af0a46faa1a2db77c705a1d3545885614b053a0466",
+        "reason": "TC-04の修正前の不合格を確認するため。現在の判定には使わない"
+      }
+    ],
+    "independentReview": "pending",
+    "outstanding": [
+      {
+        "test": "TC-05",
+        "scope": "live",
+        "outcome": "pending",
+        "finding": false,
+        "step": "実帳票を出力し、12桁の番号を折返しなく読めることを確認する"
+      }
+    ]
+  },
+  "sections": {
+    "unmet": "TC-05と独立レビューが未実施",
+    "evidence": "tests-5.json、TC-01〜04は合成、TC-05は未実施",
+    "risk": "実帳票の折返し、再発行手続が未確認",
+    "retest": "実帳票と訂正後の9〜11桁境界、再発行時の動作を確認"
+  }
+}

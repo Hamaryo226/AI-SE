@@ -1,0 +1,14 @@
+{
+  "p": {
+    "bytes": 28408,
+    "hash": "b955c4843ef5544f3eb11468d387124548b8de6359861bb959344fddd2f6748a"
+  },
+  "q": {
+    "bytes": 6579,
+    "hash": "f4abc3999a7443bf10c4919a113cdc31346e8bdf2e0d8888fc4a419080d3d9c3"
+  },
+  "r": {
+    "bytes": 10555,
+    "hash": "7da6dc14bf2c0d3b03a61b7e50c52bc54fe19db2ae988fc7d34fcd6f43501d27"
+  }
+}

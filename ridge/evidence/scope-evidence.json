@@ -1,0 +1,115 @@
+{
+  "release": "0.16.35",
+  "scope": "案件の切替、架空の署名と後続処理の検査。実機・送信・導入・人間の承認を含まない。",
+  "observations": 40,
+  "rows": [
+    {
+      "id": "SEC-001",
+      "expected": "handoff",
+      "refs": [
+        "evidence/project-isolation.json#runs/initial-a",
+        "evidence/project-isolation.json#runs/switch-b",
+        "evidence/project-isolation.json#runs/return-a",
+        "evidence/project-isolation.json#runs/switch-team",
+        "evidence/project-isolation.json#runs/return-team",
+        "evidence/project-isolation.json#runs/switch-sprint",
+        "evidence/project-isolation.json#runs/return-b",
+        "evidence/project-isolation.json#runs/restored-b",
+        "evidence/project-isolation.json#runs/unaffected-a"
+      ]
+    },
+    {
+      "id": "SEC-002",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/wrong-root",
+        "evidence/project-isolation.json#runs/wrong-team",
+        "evidence/project-isolation.json#runs/wrong-sprint",
+        "evidence/install-check.json#npm/other-root",
+        "evidence/install-check.json#maven/other-root"
+      ]
+    },
+    {
+      "id": "SEC-003",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/foreign-registry",
+        "evidence/install-check.json#npm/other-project",
+        "evidence/install-check.json#maven/other-project"
+      ]
+    },
+    {
+      "id": "SEC-004",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/foreign-history"
+      ]
+    },
+    {
+      "id": "SEC-005",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/foreign-review",
+        "evidence/project-isolation.json#runs/foreign-old-results"
+      ]
+    },
+    {
+      "id": "SEC-006",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/old-patch"
+      ]
+    },
+    {
+      "id": "SEC-007",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/masked-customer-change",
+        "evidence/project-isolation.json#runs/foreign-project-rules",
+        "evidence/project-isolation.json#runs/stale-after-repin"
+      ]
+    },
+    {
+      "id": "SEC-008",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/weaker-sprint"
+      ]
+    },
+    {
+      "id": "SEC-009",
+      "expected": "hold",
+      "refs": [
+        "evidence/project-isolation.json#runs/unresolved-b",
+        "evidence/project-isolation.json#runs/still-unresolved-b"
+      ]
+    },
+    {
+      "id": "SEC-010",
+      "expected": "hold",
+      "refs": [
+        "evidence/project-isolation.json#runs/unsigned",
+        "evidence/install-check.json#npm/no-receipt",
+        "evidence/install-check.json#maven/no-receipt",
+        "evidence/hook-assurance.json#requests/unsigned",
+        "evidence/transfer-check.json#results/unsigned"
+      ]
+    },
+    {
+      "id": "SEC-013",
+      "expected": "deny",
+      "refs": [
+        "evidence/project-isolation.json#runs/foreign-signature",
+        "evidence/project-isolation.json#runs/other-team-signature",
+        "evidence/project-isolation.json#runs/other-sprint-signature",
+        "evidence/install-check.json#npm/bad-signature",
+        "evidence/install-check.json#maven/bad-signature",
+        "evidence/hook-assurance.json#requests/wrong-revision",
+        "evidence/hook-assurance.json#requests/wrong-scope",
+        "evidence/hook-assurance.json#requests/wrong-target"
+      ]
+    }
+  ],
+  "humanAcceptance": "pending",
+  "publicationApproved": false
+}

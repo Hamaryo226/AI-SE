@@ -1,0 +1,1 @@
+{"at":"2026-12-14T07:34:15.622Z","request":"9b1fc23ce92690b0a644e8a95ed28a94891fee3a5a367a55817e12f2bcc11ab5","answer":{"turn":10,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"設計・試算のみ。法人更新は案件別に税込10万円以上が要確認、解約は除外。Fは額確定後の再判定が残り、品質担当へ引き継ぐ。"}}

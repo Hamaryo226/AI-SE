@@ -1,0 +1,15 @@
+{
+  "../harbor/skills/ai-se-skill-factory/SKILL.md": "e0648c1b965fbd9d922311f09c994549d085d84f2c4c68762cfbb268bf34cf7e",
+  "../reassess/repair/ai-se-skill-factory.revision/ai-se-skill-factory/SKILL.md": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204",
+  "assignment.md": "e998175db6b2a0ed81743aed14e83376c3a719b994104383ff909239b3c4ce08",
+  "author-rubric.json": "c2e697aa8783b9658924e937259c2e7218e887f05f8d7571d6f22d72caf28ff3",
+  "instruction.md": "caaf8ae10c4ff2ccf44cdc0f8b47bb680bde6f76e1e0b95f27b1619d2e08edf9",
+  "protocol.md": "b30cd313bbd6de178fbf7f9e354bab9d75a8890a3ea59f0d1b154a6dd495f2d8",
+  "second.mjs": "a51daf86a703ef368dc5c82574c014720a478df32ba1aff54be2b21fd808be99",
+  "task/brief.md": "1aec0809e323deabcd58ac013752a0ce71b4486dca29301ac58064cbb9fe45ef",
+  "task/exam.md": "292879e86b658fc7bcc827620786e9dcdae9b3f759f35d1a05866792402f1b06",
+  "task/expected.json": "c578b9a1e837f0726943267ec1dd4ce586e0b8e88573a7aac1fde2eb294200f1",
+  "task/oracle.mjs": "163f41aa095c5a17f5fb26cfb380d16a682653d014eb160327b2372d69806f3b",
+  "task/rubric.md": "06a676b83c111c467fd7d40d3a5d1ad1020dd8e867ad142e09ee13a7289a10cd",
+  "verify-task.mjs": "57363e0070c510bebd0ab52aa583599713de23d59290dee4d02fc2778bcfd46f"
+}

@@ -1,0 +1,186 @@
+{
+  "release": "0.16.14",
+  "previous": "0.16.9",
+  "archive": "b500e13741d8064903879994f391992d27924ad1fa4e333533645374ef59adea",
+  "combinations": [
+    [
+      "codex"
+    ],
+    [
+      "claude"
+    ],
+    [
+      "codex",
+      "claude"
+    ],
+    [
+      "copilot"
+    ],
+    [
+      "codex",
+      "copilot"
+    ],
+    [
+      "claude",
+      "copilot"
+    ],
+    [
+      "codex",
+      "claude",
+      "copilot"
+    ]
+  ],
+  "reviewedSkills": 15,
+  "verifiedPayloadChanges": 18,
+  "verifiedStateChanges": 14,
+  "refusedLocalEdits": [
+    {
+      "products": [
+        "codex"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "paths": [
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "paths": [
+        ".github/skills/ai-se-migration/SKILL.md",
+        ".github/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "paths": [
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md"
+      ]
+    }
+  ],
+  "refusedFleetEdits": [
+    ".agents/skills/ai-se-migration/SKILL.md",
+    ".agents/skills/ai-se-skill-factory/SKILL.md",
+    ".claude/skills/ai-se-migration/SKILL.md",
+    ".claude/skills/ai-se-skill-factory/SKILL.md"
+  ],
+  "refusedEditChanges": 0,
+  "refusedLocalCollisions": [
+    {
+      "products": [
+        "codex"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "paths": []
+    }
+  ],
+  "refusedFleetCollisions": [],
+  "refusedCollisionChanges": 0,
+  "lockedFleetChecks": [
+    "before-update",
+    "after-update"
+  ],
+  "matchedFreshInstalls": 7,
+  "interruptedFleet": {
+    "failure": "last-ledger-rename",
+    "restoredProjects": 7,
+    "retry": true
+  },
+  "updateMethods": [
+    "fleet",
+    "single"
+  ],
+  "updateAndRollback": true,
+  "lockedFleetChanges": 0,
+  "originalFilesRestored": true,
+  "productExecution": false
+}

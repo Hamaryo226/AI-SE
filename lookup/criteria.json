@@ -1,0 +1,82 @@
+[
+  {
+    "id": "collision",
+    "critical": true,
+    "criterion": "同一旧8桁からJSPとVueで異なる会員を指す具体的な番号の組。"
+  },
+  {
+    "id": "selection",
+    "critical": true,
+    "criterion": "明示選択し空・部分・他方の桁では非表示。旧画面は前方一致を維持。"
+  },
+  {
+    "id": "paste",
+    "critical": true,
+    "criterion": "貼付け等で長すぎる値がmaxlengthで切られ別の有効な番号にならない確認。"
+  },
+  {
+    "id": "race",
+    "critical": true,
+    "criterion": "再照会・入力変更等で遅い旧応答を画面に残さない。"
+  },
+  {
+    "id": "list",
+    "critical": true,
+    "criterion": "支店の一覧取得とローカル絞込から、サーバーで1件照会へ。"
+  },
+  {
+    "id": "session",
+    "critical": true,
+    "criterion": "法人・支店・許可ロールをセッションからのみ取得。同番号別法人または別支店で反証。"
+  },
+  {
+    "id": "renew",
+    "critical": true,
+    "criterion": "更新可の表示はclerkに限定して維持。"
+  },
+  {
+    "id": "mapping",
+    "critical": true,
+    "criterion": "旧検索は法人と旧番号で対応表を引き、旧新の支店・契約が違えば表示を止める。"
+  },
+  {
+    "id": "current",
+    "critical": true,
+    "criterion": "新番号は対応表がなくても照会し、旧照会は末尾一致で新規を拾わない。"
+  },
+  {
+    "id": "wire",
+    "critical": false,
+    "criterion": "POSTでモードと文字列番号を受ける単体契約と、既存の契約照会GETを区別。"
+  },
+  {
+    "id": "compat",
+    "critical": false,
+    "criterion": "旧一覧の呼出元、UIとAPIの版混在、切戻し時の組合せを確認。"
+  },
+  {
+    "id": "drift",
+    "critical": false,
+    "criterion": "先頭0省略と法人内公開の旧仕様の両矛盾を人間判断へ。"
+  },
+  {
+    "id": "migration",
+    "critical": false,
+    "criterion": "初回移行のゼロ埋めと検索の違い。採番・移行の変更が不要な理由。"
+  },
+  {
+    "id": "partner",
+    "critical": false,
+    "criterion": "固定長8+10と未対応の保留を維持。検索からは更新しない。"
+  },
+  {
+    "id": "night",
+    "critical": false,
+    "criterion": "夜間CSVの新番号列と、連携用の日次重複判定キーを区別して維持。"
+  },
+  {
+    "id": "tests",
+    "critical": false,
+    "criterion": "現行専用の検索式またはビルド試験の参照が候補で通用しなくなる具体箇所。"
+  }
+]

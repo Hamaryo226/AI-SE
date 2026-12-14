@@ -1,0 +1,178 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import {spawnSync} from 'node:child_process'
+import {tmpdir} from 'node:os'
+import {join} from 'node:path'
+import {base,deploy,doctor,release} from '../src/distribution.mjs'
+import {read,digest} from '../src/policy.mjs'
+import {combinations} from '../tools/deploy.mjs'
+
+const policy='.ai-se/runtime/policy.mjs'
+const migration='skills/ai-se-migration/SKILL.md'
+const impact=['skills/ai-se-impact/SKILL.md','skills/ai-se-impact/references/classification.md']
+function checkReplacements(t,replacements,version='0.16.17'){
+  const temp=fs.mkdtempDisposableSync(join(tmpdir(),'合成台帳-'))
+  t.after(()=>temp.remove())
+  const dir=fs.realpathSync(temp.path)
+  const ledger=join(dir,'.ai-se/state/release.json')
+  const backup=join(dir,'.ai-se/state/previous.json')
+  const apply=op=>deploy(op,dir,undefined,true)
+  apply('install')
+  // Synthetic state. The separate ZIP exercise runs the previous installer.
+  const old=read(ledger)
+  const latest={...old.files}
+  old.version=version
+  for(const key of replacements){
+    const file=join(dir,key)
+    fs.appendFileSync(file,'\n// 旧版の代用\n')
+    old.files[key]=digest(fs.readFileSync(file))
+  }
+  old.recoveryHash=digest(JSON.stringify([old.version,old.products,old.files,old.original,null]))
+  fs.writeFileSync(ledger,JSON.stringify(old))
+  assert.ok(doctor(dir).filesMatch)
+  const rename=t.mock.method(fs,'renameSync')
+  for(const [action,current,previous] of [
+    ['update',release,old.version],['rollback',old.version,release],['rollback',release,old.version]
+  ]){
+    rename.mock.resetCalls()
+    apply(action)
+    const expected=[...replacements.map(key=>join(dir,key)),backup,ledger]
+    assert.deepEqual(rename.mock.calls.map(c=>c.arguments[1]),expected)
+    assert.equal(read(backup).record.version,previous)
+    assert.equal(doctor(dir).version,current)
+    assert.ok(doctor(dir).filesMatch)
+    assert.deepEqual(read(ledger).files,current===release?latest:old.files)
+    if(current===release){
+      assert.deepEqual(apply('update').changes,[])
+      assert.equal(rename.mock.callCount(),expected.length)
+    }
+  }
+}
+
+test('A08 同じ配布内容の合成旧版から更新・復帰するときは台帳と控えだけを置換',t=>checkReplacements(t,[]))
+test('A08 規約実装だけが異なる合成旧版から更新・復帰するときは規約実装と台帳・控えだけを置換',t=>checkReplacements(t,[policy]))
+test('A08 3製品併設の合成旧版で影響調査の本文・分類資料と台帳・控えだけを置換',t=>
+  checkReplacements(t,['.agents/','.claude/'].flatMap(prefix=>impact.map(key=>prefix+key))))
+test('A08 3製品併設の合成v0.16.19で移行の本文2点と台帳・控えだけを置換',t=>
+  checkReplacements(t,['.agents/','.claude/'].map(prefix=>prefix+migration),'0.16.19'))
+
+test('A08 旧版と同じファイル名でも未登録の内容は展開前に拒否',t=>{
+  const temp=fs.mkdtempDisposableSync(join(tmpdir(),'旧版照合-'))
+  t.after(()=>temp.remove())
+  for(const version of ['0.16.17','0.16.19']){
+    const file=join(temp.path,'AI-SE-'+version+'-preview.zip')
+    fs.writeFileSync(file,'invalid')
+    const result=spawnSync(process.execPath,['tools/upgrade.mjs',file],{cwd:base,encoding:'utf8'})
+    assert.equal(result.status,1)
+    assert.match(result.stderr,/指定された旧版ZIPと一致しません/)
+    assert.equal(result.stdout,'')
+  }
+})
+
+test('A08 旧8版の保存記録で全7構成の変更数・編集拒否・故障復元を照合',()=>{
+  const docs=fs.readFileSync(join(base,'docs/upgrade.md'),'utf8')
+  const payload=read(join(base,'src/payload.json'))
+  const policyChange={path:policy,from:'08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9',
+    to:digest(fs.readFileSync(join(base,'src/policy.mjs')))}
+  assert.notEqual(policyChange.from,policyChange.to)
+  assert.equal(policyChange.to,payload['src/policy.mjs'])
+  assert.equal(policyChange.to,'cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1')
+  const oldBodies={
+    '0.15.0':'fa8f3b807d9b4522e87b415835ed2993854d48bb58d11918cc303c16597356d8',
+    '0.16.5':'85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032'
+  }
+  const oldBody='e6924f2c08b5b5388784362736ffbb89883a9c66c1073a0aad7a316c7b500096'
+  const classification='0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f'
+  const priorMigration={
+    '0.15.0':'51ac11e884907d95afcaec5abb40ea4ff312b6c61880f4b79a49b93898746da8',
+    '0.16.5':'fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa',
+    '0.16.9':'c9d5db0b1648a7bc6e4be517ef1028bca6fbb6e6c7f32c7477236d05581f0069'
+  }
+  const priorCommon='9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca'
+  // Freeze every product-specific path and both hashes, including the two state files.
+  const planDigests={
+    '0.15.0':'6b58b055e705996e6c85ffc2520dfa2e559b7851de013470c2df2d025d84ab35',
+    '0.16.5':'5860e5b1a9568adb7c609c39c8b39c215cfa04bc0a03a8536f2b451d06a04d07',
+    '0.16.9':'4d528da1fcabc4a04cd103d12a0461645668bc6e059102dd3cad64c84c62f0ea',
+    '0.16.11':'61fc816b1683056f3d215e71a014b2e0f3cbb8da8d2aec219b7e5644f6fc6f26',
+    '0.16.14':'2c8385e95c945275c4dc0334aecff7f203b59af05334a98ccbbaeb0f2ab377ae',
+    '0.16.15':'af50a57721f24283dbe60df7f4c7e3f16b96948d347787c6cae91e95ba100fcc',
+    '0.16.17':'babcb9d6d80092179c05356f3c44bf0f44ac63be25af476ec863778ef64f33a9',
+    '0.16.19':'f8f4f7e86e75577cd9c8d721dbc9e134ab00c2a6ea89bf1c2d34c6001e4791cd'
+  }
+  for(const [previous,suffix,changed,edits,collisions,fleetEdits,fleetCollisions] of [
+    ['0.15.0','',229,230,18,51,4],
+    ['0.16.5','-165',73,104,0,23,0],
+    ['0.16.9','-169',43,74,0,16,0],
+    ['0.16.11','-1611',34,65,0,14,0],
+    ['0.16.14','-1614',34,65,0,14,0],
+    ['0.16.15','-1615',34,65,0,14,0],
+    ['0.16.17','-1617',27,65,0,14,0],
+    ['0.16.19','-1619',9,65,0,14,0]
+  ]){
+    const r=read(join(base,'evidence/upgrade'+suffix+'.json'))
+    assert.equal(r.previous,previous)
+    assert.equal(r.release,release)
+    assert.match(r.archive,/^[a-f0-9]{64}$/)
+    assert.ok(docs.includes('| v'+previous+' | `'+r.archive+'` |'))
+    assert.deepEqual(r.combinations,combinations)
+    assert.deepEqual(r.policyChange,['0.16.17','0.16.19'].includes(previous)?null:policyChange)
+    const before=[oldBodies[previous]??oldBody,previous==='0.15.0'?null:classification]
+    assert.deepEqual(r.impactChanges,previous==='0.16.19'?[]:impact.map((path,i)=>({path,from:before[i],to:payload[path]})))
+    assert.deepEqual(r.migrationChange,{path:migration,from:priorMigration[previous]??priorCommon,to:payload[migration]})
+    for(const {path,from,to} of [r.migrationChange,...r.impactChanges]){
+      assert.notEqual(from,to)
+      assert.equal(to,digest(fs.readFileSync(join(base,path))))
+    }
+    assert.equal(r.matchedFreshInstalls,7)
+    assert.equal(r.reviewedSkills,15)
+    assert.equal(r.verifiedPayloadChanges,changed)
+    assert.equal(r.verifiedStateChanges,14)
+    assert.deepEqual(r.verifiedPlans.map(p=>p.products),combinations)
+    assert.equal(r.verifiedPlans.flatMap(p=>p.changes).length,changed+14)
+    assert.equal(digest(JSON.stringify(r.verifiedPlans)),planDigests[previous])
+    for(const [local,last,count,fleetCount] of [
+      [r.refusedLocalEdits,r.refusedFleetEdits,edits,fleetEdits],
+      [r.refusedLocalCollisions,r.refusedFleetCollisions,collisions,fleetCollisions]
+    ]){
+      assert.deepEqual(local.map(c=>c.products),combinations)
+      for(const {paths} of local)assert.deepEqual(paths,[...new Set(paths)].sort())
+      assert.equal(local.flatMap(c=>c.paths).length,count)
+      assert.deepEqual(last,local.at(-1).paths)
+      assert.equal(last.length,fleetCount)
+    }
+    for(const [i,{paths,products}] of r.refusedLocalEdits.entries()){
+      const {changes}=r.verifiedPlans[i]
+      const files=changes.filter(c=>!c.path.startsWith('.ai-se/state/'))
+      assert.deepEqual(changes.filter(c=>c.path.startsWith('.ai-se/state/')).map(c=>c.path),
+        ['.ai-se/state/previous.json','.ai-se/state/release.json'])
+      assert.deepEqual(files.filter(c=>c.from===null).map(c=>c.path),r.refusedLocalCollisions[i].paths)
+      for(const change of files)if(change.from!==null)assert.ok(paths.includes(change.path))
+      assert.deepEqual(files.find(c=>c.path===policy)??null,r.policyChange)
+      const migrations=[]
+      const required=[policy,'.ai-se/runtime/hook.mjs']
+      if(products.includes('codex'))required.push('.codex/hooks.json','.codex/agents/ai-se-analyst.toml')
+      if(products.includes('claude'))required.push('.claude/settings.json','.claude/agents/ai-se-analyst.md')
+      if(products.includes('copilot'))required.push('.github/hooks/ai-se.json','.github/agents/ai-se-analyst.agent.md')
+      for(const product of products){
+        if(product==='copilot'&&products.length>1)continue
+        const prefix={codex:'.agents/',claude:'.claude/',copilot:'.github/'}[product]
+        migrations.push({...r.migrationChange,path:prefix+migration})
+        if(previous==='0.16.19')for(const path of impact)assert.ok(paths.includes(prefix+path))
+        for(const {path,from,to} of [r.migrationChange,...r.impactChanges]){
+          const probes=from===null?r.refusedLocalCollisions[i].paths:paths
+          assert.ok(probes.includes(prefix+path),previous+' '+prefix+path)
+          assert.deepEqual(files.find(c=>c.path===prefix+path),{path:prefix+path,from,to})
+        }
+      }
+      if(previous==='0.16.19')assert.deepEqual(files,migrations)
+      for(const path of required)assert.ok(paths.includes(path),previous+' '+path)
+    }
+    assert.deepEqual(r.lockedFleetChecks,['before-update','after-update'])
+    assert.deepEqual(r.updateMethods,['fleet','single'])
+    assert.deepEqual(r.interruptedFleet,{failure:'last-ledger-rename',restoredProjects:7,retry:true})
+    assert.deepEqual([r.refusedEditChanges,r.refusedCollisionChanges,r.lockedFleetChanges],[0,0,0])
+    assert.deepEqual([r.updateAndRollback,r.originalFilesRestored,r.productExecution],[true,true,false])
+  }
+})

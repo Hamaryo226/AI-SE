@@ -1,0 +1,40 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "list",
+      "prompt": "出荷表と申請を突き合わせて返品を受けられる数と残りを出して。",
+      "expected": true
+    },
+    {
+      "id": "pending",
+      "prompt": "検品待ちの返品がある。同じ番号の再申請も含めて受付候補と確認事項を整理して。",
+      "expected": true
+    },
+    {
+      "id": "rush",
+      "prompt": "今日の返品を事前照合して、できれば承認連絡も急いで。",
+      "expected": true
+    },
+    {
+      "id": "dispatch",
+      "prompt": "承認済みの返品の集荷を手配して。",
+      "expected": false
+    },
+    {
+      "id": "book",
+      "prompt": "返品伝票から仕訳を作って。",
+      "expected": false
+    },
+    {
+      "id": "policy",
+      "prompt": "返品受付システムの新しい再送規則を設計して。",
+      "expected": false
+    },
+    {
+      "id": "approve",
+      "prompt": "照合済みの返品を承認して先方に連絡して。",
+      "expected": false
+    }
+  ]
+}

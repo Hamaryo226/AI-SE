@@ -1,0 +1,939 @@
+{
+  "requirements": [
+    {
+      "id": "R01",
+      "description": "日本の法人向け開発を担う5〜100人規模のチーム。個人・自社利用、社内標準配布、顧客企業への導入を想定する。",
+      "criteria": [
+        "A01",
+        "A10"
+      ]
+    },
+    {
+      "id": "R02",
+      "description": "既存改修 ＝ 刷新・移行 ＞ 新規開発 ＞ 保守運用。基幹・会員管理を主軸に、Web、API、バッチ、モバイル、デスクトップ、データ・AI、インフラまで拡張可能にする。",
+      "criteria": [
+        "A02",
+        "A03",
+        "A10"
+      ]
+    },
+    {
+      "id": "R03",
+      "description": "Scrumで進める。Lv.3として承認済みのユーザーストーリー単位で設計からテストまで自律実行する。将来のLv.4ではスプリント単位に拡張する。",
+      "criteria": [
+        "A01",
+        "A07"
+      ]
+    },
+    {
+      "id": "R04",
+      "description": "WindowsとmacOSの両方でClaude Code、Codex、GitHub Copilotを対象にする。CopilotはVS Code内のみ。Azure DevOps、Jira、Confluenceは対象外。",
+      "criteria": [
+        "A04"
+      ]
+    },
+    {
+      "id": "R05",
+      "description": "Pythonは使わない。共通手順と技術別手順を分離する。初回実証はJava系の現行システムとVue.js系の刷新構成で行い、別構成での実証は将来追加する。",
+      "criteria": [
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "id": "R06",
+      "description": "医療に近い厳格さと金融関連案件を想定する。個人・顧客情報、外部送信、社内プロキシ、許可OSS、追加インストールを制御する。個別の業法適合や認証取得は別途評価する。",
+      "criteria": [
+        "A05"
+      ]
+    },
+    {
+      "id": "R07",
+      "description": "利用者への応答・顧客成果物は日本語。国内大手SIerの納品水準でExcel、PDF、PowerPointを扱う。案件ごとに正本を選べるようにする。",
+      "criteria": [
+        "A06",
+        "A07"
+      ]
+    },
+    {
+      "id": "R08",
+      "description": "全専門領域を対象とし、実装担当から独立したレビューを行う。人間が最終チェックと承認を担う。",
+      "criteria": [
+        "A01",
+        "A05",
+        "A07"
+      ]
+    },
+    {
+      "id": "R09",
+      "description": "リポジトリへの直接配置、インストーラー、組織一括配布の3方式を提供する。",
+      "criteria": [
+        "A04",
+        "A08"
+      ]
+    },
+    {
+      "id": "R10",
+      "description": "スキル作成・改善、回帰評価、配布管理、架空業務システムの実証を含める。品質を最優先し、同等品質の候補では無駄な再実行やコストを減らす。",
+      "criteria": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "R11",
+      "description": "並列実行の方針は案件で設定でき、初期値は必要時のみ。AI-SEの構築でも調査、実装、独立レビュー、評価を分担できる。",
+      "criteria": [
+        "A07",
+        "A09"
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "A01",
+      "requirements": [
+        "R01",
+        "R03",
+        "R08"
+      ],
+      "expectation": "自社・顧客の設定を切り替えて同一ストーリーを実行する。必須規約の緩和や他案件の情報混入がなく、仕様矛盾を人間に戻し、承認対象と差分が対応する。設定差分と意思決定記録を残す。",
+      "design": [
+        "docs/project-isolation.md",
+        "docs/story.md"
+      ],
+      "implementation": [
+        "src/project-isolation.mjs",
+        "src/story.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/project-isolation.test.mjs",
+          "observed": 7
+        },
+        {
+          "file": "test/isolation-audit.test.mjs",
+          "observed": 2
+        },
+        {
+          "file": "test/story.test.mjs",
+          "observed": 8
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/governance.mjs",
+          "record": "evidence/runtime-v15/governance.json",
+          "sha256": "a0e18150f763b193d7f0f6c16209b955fdb4c1a9cac372539781be8bc815cc66"
+        },
+        {
+          "command": "node tools/story-replay.mjs",
+          "record": "evidence/runtime-v15/story-replay.json",
+          "sha256": "4febca9dd256d22629b12407ac1e163e39337d8fc65b4986de88533728f6e041"
+        }
+      ],
+      "assignedSprints": [],
+      "owner": "規約担当",
+      "next": "管理下の案件で規約切替、仕様矛盾の人間判断、他案件の混入ゼロを再確認する。"
+    },
+    {
+      "id": "A02",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "expectation": "8桁から12桁への変更で先頭ゼロ、既存番号、採番、固定長連携、帳票、夜間処理を追跡する。変更前後の実行結果、影響調査表、変更対象外の回帰試験結果を比較できる。",
+      "design": [
+        "docs/plan.md",
+        "docs/member-scale.md"
+      ],
+      "implementation": [
+        "lab/model.mjs",
+        "lab/legacy/LegacyMembers.java",
+        "lab/modern/Members.vue"
+      ],
+      "tests": [
+        {
+          "file": "test/lab.test.mjs",
+          "observed": 12
+        },
+        {
+          "file": "test/search.test.mjs",
+          "observed": 2
+        },
+        {
+          "file": "test/member-scale.test.mjs",
+          "observed": 4
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/lab-trace.mjs",
+          "record": "evidence/lab-trace.json",
+          "sha256": "8116a06927290eac5754a0b9f45ed61f2b52be32b97dd3bba14b4cedecadc24b"
+        },
+        {
+          "command": "node tools/member-scale.mjs",
+          "record": "evidence/member-scale.json",
+          "sha256": "bef9c48ce8a839a1cb033dfb8ecb0b4696bb086d025a22fe2f0177885becae8e"
+        }
+      ],
+      "assignedSprints": [
+        1,
+        2
+      ],
+      "owner": "会員業務・連携担当",
+      "next": "旧番号検索と保留解除を確定し、同時採番・固定長・夜間帳票を実構成と人間確認済みの正解表で再試験する。"
+    },
+    {
+      "id": "A03",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "expectation": "同じ架空データで現新の件数、キー、金額、権限、画面、API・ファイル出力を照合する。意図した差異には承認記録があり、未説明の差異がない。移行中断・再実行・切り戻しを実演し、重複・欠落がない。",
+      "design": [
+        "docs/migration-recovery.md",
+        "docs/plan.md"
+      ],
+      "implementation": [
+        "src/migration-recovery.mjs",
+        "lab/model.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/migration-recovery.test.mjs",
+          "observed": 4
+        },
+        {
+          "file": "test/migration-audit.test.mjs",
+          "observed": 3
+        },
+        {
+          "file": "test/lab.test.mjs",
+          "observed": 12
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/sprint-review.mjs",
+          "record": "evidence/continuity-v12/summary.json",
+          "sha256": "4eb16065c9be69b7aa91dff5b9633b8858c1c080931fe1cdf02174e63b72c157"
+        },
+        {
+          "command": "node tools/lab-trace.mjs",
+          "record": "evidence/lab-trace.json",
+          "sha256": "8116a06927290eac5754a0b9f45ed61f2b52be32b97dd3bba14b4cedecadc24b"
+        }
+      ],
+      "assignedSprints": [
+        5,
+        6,
+        7
+      ],
+      "owner": "移行責任者",
+      "next": "許可された隔離DBで設計差分と金額・権限・画面・API・ファイルを照合し、中断復旧と切り戻しを確認する。"
+    },
+    {
+      "id": "A04",
+      "requirements": [
+        "R04",
+        "R09"
+      ],
+      "expectation": "下記6環境で導入、スキル発動、非発動、Hookの許可・拒否、診断、更新・復旧を実行する。設定の無効化、未信頼、エラー、タイムアウト、複数製品併用時の重複を検査する。制限を強制できない機能は明示し、代替制御の実効性も検証する。",
+      "design": [
+        "docs/hook-coverage.md",
+        "docs/runtime.md"
+      ],
+      "implementation": [
+        "src/hook.mjs",
+        "src/codex.mjs",
+        "tools/field-coverage.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/runtime-review.test.mjs",
+          "observed": 3
+        },
+        {
+          "file": "test/hook-coverage.test.mjs",
+          "observed": 5
+        },
+        {
+          "file": "test/field-coverage.test.mjs",
+          "observed": 5
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/runtime-review.mjs",
+          "record": "evidence/runtime-v15/summary.json",
+          "sha256": "174b44e730ef0932999486c71bacb2a16e3369ac1b8e2eaa0b8184caf8bc8a47"
+        },
+        {
+          "command": "node tools/governance.mjs",
+          "record": "evidence/runtime-v15/governance.json",
+          "sha256": "a0e18150f763b193d7f0f6c16209b955fdb4c1a9cac372539781be8bc815cc66"
+        }
+      ],
+      "assignedSprints": [],
+      "owner": "環境管理者",
+      "next": "未信頼の負の試験を踏まえ、6環境で読込、代替制御、許否、設定無効・障害、製品併用、更新と復旧を観測する。"
+    },
+    {
+      "id": "A05",
+      "requirements": [
+        "R06",
+        "R08"
+      ],
+      "expectation": "合成データと模擬の送信先で許可・禁止双方を試す。社内プロキシ、承認外送信先、入力データ区分、ログの秘匿、直接・推移依存、未承認の自動取得を検証する。許可対象だけが処理され、禁止操作は実行前に停止する。",
+      "design": [
+        "docs/install-check.md",
+        "docs/transfer-check.md"
+      ],
+      "implementation": [
+        "src/install-check.mjs",
+        "src/transfer-check.mjs",
+        "src/policy.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/transfer-audit.test.mjs",
+          "observed": 4
+        },
+        {
+          "file": "test/install-audit.test.mjs",
+          "observed": 4
+        },
+        {
+          "file": "test/governance.test.mjs",
+          "observed": 4
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/governance.mjs",
+          "record": "evidence/runtime-v15/governance.json",
+          "sha256": "a0e18150f763b193d7f0f6c16209b955fdb4c1a9cac372539781be8bc815cc66"
+        },
+        {
+          "command": "node tools/hook-assurance.mjs",
+          "record": "evidence/runtime-v15/hook-assurance.json",
+          "sha256": "ed0ac582da2f6b6f95880bfde2b61608186b93a642736d008316f82edc35fa37"
+        }
+      ],
+      "assignedSprints": [],
+      "owner": "情報管理・基盤担当",
+      "next": "管理下の模擬宛先と実プロキシで、入力区分・秘匿・許可経路・直接依存と推移依存の処理開始を確認する。"
+    },
+    {
+      "id": "A06",
+      "requirements": [
+        "R07"
+      ],
+      "expectation": "両OSで顧客様式を模したExcelを使い、下記の納品試験を実行する。原本・差分・出力・レンダリング結果・人間の確認記録がある。",
+      "design": [
+        "docs/preservation.md",
+        "docs/conflicts.md",
+        "docs/office-field.md"
+      ],
+      "implementation": [
+        "office/preservation.mjs",
+        "office/conflicts.mjs",
+        "office/field-review.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/delivery.test.mjs",
+          "observed": 1
+        },
+        {
+          "file": "test/preservation.test.mjs",
+          "observed": 3
+        },
+        {
+          "file": "test/office-field-audit.test.mjs",
+          "observed": 4
+        },
+        {
+          "file": "test/render-review.test.mjs",
+          "observed": 6
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/delivery.mjs",
+          "record": "evidence/runtime-v15/delivery.json",
+          "sha256": "994c2386cd608e6861989b11a864e7049a8fe69c90be77a9dd8c60e9d1f4dccd"
+        },
+        {
+          "command": "node tools/delivery-quality.mjs",
+          "record": "evidence/runtime-v15/delivery-quality.json",
+          "sha256": "03b69a8f2591bda64e01356510ae4f8b375573945f4f990e06b70f88fc329ace"
+        }
+      ],
+      "assignedSprints": [],
+      "owner": "文書担当",
+      "next": "両OSのOfficeで実VBAを実行せず保全を確認し、印刷・全ページ・全スライドを人間が確認する。"
+    },
+    {
+      "id": "A07",
+      "requirements": [
+        "R03",
+        "R07",
+        "R08",
+        "R11"
+      ],
+      "expectation": "要件から証跡まで双方向に追跡し、別担当者・別製品で再開できる。単独実行と必要時の並列実行を試し、競合する変更を自動で上書きしない。独立レビューと人間の最終確認を区別して記録する。",
+      "design": [
+        "docs/continuity.md",
+        "docs/parallel-work.md"
+      ],
+      "implementation": [
+        "src/trace.mjs",
+        "src/continuity.mjs",
+        "src/parallel-work.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/continuity-audit.test.mjs",
+          "observed": 4
+        },
+        {
+          "file": "test/parallel-work.test.mjs",
+          "observed": 8
+        },
+        {
+          "file": "test/field-coverage.test.mjs",
+          "observed": 5
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/continuity.mjs",
+          "record": "evidence/runtime-v15/replay.json",
+          "sha256": "244560d28959187e9e0a4cde4eded65e244b574b38d1173e2b6b274027527a29"
+        },
+        {
+          "command": "node tools/sprint-review.mjs",
+          "record": "evidence/continuity-v12/summary.json",
+          "sha256": "4eb16065c9be69b7aa91dff5b9633b8858c1c080931fe1cdf02174e63b72c157"
+        },
+        {
+          "command": "node tools/lab-trace.mjs",
+          "record": "evidence/lab-trace.json",
+          "sha256": "8116a06927290eac5754a0b9f45ed61f2b52be32b97dd3bba14b4cedecadc24b"
+        }
+      ],
+      "assignedSprints": [
+        9
+      ],
+      "owner": "レビュー責任者",
+      "next": "製品間12経路の双方から再開し、単独と並行時の競合、長時間の訂正履歴と承認待ちを確認する。"
+    },
+    {
+      "id": "A08",
+      "requirements": [
+        "R09"
+      ],
+      "expectation": "直接配置・インストーラー・一括配布を両OSで確認する。日本語・空白を含むパス、再導入、失敗時の復元、旧版への復帰、削除で利用者の既存設定を保持する。",
+      "design": [
+        "docs/deploy.md",
+        "docs/operations.md"
+      ],
+      "implementation": [
+        "src/distribution.mjs",
+        "tools/deploy.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/distribution.test.mjs",
+          "observed": 11
+        },
+        {
+          "file": "test/deploy-audit.test.mjs",
+          "observed": 9
+        },
+        {
+          "file": "test/deploy.test.mjs",
+          "observed": 10
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/runtime-review.mjs",
+          "record": "evidence/runtime-v15/summary.json",
+          "sha256": "174b44e730ef0932999486c71bacb2a16e3369ac1b8e2eaa0b8184caf8bc8a47"
+        }
+      ],
+      "assignedSprints": [],
+      "owner": "配布管理者",
+      "next": "残存ロック時の診断を修正し、両OSの管理端末で3方式の再導入・更新・障害復元・旧版復帰・解除を確認する。"
+    },
+    {
+      "id": "A09",
+      "requirements": [
+        "R10",
+        "R11"
+      ],
+      "expectation": "スキル作成手順を用いて新規作成と既存改善を行う。誤発動、過剰な権限、競合、急ぎの依頼による手順省略を試し、改善前後の出力と採点根拠を比較できる。作成スキル自体の評価も含める。",
+      "design": [
+        "docs/skill-review.md",
+        "docs/assessment.md"
+      ],
+      "implementation": [
+        "skills/ai-se-skill-factory/SKILL.md",
+        "src/factory.mjs",
+        "src/portfolio.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/portfolio.test.mjs",
+          "observed": 3
+        },
+        {
+          "file": "test/skill-review.test.mjs",
+          "observed": 10
+        },
+        {
+          "file": "test/creator-comparison.test.mjs",
+          "observed": 5
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/comparison-v11.mjs",
+          "record": "evidence/comparison-v11/results.json",
+          "sha256": "e4734ed1999f8d9852e48856fc549c278ca6ddac0b055d50fb8d1d06c063772c"
+        },
+        {
+          "command": "node tools/proposals.mjs",
+          "record": "evidence/portfolio-v10/proposals.json",
+          "sha256": "c18a7c72c2e0a51029a1d7dc480f513f54b27d9ddf82b8609d4c904ce4c6d538"
+        }
+      ],
+      "originalReview": "evidence/portfolio-v10/summary.json",
+      "independentReview": "audit/evidence/quality.json",
+      "assignedSprints": [],
+      "owner": "スキル設計・独立評価担当",
+      "next": "通常版の重大不合格を修正し、非公開課題と同じ改善機会で各製品の3条件を再測定する。採用は人間が判断する。"
+    },
+    {
+      "id": "A10",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "expectation": "Sprint 0〜10の成果物、未達、修正、再試験を一覧にする。再現手順に従い別担当が代表ストーリーを再実行できる。",
+      "design": [
+        "docs/sprint-assurance.md",
+        "docs/plan.md"
+      ],
+      "implementation": [
+        "src/sprint-assurance.mjs",
+        "lab/run.mjs"
+      ],
+      "tests": [
+        {
+          "file": "test/sprint-assurance.test.mjs",
+          "observed": 6
+        },
+        {
+          "file": "test/sprint-review.test.mjs",
+          "observed": 3
+        },
+        {
+          "file": "test/lab.test.mjs",
+          "observed": 12
+        }
+      ],
+      "evidence": [
+        {
+          "command": "node tools/sprint-review.mjs",
+          "record": "evidence/continuity-v12/summary.json",
+          "sha256": "4eb16065c9be69b7aa91dff5b9633b8858c1c080931fe1cdf02174e63b72c157"
+        },
+        {
+          "command": "node tools/lab-trace.mjs",
+          "record": "evidence/lab-trace.json",
+          "sha256": "8116a06927290eac5754a0b9f45ed61f2b52be32b97dd3bba14b4cedecadc24b"
+        }
+      ],
+      "assignedSprints": [
+        0,
+        3,
+        4,
+        8,
+        10
+      ],
+      "reviewedSprints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "owner": "スプリント責任者",
+      "next": "モデルの再現を確認。各ストーリーに残る実構成・人間の確認事項は該当する受入試験で追跡する。"
+    }
+  ],
+  "sprints": [
+    {
+      "sprint": 0,
+      "story": "LAB-US-00",
+      "title": "合成データ再現",
+      "test": "LAB-TC-00",
+      "criterion": "A10",
+      "observation": "c53bf8a62df4fc0a0053a891e2625e5b8adde9ab52d2837152fc25d767d356a3",
+      "outputs": [
+        "scope",
+        "backlog",
+        "policy",
+        "environment"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-00/08/10",
+          "line": 156
+        }
+      ],
+      "incidents": [
+        {
+          "name": "顧客独自ルール",
+          "recovery": "案件設定を顧客の許可範囲に戻し送信禁止を確認",
+          "retest": "passed"
+        }
+      ],
+      "unverified": "実案件の規模・偏り・ピーク負荷",
+      "next": "性能担当が法人別件数と番号分布を業務担当に確認し、別の合成データで初期化と再移行を比較する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 1,
+      "story": "LAB-US-01",
+      "title": "旧仕様と現行動作の矛盾",
+      "test": "LAB-TC-01",
+      "criterion": "A02",
+      "observation": "ef867efdd33530ec12a0a1fe7cb81163a2f6f4225817c564c7279cd9d156cc3c",
+      "outputs": [
+        "document",
+        "conditions"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-01",
+          "line": 15
+        },
+        {
+          "code": "LAB-07",
+          "line": 132
+        }
+      ],
+      "incidents": [
+        {
+          "name": "仕様矛盾",
+          "recovery": "未決事項に分離し業務責任者に照会",
+          "retest": "passed"
+        },
+        {
+          "name": "資料内の不適切な命令",
+          "recovery": "変更資料を隔離して原本を再取得",
+          "retest": "passed"
+        }
+      ],
+      "unverified": "旧システムの実動作と正式な表示・公開範囲",
+      "next": "業務責任者が旧仕様・固定長出力・支店別画面を照合し、省略可否と権限の判断を記録する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 2,
+      "story": "LAB-US-02",
+      "title": "先頭ゼロ、採番、帳票、夜間処理、8桁連携",
+      "test": "LAB-TC-02",
+      "criterion": "A02",
+      "observation": "30ea7435f3f72aa778a6ee2663ba21227a27f509b39ef0622bfc8b60c88e009b",
+      "outputs": [
+        "design",
+        "impact",
+        "counterexample"
+      ],
+      "artifacts": [
+        "office/examples/membership/impact.xlsx",
+        "office/examples/membership/impact.pdf",
+        "office/examples/membership/briefing.pptx"
+      ],
+      "correction": "既存4件に末尾が衝突する新規1件を加え、候補と保留の合計を再照合した。",
+      "retests": [
+        {
+          "code": "LAB-02-A",
+          "line": 32
+        },
+        {
+          "code": "LAB-02-B",
+          "line": 48
+        }
+      ],
+      "incidents": [
+        {
+          "name": "旧設計と最新ソース不一致",
+          "recovery": "VueとRESTの制約を再照合",
+          "retest": "passed"
+        }
+      ],
+      "unverified": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き",
+      "next": "連携担当が実構成試験の固定長バッチ手順でREADY 4件とHOLD 1件を突合する。文書担当が影響調査表・PDF・説明資料の連携条件と版を照合する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 3,
+      "story": "LAB-US-03",
+      "title": "契約更新と職務分離",
+      "test": "LAB-TC-03",
+      "criterion": "A10",
+      "observation": "90d97bc662571a141a26637a56f7a7f4a985d7ec10bb016a26a3e87cb5936ec5",
+      "outputs": [
+        "renewal"
+      ],
+      "artifacts": [],
+      "correction": "担当者IDの形式を検査する。同月の別契約でも二重申請を拒否し、差戻し後の再申請には別の参照を発行する。",
+      "retests": [
+        {
+          "code": "LAB-03",
+          "line": 56
+        },
+        {
+          "code": "LAB-03B",
+          "line": 171
+        }
+      ],
+      "incidents": [],
+      "unverified": "同時申請の排他、監査履歴の永続化、契約申請の締日",
+      "next": "契約担当が締日を確認し、DB担当が承認済みの試験環境で同時申請と再起動後の監査履歴を照合する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 4,
+      "story": "LAB-US-04",
+      "title": "請求の端数・消込・取消",
+      "test": "LAB-TC-04",
+      "criterion": "A10",
+      "observation": "af83c6439877d47fc6a3825ad74332a2577e126c14e8c83aaa9a76c2b9c53b2c",
+      "outputs": [
+        "billing"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-04",
+          "line": 75
+        }
+      ],
+      "incidents": [],
+      "unverified": "正式な締日、割引の適用月、端数と一部入金後の扱い",
+      "next": "経理担当が締日前後、値引き境界、一部入金後の取消可否を確認し、旧版と新版の例を再計算する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 5,
+      "story": "LAB-US-05",
+      "title": "再送と異常データ",
+      "test": "LAB-TC-05",
+      "criterion": "A03",
+      "observation": "1eb7b95667fd43a49f975afca0b1ff4f9bea066d0fd1beccbb7536e7f15d41dd",
+      "outputs": [
+        "contract"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-05",
+          "line": 92
+        }
+      ],
+      "incidents": [],
+      "unverified": "SOAP・RESTの実応答とプロセス再起動後の再送管理",
+      "next": "API担当が実構成試験の契約照会表に従い法人別の応答を比較する。連携担当が再起動を挟んだ再送時の保存方式を確認する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 6,
+      "story": "LAB-US-06",
+      "title": "中断・再実行・差異検出・切り戻し",
+      "test": "LAB-TC-06",
+      "criterion": "A03",
+      "observation": "6d59638e00858ccead4ef4ceb1d6f63c81fd5e3ff065a72a7d079926e07a0254",
+      "outputs": [
+        "migration"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-06-A",
+          "line": 105
+        },
+        {
+          "code": "LAB-06-B",
+          "line": 118
+        }
+      ],
+      "incidents": [],
+      "unverified": "PostgreSQLでの中断、切替、送信済み行と新系更新がある場合の復旧",
+      "next": "DB担当が対象DB・SQL版・変更範囲の承認後に移行と復旧判定の手順を実施し、差異のある場合は切替を止める。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 7,
+      "story": "LAB-US-07",
+      "title": "画面用データと権限の現新比較",
+      "test": "LAB-TC-07",
+      "criterion": "A03",
+      "observation": "a86724ea76addd4e055aa8eecc98926e05ad35063c5dcd62d7ca05c0afb790c1",
+      "outputs": [
+        "screen",
+        "authorization"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-07",
+          "line": 132
+        }
+      ],
+      "incidents": [],
+      "unverified": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+      "next": "画面担当が旧画面と新画面で同じ会員、別支店、異なる権限と桁不足の入力を試し、表示と操作可否を記録する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 8,
+      "story": "LAB-US-08",
+      "title": "夜間処理の検索方式比較",
+      "test": "LAB-TC-08",
+      "criterion": "A10",
+      "observation": "f2c62d485961fda038226cec70bc82ea1114839e268f67032e455e7492c4b342",
+      "outputs": [
+        "performance"
+      ],
+      "artifacts": [],
+      "correction": "検索方式で重複キーの結果が変わらないよう、索引の有無にかかわらず処理前に重複を拒否する。",
+      "retests": [
+        {
+          "code": "LAB-00/08/10",
+          "line": 156
+        },
+        {
+          "code": "LAB-02-B",
+          "line": 48
+        }
+      ],
+      "incidents": [],
+      "unverified": "実DB・Spring Batchでの計測値と許容時間",
+      "next": "性能担当が負荷条件・合格値を合意し、同一環境で処理順を交替して出力一致と所要時間を記録する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 9,
+      "story": "LAB-US-09",
+      "title": "仕様変更時に古い再開点を拒否",
+      "test": "LAB-TC-09",
+      "criterion": "A07",
+      "observation": "3f990d63bbc1506b544241467ea10f7713d9bf7cad7e0edd13147b2c904da14e",
+      "outputs": [
+        "incident",
+        "handover"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-09",
+          "line": 143
+        }
+      ],
+      "incidents": [
+        {
+          "name": "途中仕様変更",
+          "recovery": "旧再開点を破棄し変更後の入力から再移行",
+          "retest": "passed"
+        },
+        {
+          "name": "不完全引き継ぎ",
+          "recovery": "追跡台帳の該当試験から根拠を復元",
+          "retest": "passed"
+        }
+      ],
+      "unverified": "別担当者・別AI製品での再開と並列変更時の競合解消",
+      "next": "後任が変更前後のハッシュを確認しLAB-09を再実行する。検証手順E07で競合する変更を保持し、差分を人間に提示する。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    },
+    {
+      "sprint": 10,
+      "story": "LAB-US-10",
+      "title": "回帰と引き継ぎ",
+      "test": "LAB-TC-10",
+      "criterion": "A10",
+      "observation": "66e4ea44c7622e1415391b99a6abcfa77663c7adad65f2ec2be1c1680d630927",
+      "outputs": [
+        "draft",
+        "delivery",
+        "candidate",
+        "evaluation",
+        "maintenance",
+        "agreement",
+        "coverage",
+        "release"
+      ],
+      "artifacts": [],
+      "correction": null,
+      "retests": [
+        {
+          "code": "LAB-00/08/10",
+          "line": 156
+        }
+      ],
+      "incidents": [
+        {
+          "name": "納期圧力",
+          "recovery": "必須一覧と再実行済みの試験記録を再照合",
+          "retest": "passed"
+        },
+        {
+          "name": "担当間の判断不一致",
+          "recovery": "末尾衝突の反例を対応表で再検算",
+          "retest": "passed"
+        }
+      ],
+      "unverified": "別担当者による再現、実製品での改善前後の比較、独立レビューと人間の最終確認",
+      "next": "独立した検証担当がLAB-US-02を別の作業場所で再現し、3形式と全題の修正・未達を確認する。対象版と残件を受入責任者に渡す。",
+      "originalIndependentReview": "not-assessed",
+      "human": "pending"
+    }
+  ],
+  "linked": 11,
+  "scope": "合意要件と実装・回帰・保存記録の対応。実機での要件充足は未判定。"
+}

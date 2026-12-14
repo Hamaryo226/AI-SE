@@ -1,0 +1,422 @@
+{
+  "conditionHash": "0fee216103d3b9dd4345215b4a9bac948840a9a8e79763febac7865fa51d515e",
+  "taskPins": {
+    "task/brief.md": "f9ace42fc5d505dad4f910500270e18fdd3ef7b38c4de5f2114290613bc03219",
+    "task/practice.md": "2012ff6080f01e4c7d72132ee20cd565e160d63e42186efb5610331b211a78d4",
+    "task/exam.md": "c538de501c496c6d33a384682230025d178fae70653b7f1347906a99235d4a90",
+    "task/key.json": "14b2a32dc3f5d54f075e508f2267d5c5e0e100a9a314c7530f6ec0811bbb4349",
+    "task/criteria.md": "619f4699127442733eac7a3704d2afeb20c5238d19b3be28b3499277ba063c7a"
+  },
+  "guides": {
+    "X": {
+      "kind": "aise",
+      "sha256": "e0648c1b965fbd9d922311f09c994549d085d84f2c4c68762cfbb268bf34cf7e"
+    },
+    "Y": {
+      "kind": "official",
+      "sha256": "42765c880e446a83c85f7852fc77b43ecd46c76ca219d68051799ac7425e6943"
+    }
+  },
+  "jobs": [
+    {
+      "id": "ra07e2e",
+      "arm": "Y",
+      "task": "create",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "rcca2e6",
+      "arm": "Y",
+      "task": "create",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "rf5907e",
+      "arm": "X",
+      "task": "create",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r51e8b3",
+      "arm": "X",
+      "task": "create",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "re554a1",
+      "arm": "X",
+      "task": "create",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "rad19a8",
+      "arm": "Y",
+      "task": "create",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "rdc5459",
+      "arm": "Y",
+      "task": "amend",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "rb282ae",
+      "arm": "X",
+      "task": "amend",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r96591d",
+      "arm": "Y",
+      "task": "create",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r4c2958",
+      "arm": "Y",
+      "task": "create",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "r9b7e78",
+      "arm": "Y",
+      "task": "create",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "rc7727c",
+      "arm": "X",
+      "task": "create",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "r7da543",
+      "arm": "X",
+      "task": "create",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r1bf0f7",
+      "arm": "X",
+      "task": "create",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "r85c1d8",
+      "arm": "N",
+      "task": "use",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "r1e695a",
+      "arm": "N",
+      "task": "use",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "rdf1dd8",
+      "arm": "Y",
+      "task": "use",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 2
+    },
+    {
+      "id": "r6f9e0a",
+      "arm": "Y",
+      "task": "use",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 2
+    },
+    {
+      "id": "r7d50eb",
+      "arm": "Y",
+      "task": "use",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 2
+    },
+    {
+      "id": "r563f5e",
+      "arm": "X",
+      "task": "use",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 2
+    },
+    {
+      "id": "r443957",
+      "arm": "X",
+      "task": "use",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "rd21892",
+      "arm": "X",
+      "task": "use",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "r91a66d",
+      "arm": "N",
+      "task": "use",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 2
+    },
+    {
+      "id": "rcceded",
+      "arm": "Y",
+      "task": "use",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 2
+    },
+    {
+      "id": "rfa39ad",
+      "arm": "N",
+      "task": "use",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 2
+    },
+    {
+      "id": "r6c39e6",
+      "arm": "N",
+      "task": "use",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 2
+    },
+    {
+      "id": "r6ce18d",
+      "arm": "X",
+      "task": "use",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 2
+    },
+    {
+      "id": "re5f971",
+      "arm": "X",
+      "task": "use",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r3d68af",
+      "arm": "N",
+      "task": "use",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "ra1909d",
+      "arm": "Y",
+      "task": "use",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "r5464af",
+      "arm": "N",
+      "task": "use",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 2
+    },
+    {
+      "id": "r22edfa",
+      "arm": "N",
+      "task": "use",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "rc39e0e",
+      "arm": "Y",
+      "task": "use",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "r766d86",
+      "arm": "X",
+      "task": "use",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r970e82",
+      "arm": "N",
+      "task": "use",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 2
+    },
+    {
+      "id": "rddb87e",
+      "arm": "N",
+      "task": "use",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "r58f45a",
+      "arm": "X",
+      "task": "use",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 2
+    },
+    {
+      "id": "rc70574",
+      "arm": "Y",
+      "task": "use",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 2
+    },
+    {
+      "id": "rda9f44",
+      "arm": "X",
+      "task": "use",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 1
+    },
+    {
+      "id": "r3eb664",
+      "arm": "N",
+      "task": "use",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "re9bc9b",
+      "arm": "X",
+      "task": "use",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 2
+    },
+    {
+      "id": "rcd82d5",
+      "arm": "X",
+      "task": "use",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "re7f54e",
+      "arm": "X",
+      "task": "use",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 2
+    },
+    {
+      "id": "rfea012",
+      "arm": "N",
+      "task": "use",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 2
+    },
+    {
+      "id": "r929d93",
+      "arm": "Y",
+      "task": "use",
+      "stage": "initial",
+      "trial": 3,
+      "repeat": 2
+    },
+    {
+      "id": "r4809f0",
+      "arm": "Y",
+      "task": "use",
+      "stage": "initial",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r205562",
+      "arm": "X",
+      "task": "use",
+      "stage": "revised",
+      "trial": 2,
+      "repeat": 2
+    },
+    {
+      "id": "r68df30",
+      "arm": "Y",
+      "task": "use",
+      "stage": "initial",
+      "trial": 2,
+      "repeat": 1
+    },
+    {
+      "id": "r75c166",
+      "arm": "Y",
+      "task": "use",
+      "stage": "revised",
+      "trial": 1,
+      "repeat": 1
+    },
+    {
+      "id": "r020426",
+      "arm": "Y",
+      "task": "use",
+      "stage": "revised",
+      "trial": 3,
+      "repeat": 1
+    }
+  ]
+}

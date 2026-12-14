@@ -1,0 +1,20 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "f81936b8c78b05513ba2d35b52944179bd263e80205a2a2ea7a6db6d2cadc648",
+  "sha256": "e4c8b9957dc93afbd210757b7aa4a2ca66bd7419283ded8bc22791fd3342245e",
+  "caseHash": "483901574a4950b629e7430d54cb3bdb25b895d149cc6800f4c7bb7cd6eab02e",
+  "reason": "事前の基準記録がない場合の扱いと、作成後の参考評価を区別し、初見試験の結果を版に結び付ける。",
+  "failures": [
+    {
+      "id": "F01",
+      "observed": "締日スキルの生成前にスキルなしの比較がなく、合成反例のみで工程を進めた。",
+      "evidence": "evidence/closing-review.md"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+    "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+    "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7"
+  },
+  "status": "要独立レビュー・未配布"
+}

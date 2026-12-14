@@ -1,0 +1,24 @@
+{
+  "format": "ai-se/maven-resolved/v1",
+  "direct": [
+    "test.demo:core@1.0.0"
+  ],
+  "packages": [
+    {
+      "id": "test.demo:core@1.0.0",
+      "resolved": "https://mirror.invalid/maven/test/demo/core/1.0.0/core-1.0.0.jar",
+      "integrity": "sha512-JGF3YgmhlX/k0SPr1MmQtVoPattr9I4+En59hyM3nUc6wGN44pfFgsHeL/ShADwAZ9mhttiRvcRZD1ipxkj3hA==",
+      "license": "Apache-2.0",
+      "requires": [
+        "test.demo:util@1.1.0"
+      ]
+    },
+    {
+      "id": "test.demo:util@1.1.0",
+      "resolved": "https://mirror.invalid/maven/test/demo/util/1.1.0/util-1.1.0.jar",
+      "integrity": "sha512-AVOW8FAz0YAgyg1CNpNcpgK9wEemV+9kiHxbmkY8AzWobFZUrVIOTJMYYQ7sVLTC0jWRNDONJStq6gn6RvziGA==",
+      "license": "Apache-2.0",
+      "requires": []
+    }
+  ]
+}

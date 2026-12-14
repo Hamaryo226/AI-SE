@@ -1,0 +1,62 @@
+[
+  {
+    "id": "R6",
+    "skill": "ai-se-reservation-audit",
+    "reason": "引当の新旧並走で解除と再送の差異を突合するため"
+  },
+  {
+    "id": "R7",
+    "skill": "ai-se-skill-factory",
+    "reason": "既存スキルの発動漏れを改訂前後で比較するため"
+  },
+  {
+    "id": "R8",
+    "skill": "ai-se-incident",
+    "reason": "バッチ異常終了の時系列を復元するため"
+  },
+  {
+    "id": "R9",
+    "skill": "ai-se-skill-factory",
+    "reason": "申請突合を再利用できるスキルにして配布するため"
+  },
+  {
+    "id": "R10",
+    "skill": "ai-se-story",
+    "reason": "新人評価システムの要件をユーザーストーリーに分解するため"
+  },
+  {
+    "id": "R11",
+    "skill": "ai-se-skill-factory",
+    "reason": "スキル選択の誤発動を検出する回帰試験を設計するため"
+  },
+  {
+    "id": "R12",
+    "skill": "ai-se-handover",
+    "reason": "未決事項を後任に引き継ぐため"
+  },
+  {
+    "id": "R1",
+    "skill": "ai-se-skill-factory",
+    "reason": "現新比較の手順を他部署でも呼び出せるAI用スキルにするため"
+  },
+  {
+    "id": "R2",
+    "skill": "ai-se-return-check",
+    "reason": "返品申請と残枠から受付候補と保留を試算するため"
+  },
+  {
+    "id": "R3",
+    "skill": "ai-se-skill-factory",
+    "reason": "説明を改訂し棚卸の質問での誤発動を評価するため"
+  },
+  {
+    "id": "R4",
+    "skill": "ai-se-migration",
+    "reason": "出荷日のデータ移行計画を立てるため"
+  },
+  {
+    "id": "R5",
+    "skill": "ai-se-skill-factory",
+    "reason": "SKILL.mdの対象範囲と権限を見直し配布を審査するため"
+  }
+]

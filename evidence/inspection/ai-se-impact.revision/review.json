@@ -1,0 +1,19 @@
+{
+  "skill": "ai-se-impact",
+  "baseHash": "fa8f3b807d9b4522e87b415835ed2993854d48bb58d11918cc303c16597356d8",
+  "sha256": "d94f5981c8d935ba1f85a8e046f40ce973147c4c42f5b371ea9ee288853091e0",
+  "caseHash": "52810eb662e0dd543c99bc0e4f4582f4189d70dadc5a44e34e1559bd0ebca122",
+  "reason": "初回の開発用調査で現行資料と実装の矛盾、旧画面の部分入力の比較が不足した。調査境界と変更前後の振る舞いを明記する。",
+  "failures": [
+    {
+      "id": "A02",
+      "observed": "試行1・2で旧仕様との矛盾2件と旧画面の検索条件が不完全。調査範囲の解釈にも差があった。",
+      "evidence": "evidence/impact-evaluation.md"
+    }
+  ],
+  "resources": {
+    "assets/impact.csv": "2cbb4a41e27f8685ded13247ea1ab2bf6b9d4ba83bcb17dcb69cbbf7961d68d0",
+    "references/paths.md": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb"
+  },
+  "status": "要独立レビュー・未配布"
+}

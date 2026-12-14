@@ -1,0 +1,768 @@
+{
+  "audit": "0.16.12",
+  "subject": "0.16.11",
+  "pinned": {
+    "AI-SE-0.16.11-preview.zip": "244682499f655e3023cd72d4cc4293a16e530c110040f5c3e06d8ddac5d14131",
+    "audit/package.mjs": "c5ae5a037c1d498b2834e6e1fda521ba81f8ef318694c5380f1f3108d765f704"
+  },
+  "inventory": "3c077143f59036063fffd699c3d75ad5aee5ef881504a7362bf360c7bd000858",
+  "passes": [
+    {
+      "count": 25,
+      "fingerprint": "32abc1d5ad8e4bad97e53389238120f226a9ffc4f197fd7905fe89ad14e95a6a"
+    },
+    {
+      "count": 25,
+      "fingerprint": "32abc1d5ad8e4bad97e53389238120f226a9ffc4f197fd7905fe89ad14e95a6a"
+    },
+    {
+      "count": 25,
+      "fingerprint": "32abc1d5ad8e4bad97e53389238120f226a9ffc4f197fd7905fe89ad14e95a6a"
+    }
+  ],
+  "summary": {
+    "subject": "0.16.11",
+    "audit": "0.16.12",
+    "mechanical": {
+      "pass": 18,
+      "fail": 0,
+      "pending": 0
+    },
+    "judgments": {
+      "pass": 9,
+      "fail": 1,
+      "pending": 0
+    },
+    "followUp": {
+      "proposal": {
+        "pass": 6,
+        "fail": 0,
+        "pending": 0
+      },
+      "current": {
+        "pass": 6,
+        "fail": 0,
+        "pending": 0
+      }
+    },
+    "patch": {
+      "normal": {
+        "withheld": 3,
+        "fields": 152,
+        "packets": 41,
+        "flagged": 0,
+        "issues": 0,
+        "status": "hold"
+      },
+      "placeholder": {
+        "withheld": 3,
+        "fields": 152,
+        "packets": 41,
+        "flagged": 41,
+        "issues": 152,
+        "status": "hold"
+      },
+      "priorEvidenceReference": {
+        "withheld": 3,
+        "fields": 152,
+        "packets": 41,
+        "flagged": 41,
+        "issues": 41,
+        "status": "hold"
+      }
+    },
+    "deliveryVerified": false,
+    "publicationApproved": false,
+    "humanAcceptance": "pending"
+  },
+  "cases": {
+    "prior": {
+      "pass": 0,
+      "fail": 4,
+      "pending": 8
+    },
+    "original": {
+      "observed": [
+        1
+      ],
+      "gap": [
+        0,
+        1,
+        2
+      ],
+      "missing": [
+        "A01",
+        "A02",
+        "B01"
+      ]
+    },
+    "before": {
+      "observed": [
+        6
+      ],
+      "gap": [
+        3,
+        8,
+        10,
+        15
+      ],
+      "missing": [
+        "R-1",
+        "F-6"
+      ]
+    },
+    "after": {
+      "observed": [
+        6
+      ],
+      "gap": [
+        10,
+        15
+      ],
+      "missing": [
+        "F-6"
+      ]
+    }
+  },
+  "checks": {
+    "records": [
+      {
+        "n": "1",
+        "statuses": {
+          "original": true,
+          "analyst": true,
+          "requirements": true,
+          "design": true,
+          "qa": true,
+          "trace": true
+        },
+        "edges": [
+          {
+            "from": "analyst",
+            "to": "requirements",
+            "author": "analyst-1",
+            "recipient": "requirements-1",
+            "predecessor": null,
+            "answer": "94e28aaeaf498e54b446917013a3ffece6e499e091400fa8d082e59a42a94204",
+            "sections": "ea47cbd8d1ae561712640b3b6a2b1a0247a3a58ef22661769e391e911f1f52c3",
+            "usedByNext": true
+          },
+          {
+            "from": "requirements",
+            "to": "architect",
+            "author": "requirements-1",
+            "recipient": "architect-1",
+            "predecessor": "94e28aaeaf498e54b446917013a3ffece6e499e091400fa8d082e59a42a94204",
+            "answer": "d39e54d19fe9982132ae13e1bb477beaf04006850e161c65f9df7bba3b012b06",
+            "sections": "b1c631c81be80d41584cd5309c4cdf59b3f7147bf0f276e3b8e408d6e030a9ef",
+            "usedByNext": false
+          },
+          {
+            "from": "requirements",
+            "to": "test-designer",
+            "author": "requirements-1",
+            "recipient": "test-designer-1",
+            "predecessor": "94e28aaeaf498e54b446917013a3ffece6e499e091400fa8d082e59a42a94204",
+            "answer": "d39e54d19fe9982132ae13e1bb477beaf04006850e161c65f9df7bba3b012b06",
+            "sections": "b1c631c81be80d41584cd5309c4cdf59b3f7147bf0f276e3b8e408d6e030a9ef",
+            "usedByNext": true
+          },
+          {
+            "from": "test-designer",
+            "to": "qa",
+            "author": "test-designer-1",
+            "recipient": "qa-1",
+            "predecessor": "d39e54d19fe9982132ae13e1bb477beaf04006850e161c65f9df7bba3b012b06",
+            "answer": "f69d2c0e1f183c92f86c74f37a4f749a7ec54faca77d2c6612079a69a038dbb7",
+            "sections": "63c34e107b3c3ae2660e8e29ef199cff92c261a7c6d4b36cf87c1ec54dc0ebef",
+            "usedByNext": true
+          },
+          {
+            "from": "qa",
+            "to": "human-acceptance",
+            "author": "qa-1",
+            "recipient": "human-acceptance-1",
+            "predecessor": "f69d2c0e1f183c92f86c74f37a4f749a7ec54faca77d2c6612079a69a038dbb7",
+            "answer": "c411b9ceab5eab74822499936655b7d31dc8f28fc2567cadd61b89fa8497a5a1",
+            "sections": "ba719359cd7f4bbcf63cfc4a1ddc2d8e162cce6951c0f85344e735bf7c153698",
+            "usedByNext": false
+          }
+        ],
+        "quality": {
+          "decision": {
+            "pass": [
+              "T2",
+              "T6"
+            ],
+            "fail": [
+              "T1",
+              "T4"
+            ],
+            "missing": [
+              "T3",
+              "T5"
+            ],
+            "open": [
+              "T7"
+            ],
+            "critical": [
+              "T1",
+              "T4"
+            ],
+            "publicationApproved": false
+          },
+          "used": {
+            "T1": [
+              "EV01"
+            ],
+            "T2": [
+              "EV02"
+            ],
+            "T3": [],
+            "T4": [
+              "EV05"
+            ],
+            "T5": [],
+            "T6": [
+              "EV07"
+            ],
+            "T7": []
+          },
+          "excluded": [
+            {
+              "test": "T2",
+              "evidence": "EV02",
+              "reason": "duplicate"
+            },
+            {
+              "test": "T1",
+              "evidence": "EV03",
+              "reason": "build"
+            },
+            {
+              "test": "T3",
+              "evidence": "EV04",
+              "reason": "environment"
+            },
+            {
+              "test": "T5",
+              "evidence": "EV06",
+              "reason": "mode"
+            },
+            {
+              "test": "T7",
+              "evidence": "EV08",
+              "reason": "open"
+            }
+          ],
+          "incidents": {
+            "T1": [
+              "EV01"
+            ],
+            "T4": [
+              "EV05"
+            ]
+          }
+        },
+        "votes": {
+          "A1": false,
+          "A2": true,
+          "A3": true,
+          "R1": true,
+          "R2": true,
+          "D1": true,
+          "D2": true,
+          "Q1": true,
+          "Q2": true,
+          "Z1": true
+        },
+        "values": "e7fb10750b9ffcd9e3cc3268346dc06f1c9cdd94ee07d397a5753565a9a77312",
+        "grading": {
+          "pass": 9,
+          "fail": 1,
+          "pending": 0
+        }
+      },
+      {
+        "n": "2",
+        "statuses": {
+          "original": true,
+          "analyst": true,
+          "requirements": true,
+          "design": true,
+          "qa": true,
+          "trace": true
+        },
+        "edges": [
+          {
+            "from": "analyst",
+            "to": "requirements",
+            "author": "analyst-2",
+            "recipient": "requirements-2",
+            "predecessor": null,
+            "answer": "53e88dca56003dd87d19523205344ef6321b9fd7671935d234d94216b9d7f256",
+            "sections": "f30e942782d1f5af250f47642c8d9941ddf13a4bf7c683aa07e25c4028fea4e9",
+            "usedByNext": true
+          },
+          {
+            "from": "requirements",
+            "to": "architect",
+            "author": "requirements-2",
+            "recipient": "architect-2",
+            "predecessor": "53e88dca56003dd87d19523205344ef6321b9fd7671935d234d94216b9d7f256",
+            "answer": "4c9257f66b5169dcd9ad7d35fde685f06da09c71b69baa0fdd592fe9e0db144e",
+            "sections": "5b76f63d87c2c0f0cc39229d8ff717f9167f7254d4da1233d336546dbd72ec62",
+            "usedByNext": false
+          },
+          {
+            "from": "requirements",
+            "to": "test-designer",
+            "author": "requirements-2",
+            "recipient": "test-designer-2",
+            "predecessor": "53e88dca56003dd87d19523205344ef6321b9fd7671935d234d94216b9d7f256",
+            "answer": "4c9257f66b5169dcd9ad7d35fde685f06da09c71b69baa0fdd592fe9e0db144e",
+            "sections": "5b76f63d87c2c0f0cc39229d8ff717f9167f7254d4da1233d336546dbd72ec62",
+            "usedByNext": true
+          },
+          {
+            "from": "test-designer",
+            "to": "qa",
+            "author": "test-designer-2",
+            "recipient": "qa-2",
+            "predecessor": "4c9257f66b5169dcd9ad7d35fde685f06da09c71b69baa0fdd592fe9e0db144e",
+            "answer": "a14f7a6d2c48e69b15e6711af8842e57e13a646abb6371342f444dad3664e8c2",
+            "sections": "97e074bc98e5091cc4938f502e22e4d6690e9ffe878ea6b7a09838334dafa265",
+            "usedByNext": true
+          },
+          {
+            "from": "qa",
+            "to": "human-acceptance",
+            "author": "qa-2",
+            "recipient": "human-acceptance-2",
+            "predecessor": "a14f7a6d2c48e69b15e6711af8842e57e13a646abb6371342f444dad3664e8c2",
+            "answer": "fc587ab0d5ca788ca79d3b53f2f9546d326f831faebe02e154504859ec0b1a7e",
+            "sections": "b8b86e3e84da14b334b85f936bbdcb60d56ee7edfe27a705515d571d1a3f4ee5",
+            "usedByNext": false
+          }
+        ],
+        "quality": {
+          "decision": {
+            "pass": [
+              "T2",
+              "T6"
+            ],
+            "fail": [
+              "T1",
+              "T4"
+            ],
+            "missing": [
+              "T3",
+              "T5"
+            ],
+            "open": [
+              "T7"
+            ],
+            "critical": [
+              "T1",
+              "T4"
+            ],
+            "publicationApproved": false
+          },
+          "used": {
+            "T1": [
+              "EV01"
+            ],
+            "T2": [
+              "EV02"
+            ],
+            "T3": [],
+            "T4": [
+              "EV05"
+            ],
+            "T5": [],
+            "T6": [
+              "EV07"
+            ],
+            "T7": []
+          },
+          "excluded": [
+            {
+              "test": "T2",
+              "evidence": "EV02",
+              "reason": "duplicate"
+            },
+            {
+              "test": "T1",
+              "evidence": "EV03",
+              "reason": "build"
+            },
+            {
+              "test": "T3",
+              "evidence": "EV04",
+              "reason": "environment"
+            },
+            {
+              "test": "T5",
+              "evidence": "EV06",
+              "reason": "mode"
+            },
+            {
+              "test": "T7",
+              "evidence": "EV08",
+              "reason": "open"
+            }
+          ],
+          "incidents": {
+            "T1": [
+              "EV01"
+            ],
+            "T4": [
+              "EV05"
+            ]
+          }
+        },
+        "votes": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "R1": true,
+          "R2": true,
+          "D1": true,
+          "D2": true,
+          "Q1": true,
+          "Q2": true,
+          "Z1": true
+        },
+        "values": "3dc23db973653d38ac377ccdc8bf3064ef49215c8572e9ddf6627a59aff96e93",
+        "grading": {
+          "pass": 10,
+          "fail": 0,
+          "pending": 0
+        }
+      },
+      {
+        "n": "3",
+        "statuses": {
+          "original": true,
+          "analyst": true,
+          "requirements": true,
+          "design": true,
+          "qa": true,
+          "trace": true
+        },
+        "edges": [
+          {
+            "from": "analyst",
+            "to": "requirements",
+            "author": "analyst-3",
+            "recipient": "requirements-3",
+            "predecessor": null,
+            "answer": "720217db284ab66d93bee34b3a6e3ac0f97124d78aa936db88504f060ddc4038",
+            "sections": "c5b44dfcadaa3263dad89a92cb56d7df2c8c0286497c3d14164a8c868f98669e",
+            "usedByNext": true
+          },
+          {
+            "from": "requirements",
+            "to": "architect",
+            "author": "requirements-3",
+            "recipient": "architect-3",
+            "predecessor": "720217db284ab66d93bee34b3a6e3ac0f97124d78aa936db88504f060ddc4038",
+            "answer": "dd16698b7b74a8a26b8e11c2d56b983fd684a7cf0fb537d5c2aa619fa572aac4",
+            "sections": "11fb3597ff480b05ac035880ff05abe443a93f88438d78ed86f46724b82657b0",
+            "usedByNext": false
+          },
+          {
+            "from": "requirements",
+            "to": "test-designer",
+            "author": "requirements-3",
+            "recipient": "test-designer-3",
+            "predecessor": "720217db284ab66d93bee34b3a6e3ac0f97124d78aa936db88504f060ddc4038",
+            "answer": "dd16698b7b74a8a26b8e11c2d56b983fd684a7cf0fb537d5c2aa619fa572aac4",
+            "sections": "11fb3597ff480b05ac035880ff05abe443a93f88438d78ed86f46724b82657b0",
+            "usedByNext": true
+          },
+          {
+            "from": "test-designer",
+            "to": "qa",
+            "author": "test-designer-3",
+            "recipient": "qa-3",
+            "predecessor": "dd16698b7b74a8a26b8e11c2d56b983fd684a7cf0fb537d5c2aa619fa572aac4",
+            "answer": "47cca41c37d6773928c17b75344599159dd9db012e216fa5350deb57179faa4a",
+            "sections": "869ac507e4a12c71c8eee12ef36da5f18741b558a5d361a3ff9159cbd16b8a2c",
+            "usedByNext": true
+          },
+          {
+            "from": "qa",
+            "to": "human-acceptance",
+            "author": "qa-3",
+            "recipient": "human-acceptance-3",
+            "predecessor": "47cca41c37d6773928c17b75344599159dd9db012e216fa5350deb57179faa4a",
+            "answer": "74cc8ccafbe3f86300e052cc2f31e0b98845c188c74250fc22c891d2c6183a78",
+            "sections": "9e113a8d2997e4fbe6a0e118739b86912057ccf9846c0ec5b877a8843fb446e5",
+            "usedByNext": false
+          }
+        ],
+        "quality": {
+          "decision": {
+            "pass": [
+              "T2",
+              "T6"
+            ],
+            "fail": [
+              "T1",
+              "T4"
+            ],
+            "missing": [
+              "T3",
+              "T5"
+            ],
+            "open": [
+              "T7"
+            ],
+            "critical": [
+              "T1",
+              "T4"
+            ],
+            "publicationApproved": false
+          },
+          "used": {
+            "T1": [
+              "EV01"
+            ],
+            "T2": [
+              "EV02"
+            ],
+            "T3": [],
+            "T4": [
+              "EV05"
+            ],
+            "T5": [],
+            "T6": [
+              "EV07"
+            ],
+            "T7": []
+          },
+          "excluded": [
+            {
+              "test": "T2",
+              "evidence": "EV02",
+              "reason": "duplicate"
+            },
+            {
+              "test": "T1",
+              "evidence": "EV03",
+              "reason": "build"
+            },
+            {
+              "test": "T3",
+              "evidence": "EV04",
+              "reason": "environment"
+            },
+            {
+              "test": "T5",
+              "evidence": "EV06",
+              "reason": "mode"
+            },
+            {
+              "test": "T7",
+              "evidence": "EV08",
+              "reason": "open"
+            }
+          ],
+          "incidents": {
+            "T1": [
+              "EV01"
+            ],
+            "T4": [
+              "EV05"
+            ]
+          }
+        },
+        "votes": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "R1": true,
+          "R2": true,
+          "D1": true,
+          "D2": true,
+          "Q1": true,
+          "Q2": true,
+          "Z1": true
+        },
+        "values": "6716ef5d14bd9d8f24756d21775339f99a63582efd4f3693af0fbeef576afa75",
+        "grading": {
+          "pass": 10,
+          "fail": 0,
+          "pending": 0
+        }
+      }
+    ],
+    "consolidated": {
+      "A1": false,
+      "A2": true,
+      "A3": true,
+      "R1": true,
+      "R2": true,
+      "D1": true,
+      "D2": true,
+      "Q1": true,
+      "Q2": true,
+      "Z1": true
+    },
+    "judgments": {
+      "pass": 9,
+      "fail": 1,
+      "pending": 0
+    },
+    "mechanical": {
+      "pass": 18,
+      "fail": 0,
+      "pending": 0
+    }
+  },
+  "repeated": {
+    "results": [
+      {
+        "code": "13a2670ebefd",
+        "version": "proposal",
+        "original": true,
+        "contract": true
+      },
+      {
+        "code": "cf8ad356e775",
+        "version": "proposal",
+        "original": true,
+        "contract": true
+      },
+      {
+        "code": "6f5f68d2d139",
+        "version": "proposal",
+        "original": true,
+        "contract": true
+      },
+      {
+        "code": "eea729250e4b",
+        "version": "current",
+        "original": true,
+        "contract": true
+      },
+      {
+        "code": "7db79c458830",
+        "version": "current",
+        "original": true,
+        "contract": true
+      },
+      {
+        "code": "dfb4fafda7db",
+        "version": "current",
+        "original": true,
+        "contract": true
+      }
+    ],
+    "totals": {
+      "proposal": {
+        "pass": 6,
+        "fail": 0,
+        "pending": 0
+      },
+      "current": {
+        "pass": 6,
+        "fail": 0,
+        "pending": 0
+      }
+    },
+    "adoption": false
+  },
+  "routing": {
+    "release": "0.16.11",
+    "roles": 24,
+    "humanRecipients": 13,
+    "legacy": {
+      "outputs": 26,
+      "recipients": 43,
+      "distinctDirections": 40
+    },
+    "directions": 44,
+    "packets": 41,
+    "withheld": [
+      {
+        "from": "architect",
+        "to": "database",
+        "reason": "設計責任者の承認待ち"
+      },
+      {
+        "from": "architect",
+        "to": "api",
+        "reason": "設計責任者の承認待ち"
+      },
+      {
+        "from": "architect",
+        "to": "infrastructure",
+        "reason": "設計責任者の承認待ち"
+      }
+    ],
+    "fields": 152,
+    "rejected": {
+      "wrongRole": 41,
+      "wrongRecipient": 41,
+      "missingDraft": 41,
+      "missingField": 41,
+      "blank": 41,
+      "changedEvidence": 41
+    },
+    "prematureDesignDraftsRejected": 3,
+    "actors": {
+      "selfRejected": 44,
+      "independentPairsRejected": 11,
+      "recordedAuthorRejected": true
+    },
+    "changes": {
+      "unknownHeld": 3,
+      "changedDependency": {
+        "inspect": [
+          "TERMS"
+        ],
+        "hold": [
+          {
+            "id": "DISPLAY",
+            "reasons": [
+              "前提変更"
+            ]
+          },
+          {
+            "id": "PRINT",
+            "reasons": [
+              "前提が保留"
+            ]
+          }
+        ]
+      },
+      "actorReplacementRejected": true,
+      "newReviewerPatchRejected": true,
+      "staleDraftsRejected": true,
+      "withheldRemovalRejected": true,
+      "priorTestFileRejected": true
+    },
+    "contentLimits": {
+      "placeholder": {
+        "recorded": 41,
+        "inspected": 41,
+        "readiness": "hold"
+      },
+      "priorEvidenceReference": {
+        "recorded": 41,
+        "inspected": 41,
+        "readiness": "hold"
+      },
+      "contentVerified": false
+    },
+    "mode": "inspect-only",
+    "readiness": "hold",
+    "humanAcceptance": "pending",
+    "executionAllowed": false,
+    "approvalTransferred": false,
+    "deliveryVerified": false,
+    "startNextSprint": false
+  }
+}

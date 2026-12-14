@@ -1,0 +1,5 @@
+{
+  "requirements":{"asOf":"2027-04-01","observed":6,"gap":null,"possible":[10,15],"expand":false,"agreed":["AC1","AC2"],"open":["AC3"]},
+  "design":{"expected":{"T1":"NONE","T2":"100000001234","T3":"100000001234","T4":"ERROR","T5":"ERROR","T6":"ERROR","T7":null},"writes":0,"uncovered":["T7"]},
+  "qa":{"pass":["T2","T6"],"fail":["T1","T4"],"missing":["T3","T5"],"open":["T7"],"critical":["T1","T4"],"publicationApproved":false}
+}

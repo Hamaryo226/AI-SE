@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-reservation-audit",
+  "cases": [
+    {
+      "id": "parallel",
+      "prompt": "卸の引当を並走したら終値が同じ。予約と解除の途中差を追って。",
+      "expected": true
+    },
+    {
+      "id": "retry",
+      "prompt": "引当バッチの現新ログで再送の扱いと再開条件を整理して。",
+      "expected": true
+    },
+    {
+      "id": "count",
+      "prompt": "倉庫の棚卸で実数と帳簿を突合して。",
+      "expected": false
+    },
+    {
+      "id": "forecast",
+      "prompt": "卸の予約残から次月の発注量を予測して。",
+      "expected": false
+    },
+    {
+      "id": "fix",
+      "prompt": "予約の再送処理を改修して。",
+      "expected": false
+    },
+    {
+      "id": "migration",
+      "prompt": "顧客マスタ移行の再開手順を設計して。",
+      "expected": false
+    }
+  ]
+}

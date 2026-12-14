@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "a",
+    "packet": "db93df881616cca34acbb86ff8522632a4594004f251bea6b4cfe4aac9a827ba",
+    "trials": [
+      {
+        "file": "a1.json",
+        "sha256": "d7a0f581441408b8ae3adf50fd266d5e90dfb78bd4ec9c11d71d14459668dc91",
+        "matched": true
+      },
+      {
+        "file": "a2.json",
+        "sha256": "73e27e1f5fb895ad0bbf06bbe4dff161222308eb5f17b1d95d1d13b3dc58b538",
+        "matched": true
+      },
+      {
+        "file": "a3.json",
+        "sha256": "2648e0bcb7324b08ca19b281296127b2d08684c037ec047dadddfd434921db1e",
+        "matched": true
+      }
+    ],
+    "matched": 3
+  },
+  {
+    "kind": "b",
+    "packet": "59b69edb7de24ea3ef3e15821ab9689325e42535eefed01e0d7dc45e8bdd07ed",
+    "trials": [
+      {
+        "file": "b1.json",
+        "sha256": "13532649038179133308d876fec5956edd851d8f9efbad7a65ef9ece8f4b9d0d",
+        "matched": true
+      },
+      {
+        "file": "b2.json",
+        "sha256": "4345e3870456013e5bb889429556c2aed1d62c8094f9011c36ef41434c287bcc",
+        "matched": true
+      },
+      {
+        "file": "b3.json",
+        "sha256": "bbd3b9bc9b5c7ebae19947b11952b0e7b9e1c9ea4370c441c3502abf19d245ac",
+        "matched": true
+      }
+    ],
+    "matched": 3
+  }
+]

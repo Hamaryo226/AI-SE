@@ -1,0 +1,11 @@
+{
+  "environment": "記入例 macOS Codex CLI 0.144.1",
+  "model": "対象モデルの正確な識別子に変更",
+  "permissions": "読み取り専用・外部接続なし",
+  "start": "開始時の対象版に変更",
+  "variants": {
+    "none": "without-skill",
+    "previous": "fa8f3b807d9b4522e87b415835ed2993854d48bb58d11918cc303c16597356d8",
+    "candidate": "94a55f9a4eb602d9e2f17b4ba2f012c141cabb4ed13aab88fbf8d0a6aa588a91"
+  }
+}

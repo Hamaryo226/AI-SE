@@ -1,0 +1,870 @@
+{
+  "release": "0.9.0",
+  "os": "darwin",
+  "arch": "arm64",
+  "node": "v24.22.3",
+  "scope": "実CLIからローカル固定応答先への入力。モデル推論・自然発動・費用の測定は含まない。",
+  "tokens": null,
+  "cost": null,
+  "trials": [
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [],
+      "calls": 1,
+      "loaded": [],
+      "inputBytes": 9032,
+      "requestBytes": 32323,
+      "localMs": 149
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-deliverables"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-deliverables"
+      ],
+      "inputBytes": 11076,
+      "requestBytes": 34367,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-design"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-design"
+      ],
+      "inputBytes": 10657,
+      "requestBytes": 33948,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-discovery"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-discovery"
+      ],
+      "inputBytes": 10993,
+      "requestBytes": 34284,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-governance"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-governance"
+      ],
+      "inputBytes": 10899,
+      "requestBytes": 34190,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-handover"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-handover"
+      ],
+      "inputBytes": 10644,
+      "requestBytes": 33935,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-impact"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-impact"
+      ],
+      "inputBytes": 11035,
+      "requestBytes": 34326,
+      "localMs": 59
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-implement"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-implement"
+      ],
+      "inputBytes": 10832,
+      "requestBytes": 34123,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-incident"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-incident"
+      ],
+      "inputBytes": 10634,
+      "requestBytes": 33925,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-migration"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-migration"
+      ],
+      "inputBytes": 11094,
+      "requestBytes": 34385,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-quality"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-quality"
+      ],
+      "inputBytes": 10847,
+      "requestBytes": 34138,
+      "localMs": 67
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-release"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-release"
+      ],
+      "inputBytes": 10758,
+      "requestBytes": 34049,
+      "localMs": 61
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-review"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-review"
+      ],
+      "inputBytes": 11020,
+      "requestBytes": 34311,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-skill-factory"
+      ],
+      "inputBytes": 12676,
+      "requestBytes": 35967,
+      "localMs": 65
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-sprint"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-sprint"
+      ],
+      "inputBytes": 10796,
+      "requestBytes": 34087,
+      "localMs": 66
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-story"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-story"
+      ],
+      "inputBytes": 10737,
+      "requestBytes": 34028,
+      "localMs": 66
+    },
+    {
+      "mode": "distributed",
+      "n": 1,
+      "selection": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "inputBytes": 38264,
+      "requestBytes": 61555,
+      "localMs": 68
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [],
+      "calls": 1,
+      "loaded": [],
+      "inputBytes": 9032,
+      "requestBytes": 32323,
+      "localMs": 64
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-deliverables"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-deliverables"
+      ],
+      "inputBytes": 11076,
+      "requestBytes": 34367,
+      "localMs": 64
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-design"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-design"
+      ],
+      "inputBytes": 10657,
+      "requestBytes": 33948,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-discovery"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-discovery"
+      ],
+      "inputBytes": 10993,
+      "requestBytes": 34284,
+      "localMs": 72
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-governance"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-governance"
+      ],
+      "inputBytes": 10899,
+      "requestBytes": 34190,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-handover"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-handover"
+      ],
+      "inputBytes": 10644,
+      "requestBytes": 33935,
+      "localMs": 64
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-impact"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-impact"
+      ],
+      "inputBytes": 11035,
+      "requestBytes": 34326,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-implement"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-implement"
+      ],
+      "inputBytes": 10832,
+      "requestBytes": 34123,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-incident"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-incident"
+      ],
+      "inputBytes": 10634,
+      "requestBytes": 33925,
+      "localMs": 60
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-migration"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-migration"
+      ],
+      "inputBytes": 11094,
+      "requestBytes": 34385,
+      "localMs": 60
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-quality"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-quality"
+      ],
+      "inputBytes": 10847,
+      "requestBytes": 34138,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-release"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-release"
+      ],
+      "inputBytes": 10758,
+      "requestBytes": 34049,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-review"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-review"
+      ],
+      "inputBytes": 11020,
+      "requestBytes": 34311,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-skill-factory"
+      ],
+      "inputBytes": 12676,
+      "requestBytes": 35967,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-sprint"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-sprint"
+      ],
+      "inputBytes": 10796,
+      "requestBytes": 34087,
+      "localMs": 61
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-story"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-story"
+      ],
+      "inputBytes": 10737,
+      "requestBytes": 34028,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 2,
+      "selection": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "inputBytes": 38264,
+      "requestBytes": 61555,
+      "localMs": 65
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [],
+      "calls": 1,
+      "loaded": [],
+      "inputBytes": 9032,
+      "requestBytes": 32323,
+      "localMs": 66
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-deliverables"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-deliverables"
+      ],
+      "inputBytes": 11076,
+      "requestBytes": 34367,
+      "localMs": 64
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-design"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-design"
+      ],
+      "inputBytes": 10657,
+      "requestBytes": 33948,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-discovery"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-discovery"
+      ],
+      "inputBytes": 10993,
+      "requestBytes": 34284,
+      "localMs": 60
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-governance"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-governance"
+      ],
+      "inputBytes": 10899,
+      "requestBytes": 34190,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-handover"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-handover"
+      ],
+      "inputBytes": 10644,
+      "requestBytes": 33935,
+      "localMs": 60
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-impact"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-impact"
+      ],
+      "inputBytes": 11035,
+      "requestBytes": 34326,
+      "localMs": 64
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-implement"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-implement"
+      ],
+      "inputBytes": 10832,
+      "requestBytes": 34123,
+      "localMs": 61
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-incident"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-incident"
+      ],
+      "inputBytes": 10634,
+      "requestBytes": 33925,
+      "localMs": 65
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-migration"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-migration"
+      ],
+      "inputBytes": 11094,
+      "requestBytes": 34385,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-quality"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-quality"
+      ],
+      "inputBytes": 10847,
+      "requestBytes": 34138,
+      "localMs": 64
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-release"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-release"
+      ],
+      "inputBytes": 10758,
+      "requestBytes": 34049,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-review"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-review"
+      ],
+      "inputBytes": 11020,
+      "requestBytes": 34311,
+      "localMs": 63
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-skill-factory"
+      ],
+      "inputBytes": 12676,
+      "requestBytes": 35967,
+      "localMs": 62
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-sprint"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-sprint"
+      ],
+      "inputBytes": 10796,
+      "requestBytes": 34087,
+      "localMs": 65
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-story"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-story"
+      ],
+      "inputBytes": 10737,
+      "requestBytes": 34028,
+      "localMs": 61
+    },
+    {
+      "mode": "distributed",
+      "n": 3,
+      "selection": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "inputBytes": 38264,
+      "requestBytes": 61555,
+      "localMs": 66
+    },
+    {
+      "mode": "review",
+      "n": 1,
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-skill-factory"
+      ],
+      "inputBytes": 19933,
+      "requestBytes": 43224,
+      "localMs": 62
+    },
+    {
+      "mode": "review",
+      "n": 2,
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-skill-factory"
+      ],
+      "inputBytes": 19933,
+      "requestBytes": 43224,
+      "localMs": 63
+    },
+    {
+      "mode": "review",
+      "n": 3,
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "calls": 1,
+      "loaded": [
+        "ai-se-skill-factory"
+      ],
+      "inputBytes": 19933,
+      "requestBytes": 43224,
+      "localMs": 63
+    }
+  ],
+  "client": "codex-cli 0.144.1",
+  "distributed": {
+    "bundle": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f",
+    "hooks": [
+      {
+        "eventName": "preToolUse",
+        "enabled": true,
+        "trustStatus": "untrusted"
+      },
+      {
+        "eventName": "postToolUse",
+        "enabled": true,
+        "trustStatus": "untrusted"
+      }
+    ]
+  },
+  "review": {
+    "bundle": "53e83f424d5f3d0b392883b50d93d1dc68c9140682f9da72e63c2f94c469bfb7",
+    "hooks": [
+      {
+        "eventName": "preToolUse",
+        "enabled": true,
+        "trustStatus": "untrusted"
+      },
+      {
+        "eventName": "postToolUse",
+        "enabled": true,
+        "trustStatus": "untrusted"
+      }
+    ]
+  }
+}

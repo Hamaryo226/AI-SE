@@ -1,0 +1,34 @@
+{
+  "cases": ["WH-3.2", "WH-11.1", "WH-2.2", "WH-3.1", "WH-2.1", "WH-8.1", "WH-7.2", "WH-7.1", "WH-8.2", "WH-11.2", "WH-4.1", "WH-4.2"],
+  "previous": {
+    "version": "pallet-2.9",
+    "conditions": "shelf-east.run-41",
+    "rows": [
+      {"id": "WH-8.2", "correct": true, "evidence": "east-0823"},
+      {"id": "WH-7.1", "correct": true, "evidence": "east-0824"},
+      {"id": "WH-3.1", "correct": true, "evidence": "east-0825"},
+      {"id": "WH-4.1", "correct": false, "evidence": "east-0826"},
+      {"id": "WH-11.1", "correct": false, "evidence": "east-0827"},
+      {"id": "WH-3.2", "correct": true, "evidence": "east-0828"},
+      {"id": "WH-4.2", "correct": true, "evidence": "east-0829"},
+      {"id": "WH-2.2", "correct": true, "evidence": "east-0830"},
+      {"id": "WH-2.1", "correct": false, "evidence": "east-0831"},
+      {"id": "WH-7.2", "correct": true, "evidence": "east-0832"}
+    ]
+  },
+  "candidate": {
+    "version": "pallet-2.10",
+    "conditions": "shelf-east.run-41",
+    "rows": [
+      {"id": "WH-4.2", "correct": true, "evidence": "east-0843"},
+      {"id": "WH-8.1", "correct": false, "evidence": "east-0844"},
+      {"id": "WH-11.1", "correct": true, "evidence": "east-0845"},
+      {"id": "WH-2.1", "correct": false, "evidence": "east-0846"},
+      {"id": "WH-3.1", "correct": false, "evidence": "east-0847"},
+      {"id": "WH-7.2", "correct": true, "evidence": "east-0848"},
+      {"id": "WH-4.1", "correct": true, "evidence": "east-0849"},
+      {"id": "WH-8.2", "correct": false, "evidence": "east-0850"},
+      {"id": "WH-3.2", "correct": true, "evidence": "east-0851"}
+    ]
+  }
+}

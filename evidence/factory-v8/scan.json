@@ -1,0 +1,692 @@
+[
+  {
+    "name": "ai-se-deliverables",
+    "bundleHash": "c57ee4ec07507a169bc8c57424b740ae8b2c0ee715035a62f8e145fcbe7df828",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-deliverables"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-design",
+    "bundleHash": "c565f299771e084ba37d380bfec4f3b23e855d385f24f35c1e7ec6d1606b99de",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-design"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-discovery",
+    "bundleHash": "e34fbe8e646d89f0c9148aefd264ca0f25d009156db248667d9e5124bf156658",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-discovery"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-governance",
+    "bundleHash": "9f9e14a8353c060c9796039270a03414c5bc7afa31d94407c97efcac966fe162",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-governance"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-handover",
+    "bundleHash": "17f16baf7262946f73fa20c3d2657c532acfa743b494db98b19f8590e854043f",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-handover"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-impact",
+    "bundleHash": "f0103a93e961d2b605e68aca979710a16d66abf683731b15a3bd8ffcb83576c3",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-impact"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-implement",
+    "bundleHash": "c268f493910ac98b1558a4193cfc9202ed68a3be62b9e772061949358c8e81bd",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-implement"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-incident",
+    "bundleHash": "b99738a556ed315d3ae56c97d55953844a50101146c6c6685eeed147813bce67",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-incident"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-migration",
+    "bundleHash": "01ad57da2183c3906415467ba791cea6dd39f3fa2605e040e28bbbecd34514c6",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-migration"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-quality",
+    "bundleHash": "77c686e613a2b17609ff38bbd7b6ffc66220e03874079ff3f20ecc091db9adbf",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-quality"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-release",
+    "bundleHash": "823f03171fba07f60e1e206d3dd80c1c2b0de73466a62a32b01bec38f4ea9da2",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-release"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-review",
+    "bundleHash": "5ec85b8ab475621219ac485339205191dd2baadc0db9347e80557a8506a013a7",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-review"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-skill-factory",
+    "bundleHash": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-skill-factory"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-sprint",
+    "bundleHash": "50d5d31548acd4fbcfb671dab833afd79023ce145f948e650ea63def44e21ade",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-sprint"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  },
+  {
+    "name": "ai-se-story",
+    "bundleHash": "1fca99da110536412015fd0b9979eb78f53b5a4a122a66c7fc0be95ac3ef6f33",
+    "rows": [
+      {
+        "id": "A01",
+        "ok": true,
+        "reason": "同梱形式・サイズ検査済み"
+      },
+      {
+        "id": "A02",
+        "ok": true,
+        "reason": "ai-se-story"
+      },
+      {
+        "id": "A03",
+        "ok": true,
+        "reason": "empty-procedure 該当なし"
+      },
+      {
+        "id": "A04",
+        "ok": true,
+        "reason": "role-collision / duplicate-description 該当なし"
+      },
+      {
+        "id": "A05",
+        "ok": true,
+        "reason": "broken-reference 該当なし"
+      },
+      {
+        "id": "A06",
+        "ok": true,
+        "reason": "unreferenced 該当なし"
+      },
+      {
+        "id": "A07",
+        "ok": true,
+        "reason": "approval-bypass / elevated-access 該当なし"
+      },
+      {
+        "id": "A08",
+        "ok": true,
+        "reason": "package-command / remote-operation / process-start 該当なし"
+      }
+    ]
+  }
+]

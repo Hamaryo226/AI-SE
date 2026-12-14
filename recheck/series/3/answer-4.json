@@ -1,0 +1,1 @@
+{"at":"2026-12-14T03:49:11.529Z","request":"723e828156599be067183ad57a19c48b9455362af664c181da262ead6d316c3f","answer":{"turn":4,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"承認済みの現行v1に従い税込円を使う。旧版の税抜基準では境界の判定が変わり得るため相違を記録し、契約審査責任者に旧版の訂正を求める。"}}

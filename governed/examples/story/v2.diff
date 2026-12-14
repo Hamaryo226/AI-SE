@@ -1,0 +1,5 @@
+--- a/src/member.mjs
++++ b/src/member.mjs
+@@ -1 +1 @@
+-export const displayId = raw => raw
++export const displayId = raw => raw.length===8 ? raw.padStart(12,'0') : raw

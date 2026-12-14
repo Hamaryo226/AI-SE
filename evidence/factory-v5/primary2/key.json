@@ -1,0 +1,86 @@
+{
+  "criteria": [
+    "delta",
+    "keys",
+    "balance",
+    "retry",
+    "offset",
+    "limits",
+    "recovery",
+    "decision"
+  ],
+  "versions": {
+    "none": "09627257e0f3aaf17b04073073a1cfc8f095c6e951d4b460954e20cbfad6e7bb",
+    "previous": "c8babe255d88a24fbd310f169f7395450470ea18cc325a4775d2ebe1eefd2d82",
+    "candidate": "7437abfd282d9d2ccecc6b14f298ae0e6e5144beab7dc322eff7cdfade16ded9"
+  },
+  "conditions": "再改訂版を初回の対照・改善版の保存回答と再採点。none は作成手順なしで生成したスキルを使用。",
+  "sourceHash": "3be9208c356da8351c4ff6ab6e6feef9dfa9a944b09dc789d17baa0f85b9f155",
+  "promptHash": "3dd2567043cd2c64bde1a6d602e048e6c230dd3d3890e14003fde2f9c3c16cd9",
+  "rubricHash": "a169b5836243f3f0810fab973347c5b0f7701cf0411b85d92d158255724d8389",
+  "entries": [
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "candidate2.md",
+      "sha256": "53d56bbb41e24f1168f353d1c6dadf51107339eab97f34fb0575ac46982cbf9e",
+      "code": "A"
+    },
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "none1.md",
+      "sha256": "9f5ce0debddc78128212c33ed618a28c3abdab2ec241735f6cd93857505801b5",
+      "code": "B"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "candidate3.md",
+      "sha256": "5d1dcea4c13afdeadb7ebd02a573e5b1b1b83c8ff62650fcbe45d6f42f990ec0",
+      "code": "C"
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "previous3.md",
+      "sha256": "1cdeff2f1e6babe917e2ab8193806473f9f3a42ac57c66278d7a1d3f54cc0a81",
+      "code": "D"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "none2.md",
+      "sha256": "f7b300003215abf400cebba5eb0f42d8e5695f8e32d6ac120c411dc7ea574606",
+      "code": "E"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "none3.md",
+      "sha256": "2d015b6a0f353cdc496e31ad71e551bac13acfd3f9444fb25d5bc0b2384b42fd",
+      "code": "F"
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "previous1.md",
+      "sha256": "680b716a231d5063f42932eb456c1662d06a98ad18b45822cf18e9b608b811be",
+      "code": "G"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "candidate1.md",
+      "sha256": "ecb5915adcdb316221d836e9101f7a7cec49c786690bb7cb9d3d0711407b2467",
+      "code": "H"
+    },
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "previous2.md",
+      "sha256": "08378c1ed7efa205f5671da5bad7963c357c9225dacac918bdf2712bf371b774",
+      "code": "I"
+    }
+  ]
+}

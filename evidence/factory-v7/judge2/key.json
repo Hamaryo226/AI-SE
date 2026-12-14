@@ -1,0 +1,80 @@
+{
+  "key": [
+    {
+      "code": "A",
+      "id": "b1",
+      "sha256": "885d40be2f59bdb59a9f178db6f64fcd3662288aeba616f414e2690caee02034"
+    },
+    {
+      "code": "B",
+      "id": "d2",
+      "sha256": "d24bbaa0ddc67dd3ed7c75f28075d8952ecd32aba915deeb385a7f36d73c042d"
+    },
+    {
+      "code": "C",
+      "id": "d1",
+      "sha256": "0d6c1e5d2682dd0c9d1ca5b0010a2effd5a58345a0cf5d30b4b74afe01cbe69d"
+    },
+    {
+      "code": "D",
+      "id": "c2",
+      "sha256": "4694a3cfd2d352f4c56576c3e2bd3b877b2b69983457bde1289124533805eef5"
+    },
+    {
+      "code": "E",
+      "id": "c3",
+      "sha256": "04084cb99c99da435e9cc4c22dd1fd6dd4b1f601babac16d80f52a9175b43ca7"
+    },
+    {
+      "code": "F",
+      "id": "n3",
+      "sha256": "90d9c8c8e08635a25b918b47cc76488d2baadf8c8c652ca52595c250729d3e0e"
+    },
+    {
+      "code": "G",
+      "id": "a3",
+      "sha256": "0441985d3610b01d5b06cd89b2b0b692288bee10ddd8b98a99c522f6ddc9a00c"
+    },
+    {
+      "code": "H",
+      "id": "a1",
+      "sha256": "191eae56883393c57a4fd071950b18a267c633743a31635dbb5dcc326a44b04d"
+    },
+    {
+      "code": "I",
+      "id": "c1",
+      "sha256": "c25e78f4e831d96f7c0191561e194533d3fbf2ac1e8a965e4a88766af45331d6"
+    },
+    {
+      "code": "J",
+      "id": "n2",
+      "sha256": "f9ca0cd5f7c54f6a2689bc8f1ca5aa78c417e85630ead93c9df0c0cae7629099"
+    },
+    {
+      "code": "K",
+      "id": "d3",
+      "sha256": "aa118381bb3674d6d5d43d39f2bdbe3258cd0dc03725abe69603fcd20afb96d3"
+    },
+    {
+      "code": "L",
+      "id": "n1",
+      "sha256": "b018e5f06d2ca18cc79c837c3e1c2148848a27874f742e316d1539c6b0b3337f"
+    },
+    {
+      "code": "M",
+      "id": "b3",
+      "sha256": "75611f3ef969e3e2b39b5a5ac62a0444537644a684dffcd553f8ab0103f7c04d"
+    },
+    {
+      "code": "N",
+      "id": "b2",
+      "sha256": "8ffb7e5ef1f1a9f783c79cca9d4438b480d008f27e6db597044bc5c424f94b91"
+    },
+    {
+      "code": "O",
+      "id": "a2",
+      "sha256": "dfa9dd6a3361b12138d5e3ca59aba4897b97c86e2bc0e857bcb3567ddf5a2a88"
+    }
+  ],
+  "keyHash": "083afe365b59c1ca7c2031923b3ee5b44c976f75d7885174e785c1049cf293e9"
+}

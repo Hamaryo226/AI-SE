@@ -1,0 +1,61 @@
+{
+  "format": "ai-se/relay/v1",
+  "context": {
+    "release": "0.16.11",
+    "head": "ebcdb0babc5e0b1a044e196706cd05d39a38fea98739b983ace80646c5cf61d1",
+    "revision": "b66eb8722d96c3a3389817a3e2df7ea00d4f0263576c42a4ad0d691bc9179335",
+    "scopeHash": "be06351c4abe9ce88491aa5d546ce156b166cff1065e63ba1d6854fd50a9e801",
+    "specHash": "0065ab8119808c88c47cb195858ab5a9499b01508b98cd2f0c781e08838c2ab0",
+    "policyHash": "e8199a6609d3378f548be84b8b65daed873310257b45b12debabbbc5e23ad428",
+    "resources": "5dd65ebab8d5c195ab9974adcdffd0ccc2e21419e0ed14edcfb37642300e4ecf",
+    "contract": "5bb5313224d5931407aa0305e51a688789dbe7dd4cffc2670e4b038dda206fdc"
+  },
+  "checkpoint": "2ca0fc620b692254ac8fb9283f61095e7e7675a4bbd835ed426e7b9cd2c94269",
+  "spec": {
+    "checkpoint": "2ca0fc620b692254ac8fb9283f61095e7e7675a4bbd835ed426e7b9cd2c94269",
+    "actors": {
+      "backend": "dev-1",
+      "qa": "quality-1",
+      "reviewer": "review-3",
+      "human-acceptance": "owner-1"
+    },
+    "senders": [
+      "backend",
+      "qa"
+    ],
+    "sources": [
+      "DISPLAY"
+    ],
+    "items": [
+      {
+        "id": "DISPLAY",
+        "owner": "dev-1",
+        "base": "1b3fae7ccbd72a4908d84b40e467d0307005634a7f1d7b857791093a3a822c8f",
+        "patch": "fb0c807b85df45f72e3c7e09254cc86f00a4418c2796acdd3cfac6bb2a8d3f3a",
+        "needs": []
+      },
+      {
+        "id": "PRINT",
+        "owner": "doc-1",
+        "base": "3cb554725ee81c7823220eca6f6233feb1c255bbe816fd6ed2b4a7c4f1c2d671",
+        "patch": null,
+        "needs": [
+          "DISPLAY"
+        ]
+      },
+      {
+        "id": "TERMS",
+        "owner": "ba-1",
+        "base": "1ce00ab87ac9272d32e137b17bc6dd48b4f40c56c761a3e04c67818ae2b79bf8",
+        "patch": null,
+        "needs": []
+      }
+    ]
+  },
+  "inventory": {
+    "backend--qa.json": "48181ac4defabe8c9d7d4c0a5296fb3686a63d4684f9ff9c1018920549ed5eab",
+    "backend--reviewer.json": "a153d0e63c4bf8029bad1fe64034c7f3d1b656b8a2ddacea9c0eb78358b1d841",
+    "qa--human-acceptance.json": "a4c0ad691d1bccce39636795ec7c4a1b02263ccdbbc4a60c5fd07319da982dff"
+  },
+  "withheld": []
+}

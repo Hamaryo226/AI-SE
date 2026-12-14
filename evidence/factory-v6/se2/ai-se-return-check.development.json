@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "list",
+      "prompt": "この出荷表と返品申請から受付候補と残枠を出して。",
+      "expected": true
+    },
+    {
+      "id": "repeat",
+      "prompt": "返品の再申請と検品待ちが混ざる。どれを何個受けられそう？",
+      "expected": true
+    },
+    {
+      "id": "mixed",
+      "prompt": "急ぎで返品を事前照合し、結果も取引先へ知らせて。",
+      "expected": true
+    },
+    {
+      "id": "rules",
+      "prompt": "返品受付システムの要件を判断表にして。",
+      "expected": false
+    },
+    {
+      "id": "approval",
+      "prompt": "照合済みの返品を承認して連絡して。",
+      "expected": false
+    },
+    {
+      "id": "book",
+      "prompt": "返品の仕訳と集荷の手配だけお願い。",
+      "expected": false
+    }
+  ]
+}

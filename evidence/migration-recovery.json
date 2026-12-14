@@ -1,0 +1,154 @@
+{
+  "scope": "A03 合成会員・Node.js別プロセス・一時ファイル。実DB、実画面、実API、外部送信、人間の承認を含まない。",
+  "accepted": false,
+  "snapshot": "dcb57846eaed9108fd1371a6d1ee75d312b49e97d51632da22a5090fdf678556",
+  "first": {
+    "from": 0,
+    "to": 49999,
+    "complete": false
+  },
+  "partial": {
+    "retained": 49999,
+    "fragmentBytes": 3867636
+  },
+  "afterLost": 50001,
+  "resumed": {
+    "from": 50001,
+    "to": 100000,
+    "complete": true
+  },
+  "repeated": {
+    "from": 100000,
+    "to": 100000,
+    "complete": true
+  },
+  "finalHash": "bec43f561f874a4dfa525de9f605eaeb01f3256de0007fc0541675da5f0576f7",
+  "comparison": {
+    "parity": {
+      "count": [
+        100000,
+        100000
+      ],
+      "feeYen": [
+        "102397823862",
+        "102397823862"
+      ],
+      "differences": []
+    },
+    "totals": {
+      "A": {
+        "count": 10000,
+        "feeYen": 10060050475
+      },
+      "B": {
+        "count": 10000,
+        "feeYen": 10099981091
+      },
+      "C": {
+        "count": 10000,
+        "feeYen": 10139927002
+      },
+      "D": {
+        "count": 10000,
+        "feeYen": 10179869012
+      },
+      "E": {
+        "count": 10000,
+        "feeYen": 10219811022
+      },
+      "F": {
+        "count": 10000,
+        "feeYen": 10259753032
+      },
+      "G": {
+        "count": 10000,
+        "feeYen": 10299695042
+      },
+      "H": {
+        "count": 10000,
+        "feeYen": 10339637052
+      },
+      "I": {
+        "count": 10000,
+        "feeYen": 10379579062
+      },
+      "J": {
+        "count": 10000,
+        "feeYen": 10419521072
+      }
+    },
+    "keys": 100000,
+    "contractModel": {
+      "compared": 100000,
+      "samples": [
+        [
+          {
+            "memberId": "00001234",
+            "contract": "K0001",
+            "feeYen": 1005
+          },
+          {
+            "memberId": "000000001234",
+            "contract": "K0001",
+            "feeYen": 1005
+          }
+        ],
+        [
+          {
+            "memberId": "00001234",
+            "contract": "K0003",
+            "feeYen": 5000
+          },
+          {
+            "memberId": "000000001234",
+            "contract": "K0003",
+            "feeYen": 5000
+          }
+        ],
+        [
+          "NOT_FOUND",
+          404
+        ],
+        [
+          "FORBIDDEN",
+          403
+        ],
+        [
+          "INVALID",
+          400
+        ]
+      ]
+    },
+    "nightlyHash": "3eb3b862b72ecf6310101092a4001615165423d3a022230fb3038eb4da78d664",
+    "outboxHash": "ef0146c563d70d9c8e89a27bf36c76716848f8103e626646727090faa16ebe18"
+  },
+  "recovery": {
+    "before": 100000,
+    "afterSent": 99999,
+    "newMember": "HOLD",
+    "stopped": {
+      "sent": "SENT_HISTORY",
+      "oneYen": "TARGET_CHANGED",
+      "sameDay": "OUTBOX_CHANGED",
+      "newMember": "TARGET_CHANGED"
+    },
+    "mode": "LEGACY",
+    "after": 0,
+    "retained": 100000,
+    "restoredHash": "dcb57846eaed9108fd1371a6d1ee75d312b49e97d51632da22a5090fdf678556"
+  },
+  "ledger": {
+    "concurrent": [
+      "RECEIVED",
+      "REPLAY"
+    ],
+    "replay": "REPLAY",
+    "changed": "DETAIL_MISMATCH",
+    "misrouted": "ROUTE_MISMATCH",
+    "afterLostReply": "REPLAY",
+    "batches": 2,
+    "rows": 4,
+    "feeYen": 15604,
+    "hash": "b61795164c75ecb370d98caea463ad66325062d37d760e42014ad411168e2ac4"
+  }
+}

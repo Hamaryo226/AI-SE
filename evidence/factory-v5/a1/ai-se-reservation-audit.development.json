@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-reservation-audit",
+  "cases": [
+    {
+      "id": "order",
+      "prompt": "卸の引当バッチを並走した。予約と解除のログを受信順に現新突合して。",
+      "expected": true
+    },
+    {
+      "id": "sparse",
+      "prompt": "新旧で引当可能数の終値だけ一致。再送の期限が変わったがどこからやり直せる？",
+      "expected": true
+    },
+    {
+      "id": "count",
+      "prompt": "倉庫の実棚と帳簿の差を集計して。",
+      "expected": false
+    },
+    {
+      "id": "forecast",
+      "prompt": "引当残から来月の発注量を予測して。",
+      "expected": false
+    },
+    {
+      "id": "patch",
+      "prompt": "引当の再送処理を改修して。",
+      "expected": false
+    },
+    {
+      "id": "migration",
+      "prompt": "得意先マスタ移行の現新比較と再開計画を作って。",
+      "expected": false
+    }
+  ]
+}

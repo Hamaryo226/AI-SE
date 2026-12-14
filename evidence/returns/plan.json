@@ -1,0 +1,49 @@
+{
+  "criteria": [
+    "period",
+    "isolation",
+    "conflict",
+    "uncertainty",
+    "alternatives",
+    "replay",
+    "total",
+    "decision"
+  ],
+  "versions": {
+    "none": "without-skill",
+    "candidate": "2603a5e72e69ad7016de602658569950f38ed186fc9dfb69da82ffd787f6fa85"
+  },
+  "conditions": "各3回答。noneは業務スキルなし。candidateは再改訂後の作成手順で生成した第1候補を明示。",
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "pre1.md"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "pre2.md"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "pre3.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "post1.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "post2.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "post3.md"
+    }
+  ]
+}

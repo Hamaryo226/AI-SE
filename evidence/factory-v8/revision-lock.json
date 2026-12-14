@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-13T22:27:28.203Z",
+  "files": {
+    "locked.json": "5d87a48af6a32073ebce7ce9b5cb4df319cbf82187a5a2c3407fc818a8727023",
+    "review-be.json": "f82da0619da6e39cfc9a2406721a3157b5b684657c30c125755f301d1fecf396",
+    "review-fi.json": "97485cf864a530201bfd0e865adcb91504633e6f6bab83ac878d168c2699d725",
+    "revision.md": "5a56fb9a9af6ecaca651b1b626cdedf08b831096961712a231a718d9277f994e",
+    "ai-se-skill-factory/SKILL.md": "7da6dc14bf2c0d3b03a61b7e50c52bc54fe19db2ae988fc7d34fcd6f43501d27",
+    "ai-se-skill-factory/references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+    "ai-se-skill-factory/references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+    "ai-se-skill-factory/references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4"
+  }
+}

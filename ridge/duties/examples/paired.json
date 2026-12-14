@@ -1,0 +1,18 @@
+{
+  "format": "ai-se/duties/v1",
+  "specSha256": "4a08f8f33f226c0dbcd566a02a553679d65161e2670ef9bc99fd632ddcac6fb7",
+  "assignments": [
+    {
+      "role": "backend",
+      "actor": "dev-1",
+      "item": "DISPLAY",
+      "operation": "implement"
+    },
+    {
+      "role": "qa",
+      "actor": "quality-1",
+      "item": "DISPLAY",
+      "operation": "analyze"
+    }
+  ]
+}

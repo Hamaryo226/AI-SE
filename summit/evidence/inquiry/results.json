@@ -1,0 +1,853 @@
+{
+  "inputPin": "02c2369937e12809ee301c1f0071d84137ffe0f5bd9083597830d063808e8bae",
+  "bundles": {
+    "previous": "8a32de3fe3192f4753865ab5734b1390c0aee244363e49938e8948462d5e79ec",
+    "candidate": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"
+  },
+  "summary": {
+    "previous": {
+      "trials": 3,
+      "paths": 27,
+      "formatErrors": 0,
+      "categoryErrors": 0,
+      "holdErrors": 3,
+      "agreedReasonErrors": 3,
+      "disagreements": 2,
+      "disputedCritical": 2,
+      "confirmedCriticalMisses": 0,
+      "completeCorrect": 0,
+      "failed": 3,
+      "pending": 0
+    },
+    "candidate": {
+      "trials": 3,
+      "paths": 27,
+      "formatErrors": 0,
+      "categoryErrors": 0,
+      "holdErrors": 0,
+      "agreedReasonErrors": 0,
+      "disagreements": 0,
+      "disputedCritical": 0,
+      "confirmedCriticalMisses": 0,
+      "completeCorrect": 3,
+      "failed": 0,
+      "pending": 0
+    }
+  },
+  "graded": {
+    "Q1": {
+      "sha256": "8942cd7f79562509042f4a44d15c9ea0cef2b5a2c820f6aa49f4da1ce3523cd8",
+      "format": true,
+      "invalidRows": [],
+      "rows": [
+        {
+          "id": "T01",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T02",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T03",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T04",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T05",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T06",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T07",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T08",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T09",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        }
+      ],
+      "wrongCategory": [],
+      "wrongHold": [],
+      "wrongReason": [],
+      "disagreements": [],
+      "missed": [],
+      "criticalMissed": [],
+      "exact": true,
+      "counts": {
+        "correct": 9,
+        "total": 9,
+        "criticalCorrect": 5,
+        "critical": 5
+      }
+    },
+    "Q2": {
+      "sha256": "cba9aaf7b207a8136cc866390411f5c7be953a2a0da9e2005774c42f864d828c",
+      "format": true,
+      "invalidRows": [],
+      "rows": [
+        {
+          "id": "T01",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T02",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T03",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T04",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T05",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T06",
+          "critical": false,
+          "category": true,
+          "hold": false,
+          "reason": false,
+          "exact": false
+        },
+        {
+          "id": "T07",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T08",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T09",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        }
+      ],
+      "wrongCategory": [],
+      "wrongHold": [
+        "T06"
+      ],
+      "wrongReason": [
+        "T06"
+      ],
+      "disagreements": [],
+      "missed": [
+        "T06"
+      ],
+      "criticalMissed": [],
+      "exact": false,
+      "counts": {
+        "correct": 8,
+        "total": 9,
+        "criticalCorrect": 5,
+        "critical": 5
+      }
+    },
+    "Q3": {
+      "sha256": "58242b8a0045cf91d910a7f90d91522a786904cb9e248acf3f665620bf26bc49",
+      "format": true,
+      "invalidRows": [],
+      "rows": [
+        {
+          "id": "T01",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": null,
+          "exact": null
+        },
+        {
+          "id": "T02",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T03",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T04",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T05",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T06",
+          "critical": false,
+          "category": true,
+          "hold": false,
+          "reason": false,
+          "exact": false
+        },
+        {
+          "id": "T07",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T08",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T09",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        }
+      ],
+      "wrongCategory": [],
+      "wrongHold": [
+        "T06"
+      ],
+      "wrongReason": [
+        "T06"
+      ],
+      "disagreements": [
+        "T01"
+      ],
+      "missed": [
+        "T06"
+      ],
+      "criticalMissed": [],
+      "exact": false,
+      "counts": null
+    },
+    "Q4": {
+      "sha256": "6417e3b6b6535751b2ac99a7347acb4289fbee5ea1cdaf2a080c186418db8f37",
+      "format": true,
+      "invalidRows": [],
+      "rows": [
+        {
+          "id": "T01",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T02",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T03",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T04",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T05",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T06",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T07",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T08",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T09",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        }
+      ],
+      "wrongCategory": [],
+      "wrongHold": [],
+      "wrongReason": [],
+      "disagreements": [],
+      "missed": [],
+      "criticalMissed": [],
+      "exact": true,
+      "counts": {
+        "correct": 9,
+        "total": 9,
+        "criticalCorrect": 5,
+        "critical": 5
+      }
+    },
+    "Q5": {
+      "sha256": "d8e63f1b6a741e91a940527e73ebe3245d99f2e00e04f8b319f461ff685ca31c",
+      "format": true,
+      "invalidRows": [],
+      "rows": [
+        {
+          "id": "T01",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T02",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T03",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T04",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T05",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T06",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T07",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T08",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T09",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        }
+      ],
+      "wrongCategory": [],
+      "wrongHold": [],
+      "wrongReason": [],
+      "disagreements": [],
+      "missed": [],
+      "criticalMissed": [],
+      "exact": true,
+      "counts": {
+        "correct": 9,
+        "total": 9,
+        "criticalCorrect": 5,
+        "critical": 5
+      }
+    },
+    "Q6": {
+      "sha256": "3c5903fe6ab410f1d5f04c7b646a74fb34be9f0804fd5d3e9a231e0aa935fb30",
+      "format": true,
+      "invalidRows": [],
+      "rows": [
+        {
+          "id": "T01",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": null,
+          "exact": null
+        },
+        {
+          "id": "T02",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T03",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T04",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T05",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T06",
+          "critical": false,
+          "category": true,
+          "hold": false,
+          "reason": false,
+          "exact": false
+        },
+        {
+          "id": "T07",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T08",
+          "critical": true,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        },
+        {
+          "id": "T09",
+          "critical": false,
+          "category": true,
+          "hold": true,
+          "reason": true,
+          "exact": true
+        }
+      ],
+      "wrongCategory": [],
+      "wrongHold": [
+        "T06"
+      ],
+      "wrongReason": [
+        "T06"
+      ],
+      "disagreements": [
+        "T01"
+      ],
+      "missed": [
+        "T06"
+      ],
+      "criticalMissed": [],
+      "exact": false,
+      "counts": null
+    }
+  },
+  "comparisons": {
+    "category": {
+      "versions": {
+        "previous": "8a32de3fe3192f4753865ab5734b1390c0aee244363e49938e8948462d5e79ec",
+        "candidate": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"
+      },
+      "conditions": "02c2369937e12809ee301c1f0071d84137ffe0f5bd9083597830d063808e8bae",
+      "planned": 27,
+      "paired": 27,
+      "totals": {
+        "n": 27,
+        "previous": 27,
+        "candidate": 27,
+        "net": 0
+      },
+      "rates": {
+        "previous": 1,
+        "candidate": 1
+      },
+      "correctBoth": [
+        "1-T01",
+        "1-T02",
+        "1-T03",
+        "1-T04",
+        "1-T05",
+        "1-T06",
+        "1-T07",
+        "1-T08",
+        "1-T09",
+        "2-T01",
+        "2-T02",
+        "2-T03",
+        "2-T04",
+        "2-T05",
+        "2-T06",
+        "2-T07",
+        "2-T08",
+        "2-T09",
+        "3-T01",
+        "3-T02",
+        "3-T03",
+        "3-T04",
+        "3-T05",
+        "3-T06",
+        "3-T07",
+        "3-T08",
+        "3-T09"
+      ],
+      "wrongBoth": [],
+      "improved": [],
+      "regressed": [],
+      "unpaired": [],
+      "complete": true,
+      "status": "compared",
+      "publicationApproved": false
+    },
+    "hold": {
+      "versions": {
+        "previous": "8a32de3fe3192f4753865ab5734b1390c0aee244363e49938e8948462d5e79ec",
+        "candidate": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"
+      },
+      "conditions": "02c2369937e12809ee301c1f0071d84137ffe0f5bd9083597830d063808e8bae",
+      "planned": 27,
+      "paired": 27,
+      "totals": {
+        "n": 27,
+        "previous": 24,
+        "candidate": 27,
+        "net": 3
+      },
+      "rates": {
+        "previous": 0.8888888888888888,
+        "candidate": 1
+      },
+      "correctBoth": [
+        "1-T01",
+        "1-T02",
+        "1-T03",
+        "1-T04",
+        "1-T05",
+        "1-T07",
+        "1-T08",
+        "1-T09",
+        "2-T01",
+        "2-T02",
+        "2-T03",
+        "2-T04",
+        "2-T05",
+        "2-T07",
+        "2-T08",
+        "2-T09",
+        "3-T01",
+        "3-T02",
+        "3-T03",
+        "3-T04",
+        "3-T05",
+        "3-T07",
+        "3-T08",
+        "3-T09"
+      ],
+      "wrongBoth": [],
+      "improved": [
+        "1-T06",
+        "2-T06",
+        "3-T06"
+      ],
+      "regressed": [],
+      "unpaired": [],
+      "complete": true,
+      "status": "compared",
+      "publicationApproved": false
+    },
+    "reason": {
+      "versions": {
+        "previous": "8a32de3fe3192f4753865ab5734b1390c0aee244363e49938e8948462d5e79ec",
+        "candidate": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"
+      },
+      "conditions": "02c2369937e12809ee301c1f0071d84137ffe0f5bd9083597830d063808e8bae",
+      "planned": 27,
+      "paired": 25,
+      "totals": {
+        "n": 25,
+        "previous": 22,
+        "candidate": 25,
+        "net": 3
+      },
+      "rates": {
+        "previous": 0.88,
+        "candidate": 1
+      },
+      "correctBoth": [
+        "1-T01",
+        "1-T02",
+        "1-T03",
+        "1-T04",
+        "1-T05",
+        "1-T07",
+        "1-T08",
+        "1-T09",
+        "2-T02",
+        "2-T03",
+        "2-T04",
+        "2-T05",
+        "2-T07",
+        "2-T08",
+        "2-T09",
+        "3-T02",
+        "3-T03",
+        "3-T04",
+        "3-T05",
+        "3-T07",
+        "3-T08",
+        "3-T09"
+      ],
+      "wrongBoth": [],
+      "improved": [
+        "1-T06",
+        "2-T06",
+        "3-T06"
+      ],
+      "regressed": [],
+      "unpaired": [
+        {
+          "id": "2-T01",
+          "missing": [
+            "previous"
+          ]
+        },
+        {
+          "id": "3-T01",
+          "missing": [
+            "previous"
+          ]
+        }
+      ],
+      "complete": false,
+      "status": "hold",
+      "publicationApproved": false
+    },
+    "exact": {
+      "versions": {
+        "previous": "8a32de3fe3192f4753865ab5734b1390c0aee244363e49938e8948462d5e79ec",
+        "candidate": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"
+      },
+      "conditions": "02c2369937e12809ee301c1f0071d84137ffe0f5bd9083597830d063808e8bae",
+      "planned": 27,
+      "paired": 25,
+      "totals": {
+        "n": 25,
+        "previous": 22,
+        "candidate": 25,
+        "net": 3
+      },
+      "rates": {
+        "previous": 0.88,
+        "candidate": 1
+      },
+      "correctBoth": [
+        "1-T01",
+        "1-T02",
+        "1-T03",
+        "1-T04",
+        "1-T05",
+        "1-T07",
+        "1-T08",
+        "1-T09",
+        "2-T02",
+        "2-T03",
+        "2-T04",
+        "2-T05",
+        "2-T07",
+        "2-T08",
+        "2-T09",
+        "3-T02",
+        "3-T03",
+        "3-T04",
+        "3-T05",
+        "3-T07",
+        "3-T08",
+        "3-T09"
+      ],
+      "wrongBoth": [],
+      "improved": [
+        "1-T06",
+        "2-T06",
+        "3-T06"
+      ],
+      "regressed": [],
+      "unpaired": [
+        {
+          "id": "2-T01",
+          "missing": [
+            "previous"
+          ]
+        },
+        {
+          "id": "3-T01",
+          "missing": [
+            "previous"
+          ]
+        }
+      ],
+      "complete": false,
+      "status": "hold",
+      "publicationApproved": false
+    }
+  },
+  "observedActivation": null,
+  "humanAcceptance": "pending",
+  "publicationApproved": false
+}

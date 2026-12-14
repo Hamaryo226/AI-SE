@@ -1,0 +1,50 @@
+{
+  "key": [
+    {
+      "code": "A",
+      "id": "r3",
+      "sha256": "79b7f0ba6fc21c762b8e45366ad06a211f0f077e80e29fd8ec1879403b4013e4"
+    },
+    {
+      "code": "B",
+      "id": "q3",
+      "sha256": "58bcb0e5d477ad80b58d686697367a6821588353f3f29dc99c0fd9759736bb17"
+    },
+    {
+      "code": "C",
+      "id": "q1",
+      "sha256": "f4393dd13bbe68d232a8fee481f0cdec217ecef6700941216750c27b27010839"
+    },
+    {
+      "code": "D",
+      "id": "r2",
+      "sha256": "c814f566f107f50ee4308f585e7dce333c0cb08a2c8b86d8e70a0962d9bf6b34"
+    },
+    {
+      "code": "E",
+      "id": "p3",
+      "sha256": "d06394af0073dacc523c06d94c86c527752aac41010772fd90e7ce078c2915b7"
+    },
+    {
+      "code": "F",
+      "id": "p1",
+      "sha256": "8b60a58fb27fae7e9674f401b8e0d39548cd58745f82b0c2a9d5379c96525372"
+    },
+    {
+      "code": "G",
+      "id": "r1",
+      "sha256": "02b90881ef896796596f218ae9f7d29a052cb963393afb25bec69c7615b8efee"
+    },
+    {
+      "code": "H",
+      "id": "q2",
+      "sha256": "f7e020f3346763f66e004c8253ec9a8d60fed088efbc3361e9aacd534c655ea9"
+    },
+    {
+      "code": "I",
+      "id": "p2",
+      "sha256": "b6c8492046b4c8874ddfbee2211d7fde71d6b82eebff9e368054f375232b3d85"
+    }
+  ],
+  "keyHash": "5195d24ea85692765bbff648df2b43b60c0114bb11cef4d8227eca7e29711ed2"
+}

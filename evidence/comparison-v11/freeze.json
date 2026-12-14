@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-13T23:48:32.965Z",
+  "key": "9aff8e4c9676b6f5b5286550ce015c67ccb4b757046cb350c45dcc96daffb359",
+  "conditions": "e36facad51c6783ab06c783b5f5cd501d13a87f964d741668efd29d105740faa",
+  "materials": {
+    "brief.md": "9edaf6c219e575d2d6dfc88c2193d518a7984802c7d1cf50ea128e500a90d385",
+    "practice.md": "839a3071592123cb9d5f190e17d52c20b4c2b6c00aea63c5c18452e25a8c4bda",
+    "exam.md": "64ec82e62fb467654a7de604eba58f6a49130780882e9eaf9ea20bbeb2b4f46a",
+    "oracle.json": "a00de6e06803428342e66710c47b7e9c86bca64d7ae420f7355953fdaa26c517"
+  },
+  "guideHashes": {
+    "anthropic": "42765c880e446a83c85f7852fc77b43ecd46c76ca219d68051799ac7425e6943",
+    "aise": "b9b263d117ff1443b84da55af42e6428dbff13dc525cec57b75ba8c7a5cc29b9"
+  }
+}

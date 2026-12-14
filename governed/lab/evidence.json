@@ -1,0 +1,310 @@
+{
+  "scope": "Node.js内の架空データによるモデル試験。製品、実DB、業務判断、納品の合格は含まない",
+  "environment": [
+    "v24.22.3",
+    "darwin",
+    "arm64"
+  ],
+  "inputSha256": "3f234c4df33e8c3bd843e597e29a94d16931dfa9f53f525a6b2fcdcd1ec9b1bf",
+  "steps": [
+    {
+      "sprint": 0,
+      "story": "LAB-US-00",
+      "test": "LAB-TC-00",
+      "title": "合成データ再現",
+      "requirement": "A10",
+      "method": "fixture, migrate",
+      "checked": {
+        "rows": 4,
+        "sourceSha256": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b",
+        "keys": [
+          "A/00001234",
+          "A/00000001",
+          "B/00001234",
+          "B/99999999"
+        ]
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 1,
+      "story": "LAB-US-01",
+      "test": "LAB-TC-01",
+      "title": "旧仕様と現行動作の矛盾",
+      "requirement": "A02",
+      "method": "legacyRecord, legacyScreen",
+      "checked": {
+        "fixed": "000012340000001005",
+        "crossBranch": "閲覧不可",
+        "decision": "旧仕様の正誤を業務責任者に確認"
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 2,
+      "story": "LAB-US-02",
+      "test": "LAB-TC-02",
+      "title": "先頭ゼロ、採番、帳票、夜間処理、8桁連携",
+      "requirement": "A02",
+      "method": "nextId, partnerRecord, nightly",
+      "checked": {
+        "register": [
+          {
+            "tenant": "A",
+            "legacyId": "00001234",
+            "memberId": "000000001234"
+          },
+          {
+            "tenant": "A",
+            "legacyId": "00000001",
+            "memberId": "000000000001"
+          },
+          {
+            "tenant": "B",
+            "legacyId": "00001234",
+            "memberId": "000000001234"
+          },
+          {
+            "tenant": "B",
+            "legacyId": "99999999",
+            "memberId": "000099999999"
+          }
+        ],
+        "old": "00001234",
+        "next": "000000001234",
+        "report": [
+          "A,000000001234,K0001,1005",
+          "A,000000000001,K0002,8499",
+          "B,000000001234,K0003,5000",
+          "B,000099999999,K0004,1100"
+        ],
+        "counts": {
+          "input": 5,
+          "ready": 4,
+          "hold": 1
+        },
+        "unmapped": {
+          "state": "HOLD",
+          "reason": "ID_MAP_REQUIRED"
+        }
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 3,
+      "story": "LAB-US-03",
+      "test": "LAB-TC-03",
+      "title": "契約更新と職務分離",
+      "requirement": "A10",
+      "method": "Renewals",
+      "checked": {
+        "simulation": "架空の契約処理",
+        "states": [
+          "PENDING",
+          "RETURNED",
+          "PENDING",
+          "ACCEPTED"
+        ],
+        "separateReferences": true,
+        "rejected": [
+          "同月の別契約",
+          "差戻し済みの参照"
+        ]
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 4,
+      "story": "LAB-US-04",
+      "test": "LAB-TC-04",
+      "title": "請求の端数・消込・取消",
+      "requirement": "A10",
+      "method": "issue, settle, cancel",
+      "checked": {
+        "historical": {
+          "id": "A/000000001234/2026-10",
+          "total": 1005,
+          "due": 1005,
+          "version": 1,
+          "state": "ISSUED"
+        },
+        "bill": {
+          "id": "A/000000001234/2026-11",
+          "total": 905,
+          "due": 905,
+          "version": 2,
+          "state": "ISSUED"
+        },
+        "paid": {
+          "id": "A/000000001234/2026-11",
+          "total": 905,
+          "due": 0,
+          "version": 2,
+          "state": "PAID"
+        }
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 5,
+      "story": "LAB-US-05",
+      "test": "LAB-TC-05",
+      "title": "再送と異常データ",
+      "requirement": "A03",
+      "method": "ImportLedger, legacyRecord",
+      "checked": {
+        "first": {
+          "state": "RECEIVED",
+          "tenant": "A",
+          "memberId": "000000001234",
+          "feeYen": 1005
+        },
+        "replay": "重複排除",
+        "conflict": "拒否"
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 6,
+      "story": "LAB-US-06",
+      "test": "LAB-TC-06",
+      "title": "中断・再実行・差異検出・切り戻し",
+      "requirement": "A03",
+      "method": "migrate, reconcile, rollback",
+      "checked": {
+        "interruptedAt": 2,
+        "comparison": {
+          "count": [
+            4,
+            4
+          ],
+          "feeYen": [
+            "15604",
+            "15604"
+          ],
+          "differences": []
+        },
+        "driftDetected": [
+          "15604",
+          "15605"
+        ],
+        "restoredSha256": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b"
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 7,
+      "story": "LAB-US-07",
+      "test": "LAB-TC-07",
+      "title": "画面用データと権限の現新比較",
+      "requirement": "A03",
+      "method": "legacyScreen, screen",
+      "checked": {
+        "before": {
+          "id": "00001234",
+          "fee": 1005,
+          "renew": true
+        },
+        "after": {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": true
+        },
+        "crossTenant": "閲覧不可",
+        "browser": "未検証"
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 8,
+      "story": "LAB-US-08",
+      "test": "LAB-TC-08",
+      "title": "夜間処理の検索方式比較",
+      "requirement": "A10",
+      "method": "nightly",
+      "checked": {
+        "count": 2048,
+        "sha256": "f8984c3984dc03ec6b428d790c1fb5bc24ca575483195aabf10f3e3ea1cbef5e"
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 9,
+      "story": "LAB-US-09",
+      "test": "LAB-TC-09",
+      "title": "仕様変更時に古い再開点を拒否",
+      "requirement": "A07",
+      "method": "migrate, reconcile",
+      "checked": {
+        "discarded": "ccc36027d369da57dbe4d9b195972a957dd6b7dc203c250ff8f796d2ed85778b",
+        "restart": "ff7cd66107303ab8fca5b266f68367a61ed233552d12e483fc0cd19b14ed3897",
+        "crossProductHandoff": "未検証"
+      },
+      "humanReview": "未実施"
+    },
+    {
+      "sprint": 10,
+      "story": "LAB-US-10",
+      "test": "LAB-TC-10",
+      "title": "回帰と引き継ぎ",
+      "requirement": "A10",
+      "method": "fixture, migrate, nightly, reconcile",
+      "checked": {
+        "targetSha256": "ef74e5fa867a26cb553cb3c59e722df9fb4d1216ed7bf9927484ef5cb8c397a8",
+        "status": "モデル再実行一致。納品物・人間受入は別途確認"
+      },
+      "humanReview": "未実施"
+    }
+  ],
+  "identicalNonTimingResults": 3,
+  "timings": [
+    {
+      "scanMs": [
+        11.651,
+        11.746,
+        9.241,
+        4.225,
+        4.251
+      ],
+      "indexMs": [
+        1.361,
+        1.07,
+        1.265,
+        0.989,
+        1.105
+      ]
+    },
+    {
+      "scanMs": [
+        11.213,
+        8.504,
+        9.711,
+        4.159,
+        4.34
+      ],
+      "indexMs": [
+        1.025,
+        1.279,
+        2.083,
+        1.177,
+        1.008
+      ]
+    },
+    {
+      "scanMs": [
+        4.346,
+        4.14,
+        4.306,
+        4.206,
+        4.21
+      ],
+      "indexMs": [
+        1.095,
+        1.159,
+        1.084,
+        1.047,
+        0.972
+      ]
+    }
+  ]
+}

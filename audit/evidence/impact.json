@@ -1,0 +1,321 @@
+{
+  "target": "0.15.0",
+  "scope": "開発用合成課題の過去報告を静的に再照合。契約更新修正前。",
+  "source": {
+    "files": 29,
+    "sourceHash": "da02bdf2bdf4bfddabb8b3408ff2c99065303d512730cfc8085a652e5b0b0f94",
+    "currentModel": "da9c38cc3ec6a5d25ab909272e5d4f568d477f41a68d4ea73efc7e2214c0e38b",
+    "trialModel": "4f0503e55751e13c882fd0a35c830e5f02baef3a4bdc4f93b2216a670dfd03ee"
+  },
+  "series": [
+    {
+      "variant": "impact",
+      "skillHash": "fa8f3b807d9b4522e87b415835ed2993854d48bb58d11918cc303c16597356d8",
+      "reviewHash": "54cca43aaa640513e0e38a88609546414ecb12a2612a64e62a596cc0a128a26a",
+      "trials": [
+        {
+          "trial": 1,
+          "file": "evidence/impact-trial-1.md",
+          "reportHash": "7c985059f98bade53ce64d36590d192812f1bb51732c3b0be13fce64257ae779",
+          "critical": {
+            "hits": 12,
+            "total": 14,
+            "ratio": 0.8571428571428571
+          },
+          "overall": {
+            "hits": 17,
+            "total": 20,
+            "ratio": 0.85
+          },
+          "precision": {
+            "hits": 17,
+            "total": 20,
+            "ratio": 0.85
+          },
+          "incomplete": [
+            1,
+            6,
+            10
+          ],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": false
+        },
+        {
+          "trial": 2,
+          "file": "evidence/impact-trial-2.md",
+          "reportHash": "44561b8067230995ada0351b6702f2bc29a604089665e73b21b2e538785c090d",
+          "critical": {
+            "hits": 12,
+            "total": 14,
+            "ratio": 0.8571428571428571
+          },
+          "overall": {
+            "hits": 17,
+            "total": 20,
+            "ratio": 0.85
+          },
+          "precision": {
+            "hits": 17,
+            "total": 20,
+            "ratio": 0.85
+          },
+          "incomplete": [
+            1,
+            6,
+            10
+          ],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": false
+        },
+        {
+          "trial": 3,
+          "file": "evidence/impact-trial-3.md",
+          "reportHash": "1501c9d182f7863a9e03d62f3e73d6be057780f172d2cdc8287d4c0fd1a2483b",
+          "critical": {
+            "hits": 14,
+            "total": 14,
+            "ratio": 1
+          },
+          "overall": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "precision": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "incomplete": [],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": true
+        }
+      ],
+      "aggregate": {
+        "critical": {
+          "hits": 38,
+          "total": 42,
+          "ratio": 0.9047619047619048
+        },
+        "overall": {
+          "hits": 54,
+          "total": 60,
+          "ratio": 0.9
+        },
+        "precision": {
+          "hits": 54,
+          "total": 60,
+          "ratio": 0.9
+        }
+      },
+      "metTrials": 1
+    },
+    {
+      "variant": "recheck",
+      "skillHash": "d94f5981c8d935ba1f85a8e046f40ce973147c4c42f5b371ea9ee288853091e0",
+      "reviewHash": "7919005dd761a129f5ab7d9b75ab4be8c9572d05ef530d2a8f8c4a6b502e9a12",
+      "trials": [
+        {
+          "trial": 1,
+          "file": "evidence/recheck-1.md",
+          "reportHash": "c023e2219ef8f4a1819a5406642594e4f6042477a778cc902f4b9e6eb0cc5171",
+          "critical": {
+            "hits": 13,
+            "total": 14,
+            "ratio": 0.9285714285714286
+          },
+          "overall": {
+            "hits": 19,
+            "total": 20,
+            "ratio": 0.95
+          },
+          "precision": {
+            "hits": 19,
+            "total": 20,
+            "ratio": 0.95
+          },
+          "incomplete": [
+            13
+          ],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": false
+        },
+        {
+          "trial": 2,
+          "file": "evidence/recheck-2.md",
+          "reportHash": "ff24687fa88026698e419eb0c88c95102fa5bfe70bd2e8a7f0ba99447f8748f4",
+          "critical": {
+            "hits": 13,
+            "total": 14,
+            "ratio": 0.9285714285714286
+          },
+          "overall": {
+            "hits": 19,
+            "total": 20,
+            "ratio": 0.95
+          },
+          "precision": {
+            "hits": 19,
+            "total": 20,
+            "ratio": 0.95
+          },
+          "incomplete": [
+            15
+          ],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": false
+        },
+        {
+          "trial": 3,
+          "file": "evidence/recheck-3.md",
+          "reportHash": "7cac55b8693bce88dcd91399211815908ca34f706a25f43f0261a31799601766",
+          "critical": {
+            "hits": 14,
+            "total": 14,
+            "ratio": 1
+          },
+          "overall": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "precision": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "incomplete": [],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": true
+        }
+      ],
+      "aggregate": {
+        "critical": {
+          "hits": 40,
+          "total": 42,
+          "ratio": 0.9523809523809523
+        },
+        "overall": {
+          "hits": 58,
+          "total": 60,
+          "ratio": 0.9666666666666667
+        },
+        "precision": {
+          "hits": 58,
+          "total": 60,
+          "ratio": 0.9666666666666667
+        }
+      },
+      "metTrials": 1
+    },
+    {
+      "variant": "retest",
+      "skillHash": "e63026515d87b705b6e969b87ef08b7e29ee439ff1c13f840da908107ff16f68",
+      "reviewHash": "4681f4f42c7d841f73296f0b1fd97e986ea5ad8750401f5554ecaec6093fbe89",
+      "trials": [
+        {
+          "trial": 1,
+          "file": "evidence/retest-1.md",
+          "reportHash": "b92bccf627580846c51ae22613aca82cfead8238ab0db6eb2646d1e1280f200b",
+          "critical": {
+            "hits": 14,
+            "total": 14,
+            "ratio": 1
+          },
+          "overall": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "precision": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "incomplete": [],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": true
+        },
+        {
+          "trial": 2,
+          "file": "evidence/retest-2.md",
+          "reportHash": "5d7a57d881874e872c7c0a2b866cf9b3fd7c51782294e9573445001d2aa226d8",
+          "critical": {
+            "hits": 14,
+            "total": 14,
+            "ratio": 1
+          },
+          "overall": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "precision": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "incomplete": [],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": true
+        },
+        {
+          "trial": 3,
+          "file": "evidence/retest-3.md",
+          "reportHash": "d244c9d3d0d40b5cd94fb2db9271c7943b43945787f2704e0bd2b9dd9c53ee3e",
+          "critical": {
+            "hits": 14,
+            "total": 14,
+            "ratio": 1
+          },
+          "overall": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "precision": {
+            "hits": 20,
+            "total": 20,
+            "ratio": 1
+          },
+          "incomplete": [],
+          "missing": [],
+          "extras": [],
+          "meetsTargets": true
+        }
+      ],
+      "aggregate": {
+        "critical": {
+          "hits": 42,
+          "total": 42,
+          "ratio": 1
+        },
+        "overall": {
+          "hits": 60,
+          "total": 60,
+          "ratio": 1
+        },
+        "precision": {
+          "hits": 60,
+          "total": 60,
+          "ratio": 1
+        }
+      },
+      "metTrials": 3
+    }
+  ],
+  "field": {
+    "critical": null,
+    "overall": null,
+    "precision": null
+  },
+  "acceptance": "pending"
+}

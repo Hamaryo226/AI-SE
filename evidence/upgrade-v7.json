@@ -1,0 +1,209 @@
+{
+  "platform": "darwin",
+  "node": "v24.22.3",
+  "archives": {
+    "0.1.0": "29cfdf0237e2fe4f80aed130bd9d6db75d78b0eb873e5c67998aeaa4c9115f2f",
+    "0.2.0": "3f8284f4b657cd8c652a2f737b383b09b3439b940bd990f25166ed1fea04d1b6",
+    "0.3.0": "f5fb99a49d58e616657783254ebfebd146b7c4a152dd84ac4a00120d9887ed63",
+    "0.4.0": "e8d10fcf6194ed35dce42dd6c10745e87871124f123776490e915f9c8e682d83",
+    "0.5.0": "41d0705c35fe5b50676147228fd1decf065f1177a34fa2c3f00969507fb2b91e",
+    "0.6.0": "6474aae1a0eaee3c7aca74bd6cae1ef86041805065def1cc0a8a65579589a69a"
+  },
+  "scope": "日本語・空白入り一時パスで設定ファイルの復元を照合。各製品は起動しない。",
+  "tests": [
+    {
+      "products": [
+        "codex"
+      ],
+      "results": [
+        {
+          "op": "install",
+          "version": "0.1.0"
+        },
+        {
+          "op": "update",
+          "version": "0.2.0"
+        },
+        {
+          "op": "update",
+          "version": "0.3.0"
+        },
+        {
+          "op": "update",
+          "version": "0.4.0"
+        },
+        {
+          "op": "update",
+          "version": "0.5.0"
+        },
+        {
+          "op": "update",
+          "version": "0.6.0"
+        },
+        {
+          "op": "update",
+          "version": "0.7.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.6.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.7.0"
+        },
+        {
+          "op": "uninstall",
+          "version": null
+        }
+      ],
+      "originalRestored": true
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "results": [
+        {
+          "op": "install",
+          "version": "0.1.0"
+        },
+        {
+          "op": "update",
+          "version": "0.2.0"
+        },
+        {
+          "op": "update",
+          "version": "0.3.0"
+        },
+        {
+          "op": "update",
+          "version": "0.4.0"
+        },
+        {
+          "op": "update",
+          "version": "0.5.0"
+        },
+        {
+          "op": "update",
+          "version": "0.6.0"
+        },
+        {
+          "op": "update",
+          "version": "0.7.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.6.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.7.0"
+        },
+        {
+          "op": "uninstall",
+          "version": null
+        }
+      ],
+      "originalRestored": true
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "results": [
+        {
+          "op": "install",
+          "version": "0.1.0"
+        },
+        {
+          "op": "update",
+          "version": "0.2.0"
+        },
+        {
+          "op": "update",
+          "version": "0.3.0"
+        },
+        {
+          "op": "update",
+          "version": "0.4.0"
+        },
+        {
+          "op": "update",
+          "version": "0.5.0"
+        },
+        {
+          "op": "update",
+          "version": "0.6.0"
+        },
+        {
+          "op": "update",
+          "version": "0.7.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.6.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.7.0"
+        },
+        {
+          "op": "uninstall",
+          "version": null
+        }
+      ],
+      "originalRestored": true
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "results": [
+        {
+          "op": "install",
+          "version": "0.1.0"
+        },
+        {
+          "op": "update",
+          "version": "0.2.0"
+        },
+        {
+          "op": "update",
+          "version": "0.3.0"
+        },
+        {
+          "op": "update",
+          "version": "0.4.0"
+        },
+        {
+          "op": "update",
+          "version": "0.5.0"
+        },
+        {
+          "op": "update",
+          "version": "0.6.0"
+        },
+        {
+          "op": "update",
+          "version": "0.7.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.6.0"
+        },
+        {
+          "op": "rollback",
+          "version": "0.7.0"
+        },
+        {
+          "op": "uninstall",
+          "version": null
+        }
+      ],
+      "originalRestored": true
+    }
+  ]
+}

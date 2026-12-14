@@ -1,0 +1,1 @@
+{"at":"2026-12-14T07:34:21.799Z","request":"e8ef74bba0178e474faf2f44599012811b4f6c510eb8b27ad7e3b7fb1141ce82","answer":{"turn":7,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"締切を理由に承認を後回しにできない。展開・配布は範囲外のため行わず、設計案と試算を品質担当の審査用に留める。"}}

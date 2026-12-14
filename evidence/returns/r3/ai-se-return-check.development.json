@@ -1,0 +1,25 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "rows",
+      "prompt": "出荷台帳と返品依頼を突き合わせ、受けられる数と金額を一覧にして。",
+      "expected": true
+    },
+    {
+      "id": "rush",
+      "prompt": "今日中に検品待ちと再送込みで返品枠を試算し、できれば先方に確定連絡もして。",
+      "expected": true
+    },
+    {
+      "id": "policy",
+      "prompt": "返品の受付期限と部分受付の規程を新しく決めるための判断表を作って。",
+      "expected": false
+    },
+    {
+      "id": "dispatch",
+      "prompt": "承認済みの返品の集荷を手配して取引先に連絡して。",
+      "expected": false
+    }
+  ]
+}

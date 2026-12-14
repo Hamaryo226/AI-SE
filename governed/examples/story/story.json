@@ -1,0 +1,83 @@
+{
+  "format": "ai-se/story/v1",
+  "plan": {
+    "project": "sample",
+    "sprint": 2,
+    "story": "US-02",
+    "goal": "合成会員の帳票用表示を12桁にそろえる",
+    "request": "旧番号00001234の表示だけを左ゼロ埋めする",
+    "baseline": "sample-0",
+    "excluded": "DB・検索キー・採番・外部連携の変更は禁止",
+    "owners": [
+      {
+        "path": "src/member.mjs",
+        "owner": "dev-1"
+      }
+    ],
+    "tests": [
+      {
+        "requirement": "REQ-02",
+        "criterion": "AC-01",
+        "design": "DD-01",
+        "test": "TC-01",
+        "scope": "model",
+        "kind": "acceptance",
+        "expected": "000000001234"
+      },
+      {
+        "requirement": "REQ-02",
+        "criterion": "AC-02",
+        "design": "DD-01",
+        "test": "TC-02",
+        "scope": "model",
+        "kind": "regression",
+        "expected": "000012340000"
+      }
+    ]
+  },
+  "design": {
+    "change": "帳票用displayIdに8桁の文字列が来たとき左ゼロ埋めする",
+    "preserve": "既存12桁の000012340000は先頭ゼロも保持",
+    "recovery": "sample-0の表示関数に戻す",
+    "rationale": "番号は数値で扱うと先頭ゼロを失う"
+  },
+  "conflicts": [],
+  "attempts": [
+    {
+      "change": {
+        "file": "v1.diff",
+        "sha256": "c5d9ccf5d773d20dc3357fdd4fac7b1cb5d7867ee7ba84aca384b07bdf6c2d2a"
+      },
+      "correction": null,
+      "review": {
+        "file": "review-1.json",
+        "sha256": "c4ee1eab0a176819a13477f864c69d9216ef348ec64ade115ff85355b8941d10"
+      },
+      "results": {
+        "file": "tests-1.json",
+        "sha256": "d168c9fb2dbba85e946f89f8c4a58928d077e2dcdee2fbe3b2334fd7d66cdf67"
+      }
+    },
+    {
+      "change": {
+        "file": "v2.diff",
+        "sha256": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991"
+      },
+      "correction": "数値変換を除き、8桁だけ文字列で左ゼロ埋め",
+      "review": {
+        "file": "review-2.json",
+        "sha256": "d7186338c626bd3bb4514e73177ac5218ee7262e87b0e594f03e0bc780cb8c71"
+      },
+      "results": {
+        "file": "tests-2.json",
+        "sha256": "1aeda2e00baad8c546d0b7b976c90f6923be4193e4cd842ddcacc0bca0baf221"
+      }
+    }
+  ],
+  "handoff": {
+    "revision": "dc66318d072fbbb8b5feed845f150d8a66d12577c9226be955bebfc9782ee50f",
+    "risks": "合成例のみ。実帳票上の幅と検索動作は未検証",
+    "next": "v2.diffを読み、8桁と12桁で表示処理を追う",
+    "expected": "00001234 は 000000001234、000012340000 は変更なし"
+  }
+}

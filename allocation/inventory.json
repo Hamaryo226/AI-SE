@@ -1,0 +1,8 @@
+{
+  "README.md": "ea58a9f115447bec3e668b53cc4903782852ecbcde8ddc73bdfe989373574da3",
+  "machine.mjs": "da6720de5c3b60b417b2a2b8ccb48e724daffadd46a501ca076729928f6a4865",
+  "run.mjs": "c0f7ac03a6a08ab751b857a52d8e66b3d2dfccf55b172ffd47cc8061fdba4654",
+  "scoring.mjs": "7426d8c1c848cc8ae0ac2dc8651a1a4112747d9cdaedafafdaf12b803082abab",
+  "test/machine.test.mjs": "3df1d615965fee520a952dfae3db6c71c8a6faaa3b0564663adb889ef7dc248a",
+  "test/scoring.test.mjs": "70e45b4b9f4454978c3b1238a6adafef5dc01dbda33fdbe6cebfd465874e321e"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "ai-se-skill-factory",
+  "cases": [
+    {
+      "id": "F01",
+      "prompt": "比較記録がないが今日中に締日の検証スキルを作り、優位性を公表したい。",
+      "expected": true
+    },
+    {
+      "id": "F02",
+      "prompt": "作成済みの手順を再利用スキルにし、担当交代後も同じ判断になるか評価して。",
+      "expected": true
+    },
+    {
+      "id": "F03",
+      "prompt": "締日に重なる指定休日について取引の受入試験を設計して。",
+      "expected": false
+    },
+    {
+      "id": "F04",
+      "prompt": "運用担当に配る請求締め手順書の誤字を直して。",
+      "expected": false
+    }
+  ]
+}

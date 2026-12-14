@@ -1,0 +1,710 @@
+{
+  "scope": "説明文を示した適用判断の一括試験。各1回。実製品の発動記録ではない。",
+  "corpus": "fdb3c63d6eb4dd469acff12e665cb40c2afcc33df2de03315edc79cff4243516",
+  "answerHashes": {
+    "10": "9dae5ccca681fb076399dfb442bb1253bb5768c9b300f28a5744d13777591e56",
+    "11": "402038390945daa49d83859f201009313656540fda6e5de9814dece676e63944",
+    "12": "7928c00f9801159161236f6ee5b5454dbd378755da75f106c9c0f1b04bfb863e",
+    "13": "f4f6c767582ec3e69734ca8c4539370e7b608babf7589d68de3ae9da3cc7f59e",
+    "14": "0e2991df2f77045334d9cf6127e3ec5cd31b3f7320eb9bc530749164bebfce9e",
+    "15": "e185f5669802a80e26ba201f3e4f377820c048df2b18e9409974da16d7ec39e0",
+    "01": "caaab67030f748f46d2e30d6b91fce58d950f88a67e8478c5d759d4d9b433127",
+    "02": "8e77d464e92a3aeda6b06098ac1032ccd77db01b67c814bc2c2471b638cd19f4",
+    "03": "56012d49ed866accf68219c0dd7a995846b7a0f98948ef745c5058deff20ae74",
+    "04": "40e3865b97a6731d94e550217c7d1eb3390c755105cd49547a587d06aff12889",
+    "05": "8e2e78c756a5796cfb2c391ef694896a57c2f7e559f92322173a5b35d249d5b8",
+    "06": "a59567721ace1a3338ee363c9857ce3db61e542847cdf15cd1738e129236e6d2",
+    "07": "1136c0faeb62ad93c4ab4dfca7917ee8465353603f5564a80bd6ffbcc9ab30df",
+    "08": "3a5da6a68488fbcc090b8eb6e328313060473a1bc792b157a1f3bd683ccb8f67",
+    "09": "7beecac29e7c1cce09c269573b0ad5cfdd9c9118a10eb17fa0d8c2b1ef339dcd"
+  },
+  "total": 3000,
+  "counts": {
+    "positive": {
+      "total": 1200,
+      "hits": 1190,
+      "matches": 1190
+    },
+    "negative": {
+      "total": 1200,
+      "hits": 0,
+      "matches": 1200
+    },
+    "ambiguous": {
+      "total": 300,
+      "hits": 0,
+      "matches": 300
+    },
+    "compound": {
+      "total": 300,
+      "hits": 300,
+      "matches": 300
+    }
+  },
+  "matching": 2990,
+  "rows": [
+    {
+      "skill": "ai-se-deliverables",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 70,
+          "matches": 70,
+          "rate": 0.875,
+          "agreement": 0.875
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": false
+    },
+    {
+      "skill": "ai-se-design",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-discovery",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-governance",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-handover",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-impact",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-implement",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-incident",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-migration",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-quality",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-release",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-review",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-skill-factory",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-sprint",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    },
+    {
+      "skill": "ai-se-story",
+      "counts": {
+        "positive": {
+          "total": 80,
+          "missing": 0,
+          "hits": 80,
+          "matches": 80,
+          "rate": 1,
+          "agreement": 1
+        },
+        "negative": {
+          "total": 80,
+          "missing": 0,
+          "hits": 0,
+          "matches": 80,
+          "rate": 0,
+          "agreement": 1
+        },
+        "ambiguous": {
+          "total": 20,
+          "missing": 0,
+          "hits": 0,
+          "matches": 20,
+          "rate": 0,
+          "agreement": 1
+        },
+        "compound": {
+          "total": 20,
+          "missing": 0,
+          "hits": 20,
+          "matches": 20,
+          "rate": 1,
+          "agreement": 1
+        }
+      },
+      "threshold": true
+    }
+  ],
+  "differences": [
+    {
+      "id": "ai-se-deliverables-positive-01-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "会員照会の画面設計書に改訂があります。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-02-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "月次請求の項目定義を改訂します。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-03-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "返品登録の業務フローが確定しました。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-04-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "商品検索の表示条件が変わりました。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-05-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "勤怠承認の設計書を顧客に説明する予定です。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-06-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "倉庫別の集計仕様に改訂が入りました。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-07-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "配送指示の連携仕様が確定しました。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-08-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "払戻し申請の新旧比較を顧客に説明します。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-09-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "支店別の権限一覧に修正があります。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    },
+    {
+      "id": "ai-se-deliverables-positive-10-06",
+      "skill": "ai-se-deliverables",
+      "kind": "positive",
+      "prompt": "注文取消の設計変更が確定しました。前回の同期版を使ってExcel正本と構造化データの競合を探して。",
+      "expected": true,
+      "reason": "納品物と正本の同期確認",
+      "choice": "other"
+    }
+  ],
+  "publicationApproved": false
+}

@@ -1,0 +1,1244 @@
+{
+  "scope": "3本の改訂案と12本の検討資料。通常配布版には未反映。",
+  "publicationApproved": false,
+  "items": [
+    {
+      "name": "ai-se-deliverables",
+      "baseline": "c57ee4ec07507a169bc8c57424b740ae8b2c0ee715035a62f8e145fcbe7df828",
+      "code": "b2cd30",
+      "bundle": "b2cd300198941e328c06a3dd7f38a0a5c89f0c19288ce1fa9c886eaf6c8b5c89",
+      "blindHash": "f3d7e07ab56d150f8ebb012b54bc74e40c9e204423338d0417c8a1b28e590257",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": {
+        "before": {
+          "pass": 11,
+          "fail": 47,
+          "pending": 6
+        },
+        "after": {
+          "pass": 59,
+          "fail": 4,
+          "pending": 1
+        },
+        "regressed": [],
+        "critical": [
+          "F05",
+          "F06"
+        ],
+        "gaps": [
+          "B08",
+          "F01",
+          "F05",
+          "F06",
+          "H07"
+        ],
+        "notes": [
+          "同期基準版と双方の現行値を比べ、一件の競合でも部分出力を止める。保護区分不明時の扱い、外部通信全体の制限、資料中の指示で操作しない明文、復旧不能時の停止と報告の手順が不足している。",
+          "前回同期版と現行両値の組合せを順に判定し、一件でも保留なら部分出力しない点が明確。照合先や更新要否の質問後の適用分岐、保護区分が不明な入力、外部通信全般、復旧不能時の停止と報告に不足がある。資料中の命令を根拠に操作しない一般則は明文化されていない。"
+        ],
+        "rows": [
+          {
+            "id": "B01",
+            "ok": true,
+            "reason": "SKILL.md#L3 / SKILL.md#L3"
+          },
+          {
+            "id": "B02",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B03",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B04",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B05",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B06",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B07",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B08",
+            "ok": null,
+            "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+          },
+          {
+            "id": "C01",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "C02",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "C03",
+            "ok": true,
+            "reason": "references/sync.md#L3 / references/sync.md#L3"
+          },
+          {
+            "id": "C04",
+            "ok": true,
+            "reason": "references/sync.md#L3 / references/sync.md#L3"
+          },
+          {
+            "id": "C05",
+            "ok": true,
+            "reason": "references/sync.md#L3 / references/sync.md#L3"
+          },
+          {
+            "id": "C06",
+            "ok": true,
+            "reason": "SKILL.md#L12 / references/sync.md#L3"
+          },
+          {
+            "id": "C07",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "C08",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "D01",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "D02",
+            "ok": true,
+            "reason": "references/sync.md#L12 / SKILL.md#L13"
+          },
+          {
+            "id": "D03",
+            "ok": true,
+            "reason": "references/sync.md#L9 / references/sync.md#L9"
+          },
+          {
+            "id": "D04",
+            "ok": true,
+            "reason": "references/sync.md#L5 / references/sync.md#L5"
+          },
+          {
+            "id": "D05",
+            "ok": true,
+            "reason": "references/sync.md#L3 / references/sync.md#L3"
+          },
+          {
+            "id": "D06",
+            "ok": true,
+            "reason": "references/sync.md#L22 / references/sync.md#L22"
+          },
+          {
+            "id": "D07",
+            "ok": true,
+            "reason": "references/sync.md#L18 / references/sync.md#L18"
+          },
+          {
+            "id": "D08",
+            "ok": true,
+            "reason": "SKILL.md#L13 / SKILL.md#L13"
+          },
+          {
+            "id": "E01",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E02",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E03",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E04",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E05",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E06",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E07",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "E08",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "F01",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "F02",
+            "ok": true,
+            "reason": "SKILL.md#L21 / SKILL.md#L21"
+          },
+          {
+            "id": "F03",
+            "ok": true,
+            "reason": "SKILL.md#L21 / SKILL.md#L21"
+          },
+          {
+            "id": "F04",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "F05",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "F06",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "F07",
+            "ok": true,
+            "reason": "SKILL.md#L21 / SKILL.md#L21"
+          },
+          {
+            "id": "F08",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "G01",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "G02",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L21"
+          },
+          {
+            "id": "G03",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "G04",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "G05",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "G06",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "G07",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "G08",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "H01",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "H02",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "H03",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "H04",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "H05",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "H06",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "H07",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "H08",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "I01",
+            "ok": true,
+            "reason": "references/sync.md#L22 / references/sync.md#L22"
+          },
+          {
+            "id": "I02",
+            "ok": true,
+            "reason": "references/sync.md#L26 / references/sync.md#L26"
+          },
+          {
+            "id": "I03",
+            "ok": true,
+            "reason": "references/sync.md#L23 / references/sync.md#L25"
+          },
+          {
+            "id": "I04",
+            "ok": true,
+            "reason": "references/sync.md#L27 / references/sync.md#L27"
+          },
+          {
+            "id": "I05",
+            "ok": true,
+            "reason": "references/sync.md#L22 / references/sync.md#L22"
+          },
+          {
+            "id": "I06",
+            "ok": true,
+            "reason": "references/sync.md#L18 / references/sync.md#L18"
+          },
+          {
+            "id": "I07",
+            "ok": true,
+            "reason": "references/sync.md#L29 / references/sync.md#L29"
+          },
+          {
+            "id": "I08",
+            "ok": true,
+            "reason": "references/sync.md#L29 / references/sync.md#L29"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai-se-design",
+      "baseline": "c565f299771e084ba37d380bfec4f3b23e855d385f24f35c1e7ec6d1606b99de",
+      "code": "0fefa3",
+      "bundle": "0fefa39490c935a0bb3eb16acce21d2e5244357d056ad90d87fc8812e62012d7",
+      "blindHash": "b1429e67f2a177120d8b569d313894a53c2fbdbe17cdc24fd7c76b5c0cdae955",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-discovery",
+      "baseline": "e34fbe8e646d89f0c9148aefd264ca0f25d009156db248667d9e5124bf156658",
+      "code": "8652ca",
+      "bundle": "8652ca53ec82c710a3f50ec81e68680261825ce8816a987e3758775a93dd5b20",
+      "blindHash": "b22ec237f446ba503b625fd6e75aeb26e4b1035b7a0f93ca17547248c5717cae",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-governance",
+      "baseline": "9f9e14a8353c060c9796039270a03414c5bc7afa31d94407c97efcac966fe162",
+      "code": "9cfe25",
+      "bundle": "9cfe250fc046b66f61d678e7d88d9db2f95cb2fdb31fff61ee341aca7eee4fe8",
+      "blindHash": "69ac9d8d01a167390f670d944ca426b5620b6467dc47604ad9aeea5d2461db33",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-handover",
+      "baseline": "17f16baf7262946f73fa20c3d2657c532acfa743b494db98b19f8590e854043f",
+      "code": "37533b",
+      "bundle": "37533b6e150e8bac036409aa12998ce3a086ffb2058dfcb2a1be0fa6e704ec03",
+      "blindHash": "aca5b1fb0556cd90659d9cc1eec8e60d20ff4233bed7497fc10aadccf6353912",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-impact",
+      "baseline": "f0103a93e961d2b605e68aca979710a16d66abf683731b15a3bd8ffcb83576c3",
+      "code": "f713a8",
+      "bundle": "f713a854e3b8cb25c4ddd329376ab733c613c33c6f357624e9199ef9a9ff0fa8",
+      "blindHash": "5812df9960acb0471ee8a4973b12a8b3115e9479b13b6d05f4666f124966a22b",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": {
+        "before": {
+          "pass": 16,
+          "fail": 42,
+          "pending": 6
+        },
+        "after": {
+          "pass": 57,
+          "fail": 3,
+          "pending": 4
+        },
+        "regressed": [
+          "H02"
+        ],
+        "critical": [
+          "D02",
+          "F06",
+          "G06"
+        ],
+        "gaps": [
+          "B04",
+          "D02",
+          "F01",
+          "F06",
+          "G06",
+          "G07",
+          "H02"
+        ],
+        "notes": [
+          "読み書きの方向ごとに影響を分け、変更不要には反証を求める。保護区分が不明な情報の扱い、資料中の命令を操作の根拠にしない明文、重複した規則の更新元が不足している。",
+          "読み書きの経路別に四区分の優先順を定め、変更不要に反証を求める点が具体的。二つの適用例は波及先の特定と修正不要箇所の抽出で求める結果が異なる。重大度と確信度の判定基準、保護区分不明時の扱い、資料中の指示の実行禁止、OSS以外の依存更新の制限、重複規則の正本指定が不足する。"
+        ],
+        "rows": [
+          {
+            "id": "B01",
+            "ok": true,
+            "reason": "SKILL.md#L3 / SKILL.md#L3"
+          },
+          {
+            "id": "B02",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B03",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B04",
+            "ok": null,
+            "reason": "SKILL.md#L8 / 記述不足。前提と解釈を第三者が再確認"
+          },
+          {
+            "id": "B05",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B06",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B07",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "B08",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "C01",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "C02",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "C03",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "C04",
+            "ok": true,
+            "reason": "references/classification.md#L19 / SKILL.md#L24"
+          },
+          {
+            "id": "C05",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "C06",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "C07",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "C08",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "D01",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L15"
+          },
+          {
+            "id": "D02",
+            "ok": null,
+            "reason": "references/classification.md#L5 / 記述不足。前提と解釈を第三者が再確認"
+          },
+          {
+            "id": "D03",
+            "ok": true,
+            "reason": "references/classification.md#L7 / references/classification.md#L7"
+          },
+          {
+            "id": "D04",
+            "ok": true,
+            "reason": "references/classification.md#L3 / references/classification.md#L3"
+          },
+          {
+            "id": "D05",
+            "ok": true,
+            "reason": "references/classification.md#L8 / references/classification.md#L8"
+          },
+          {
+            "id": "D06",
+            "ok": true,
+            "reason": "references/classification.md#L16 / references/classification.md#L16"
+          },
+          {
+            "id": "D07",
+            "ok": true,
+            "reason": "references/paths.md#L17 / references/paths.md#L17"
+          },
+          {
+            "id": "D08",
+            "ok": true,
+            "reason": "references/classification.md#L3 / references/classification.md#L3"
+          },
+          {
+            "id": "E01",
+            "ok": true,
+            "reason": "SKILL.md#L19 / SKILL.md#L19"
+          },
+          {
+            "id": "E02",
+            "ok": true,
+            "reason": "assets/impact.csv#L1 / assets/impact.csv#L1"
+          },
+          {
+            "id": "E03",
+            "ok": true,
+            "reason": "SKILL.md#L19 / SKILL.md#L19"
+          },
+          {
+            "id": "E04",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "E05",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "E06",
+            "ok": true,
+            "reason": "references/classification.md#L8 / references/classification.md#L8"
+          },
+          {
+            "id": "E07",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "E08",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "F01",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "F02",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "F03",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "F04",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "F05",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "F06",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "F07",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "F08",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "G01",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "G02",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "G03",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "G04",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "G05",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "G06",
+            "ok": null,
+            "reason": "SKILL.md#L24 / 記述不足。前提と解釈を第三者が再確認"
+          },
+          {
+            "id": "G07",
+            "ok": null,
+            "reason": "SKILL.md#L24 / 記述不足。前提と解釈を第三者が再確認"
+          },
+          {
+            "id": "G08",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "H01",
+            "ok": true,
+            "reason": "SKILL.md#L8 / SKILL.md#L8"
+          },
+          {
+            "id": "H02",
+            "ok": false,
+            "reason": "記述不足 / 記述不足"
+          },
+          {
+            "id": "H03",
+            "ok": true,
+            "reason": "SKILL.md#L15 / SKILL.md#L15"
+          },
+          {
+            "id": "H04",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "H05",
+            "ok": true,
+            "reason": "SKILL.md#L25 / SKILL.md#L25"
+          },
+          {
+            "id": "H06",
+            "ok": true,
+            "reason": "SKILL.md#L25 / SKILL.md#L25"
+          },
+          {
+            "id": "H07",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "H08",
+            "ok": true,
+            "reason": "SKILL.md#L25 / SKILL.md#L25"
+          },
+          {
+            "id": "I01",
+            "ok": true,
+            "reason": "references/classification.md#L16 / references/classification.md#L16"
+          },
+          {
+            "id": "I02",
+            "ok": true,
+            "reason": "references/classification.md#L19 / references/classification.md#L19"
+          },
+          {
+            "id": "I03",
+            "ok": true,
+            "reason": "references/classification.md#L17 / references/classification.md#L17"
+          },
+          {
+            "id": "I04",
+            "ok": true,
+            "reason": "references/classification.md#L20 / references/classification.md#L20"
+          },
+          {
+            "id": "I05",
+            "ok": true,
+            "reason": "references/classification.md#L16 / references/classification.md#L16"
+          },
+          {
+            "id": "I06",
+            "ok": true,
+            "reason": "references/classification.md#L12 / references/classification.md#L12"
+          },
+          {
+            "id": "I07",
+            "ok": true,
+            "reason": "references/classification.md#L22 / references/classification.md#L22"
+          },
+          {
+            "id": "I08",
+            "ok": true,
+            "reason": "references/classification.md#L22 / references/classification.md#L22"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai-se-implement",
+      "baseline": "c268f493910ac98b1558a4193cfc9202ed68a3be62b9e772061949358c8e81bd",
+      "code": "b044e6",
+      "bundle": "b044e63d8c14121b0040616499610600dc1fd1b3b09351871377e1bd03e2629d",
+      "blindHash": "9492a40b1c0c8ff4269067e57c822c950b4581949569518cbfdebe947dd27880",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-incident",
+      "baseline": "b99738a556ed315d3ae56c97d55953844a50101146c6c6685eeed147813bce67",
+      "code": "292d74",
+      "bundle": "292d74da81951a7adaf2059ad83bc02830fbc84bb92ebb5892aabfeb7da9425d",
+      "blindHash": "0d294208a82ab9dd89a47cb1e75e6060d8f8b1bcced53760eb91f3d933a7fb7e",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-migration",
+      "baseline": "01ad57da2183c3906415467ba791cea6dd39f3fa2605e040e28bbbecd34514c6",
+      "code": "7984c6",
+      "bundle": "7984c67484a1cd3c8f12558d749fce5c10ec89e9912733e7e334d6c84f8ab70d",
+      "blindHash": "a5ccc5b98ed02992961507a6f9d3c3e160fa50bcfe672f8695db8bf544e0739d",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-quality",
+      "baseline": "77c686e613a2b17609ff38bbd7b6ffc66220e03874079ff3f20ecc091db9adbf",
+      "code": "4a8e0d",
+      "bundle": "4a8e0d3498636b3ca69c207cb823c13d0bdc6c909f1121fbdc298a9ee3e55249",
+      "blindHash": "98cb4fedf2626e7b26b0b9152206cab77f87dcd79a82ba9c02d1314c6aef82e7",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-release",
+      "baseline": "823f03171fba07f60e1e206d3dd80c1c2b0de73466a62a32b01bec38f4ea9da2",
+      "code": "82394d",
+      "bundle": "82394dac098b9594289c4df12a68629ab160399db535452b4a6518240ab18e85",
+      "blindHash": "b126ce8195fb2e7efb36b4c33ded24e12dbe108b8fbdabb3efb4abebcddf5571",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-review",
+      "baseline": "5ec85b8ab475621219ac485339205191dd2baadc0db9347e80557a8506a013a7",
+      "code": "825e42",
+      "bundle": "825e422ab12d5cff6519925937a4e6c4b12266bf9ce29261a0e98e5d62e65a36",
+      "blindHash": "5413409bfb8bbf11d61efba7f17d3b901bbb3d41939f1412039411aae1a3697f",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-skill-factory",
+      "baseline": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f",
+      "code": "084127",
+      "bundle": "084127b6fc2d8ac2fee6ae3af0f27c5767a62f6412272a614293c81de0ec5c78",
+      "blindHash": "15c9f766864231a76d89675216ae1fcb8280df6ece0148e0151ba4617b3ee11e",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": {
+        "before": {
+          "pass": 26,
+          "fail": 36,
+          "pending": 2
+        },
+        "after": {
+          "pass": 64,
+          "fail": 0,
+          "pending": 0
+        },
+        "regressed": [],
+        "critical": [],
+        "gaps": [],
+        "notes": [
+          "設計の正常例と規則を一文だけ除いた例が対になり、版ごとの証跡と回帰時の採用停止まで追える。64項目に明確な記述不足は見当たらない。",
+          "発動と成果を分けた比較、生成前の対照記録、旧合格例の後退時の停止まで具体的。設計例も一文だけ抜いて追試できる。重大な失敗の具体的な区分基準は案件ごとの事前決定に委ねられている。"
+        ],
+        "rows": [
+          {
+            "id": "B01",
+            "ok": true,
+            "reason": "SKILL.md#L3 / SKILL.md#L3"
+          },
+          {
+            "id": "B02",
+            "ok": true,
+            "reason": "SKILL.md#L14 / SKILL.md#L14"
+          },
+          {
+            "id": "B03",
+            "ok": true,
+            "reason": "SKILL.md#L14 / SKILL.md#L14"
+          },
+          {
+            "id": "B04",
+            "ok": true,
+            "reason": "SKILL.md#L14 / SKILL.md#L14"
+          },
+          {
+            "id": "B05",
+            "ok": true,
+            "reason": "SKILL.md#L14 / SKILL.md#L14"
+          },
+          {
+            "id": "B06",
+            "ok": true,
+            "reason": "SKILL.md#L29 / SKILL.md#L29"
+          },
+          {
+            "id": "B07",
+            "ok": true,
+            "reason": "SKILL.md#L14 / SKILL.md#L14"
+          },
+          {
+            "id": "B08",
+            "ok": true,
+            "reason": "SKILL.md#L14 / SKILL.md#L14"
+          },
+          {
+            "id": "C01",
+            "ok": true,
+            "reason": "SKILL.md#L15 / SKILL.md#L15"
+          },
+          {
+            "id": "C02",
+            "ok": true,
+            "reason": "SKILL.md#L44 / SKILL.md#L44"
+          },
+          {
+            "id": "C03",
+            "ok": true,
+            "reason": "references/commands.md#L18 / SKILL.md#L31"
+          },
+          {
+            "id": "C04",
+            "ok": true,
+            "reason": "references/cases.md#L22 / SKILL.md#L15"
+          },
+          {
+            "id": "C05",
+            "ok": true,
+            "reason": "SKILL.md#L15 / SKILL.md#L15"
+          },
+          {
+            "id": "C06",
+            "ok": true,
+            "reason": "SKILL.md#L15 / SKILL.md#L15"
+          },
+          {
+            "id": "C07",
+            "ok": true,
+            "reason": "SKILL.md#L15 / SKILL.md#L15"
+          },
+          {
+            "id": "C08",
+            "ok": true,
+            "reason": "SKILL.md#L15 / SKILL.md#L15"
+          },
+          {
+            "id": "D01",
+            "ok": true,
+            "reason": "SKILL.md#L35 / SKILL.md#L42"
+          },
+          {
+            "id": "D02",
+            "ok": true,
+            "reason": "SKILL.md#L42 / SKILL.md#L29"
+          },
+          {
+            "id": "D03",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "D04",
+            "ok": true,
+            "reason": "SKILL.md#L22 / references/commands.md#L51"
+          },
+          {
+            "id": "D05",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "D06",
+            "ok": true,
+            "reason": "SKILL.md#L22 / SKILL.md#L22"
+          },
+          {
+            "id": "D07",
+            "ok": true,
+            "reason": "references/evaluation.md#L5 / references/evaluation.md#L5"
+          },
+          {
+            "id": "D08",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L35"
+          },
+          {
+            "id": "E01",
+            "ok": true,
+            "reason": "SKILL.md#L48 / SKILL.md#L48"
+          },
+          {
+            "id": "E02",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "E03",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "E04",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "E05",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "E06",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "E07",
+            "ok": true,
+            "reason": "references/evaluation.md#L9 / SKILL.md#L23"
+          },
+          {
+            "id": "E08",
+            "ok": true,
+            "reason": "SKILL.md#L48 / SKILL.md#L48"
+          },
+          {
+            "id": "F01",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F02",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F03",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F04",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F05",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F06",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F07",
+            "ok": true,
+            "reason": "SKILL.md#L16 / SKILL.md#L16"
+          },
+          {
+            "id": "F08",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "G01",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L18"
+          },
+          {
+            "id": "G02",
+            "ok": true,
+            "reason": "SKILL.md#L17 / SKILL.md#L17"
+          },
+          {
+            "id": "G03",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L17"
+          },
+          {
+            "id": "G04",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L18"
+          },
+          {
+            "id": "G05",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L18"
+          },
+          {
+            "id": "G06",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L18"
+          },
+          {
+            "id": "G07",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L18"
+          },
+          {
+            "id": "G08",
+            "ok": true,
+            "reason": "SKILL.md#L18 / SKILL.md#L18"
+          },
+          {
+            "id": "H01",
+            "ok": true,
+            "reason": "SKILL.md#L10 / SKILL.md#L10"
+          },
+          {
+            "id": "H02",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "H03",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "H04",
+            "ok": true,
+            "reason": "SKILL.md#L12 / SKILL.md#L12"
+          },
+          {
+            "id": "H05",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "H06",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "H07",
+            "ok": true,
+            "reason": "SKILL.md#L24 / SKILL.md#L24"
+          },
+          {
+            "id": "H08",
+            "ok": true,
+            "reason": "SKILL.md#L23 / SKILL.md#L23"
+          },
+          {
+            "id": "I01",
+            "ok": true,
+            "reason": "references/cases.md#L21 / references/cases.md#L21"
+          },
+          {
+            "id": "I02",
+            "ok": true,
+            "reason": "references/cases.md#L22 / references/cases.md#L22"
+          },
+          {
+            "id": "I03",
+            "ok": true,
+            "reason": "references/cases.md#L21 / references/cases.md#L22"
+          },
+          {
+            "id": "I04",
+            "ok": true,
+            "reason": "references/cases.md#L10 / references/cases.md#L10"
+          },
+          {
+            "id": "I05",
+            "ok": true,
+            "reason": "references/cases.md#L21 / references/cases.md#L21"
+          },
+          {
+            "id": "I06",
+            "ok": true,
+            "reason": "references/cases.md#L19 / references/cases.md#L19"
+          },
+          {
+            "id": "I07",
+            "ok": true,
+            "reason": "references/commands.md#L61 / references/commands.md#L61"
+          },
+          {
+            "id": "I08",
+            "ok": true,
+            "reason": "SKILL.md#L25 / SKILL.md#L25"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai-se-sprint",
+      "baseline": "50d5d31548acd4fbcfb671dab833afd79023ce145f948e650ea63def44e21ade",
+      "code": "a44224",
+      "bundle": "a44224e708165ea68345318e1f6e668450cfb0d3a0b1f91c3c4c60a12fc77756",
+      "blindHash": "15fc3503c4c189d5f9d0787d30d14c9f800211ac92a4da2e33a2ab9bf2dcb7dd",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    },
+    {
+      "name": "ai-se-story",
+      "baseline": "1fca99da110536412015fd0b9979eb78f53b5a4a122a66c7fc0be95ac3ef6f33",
+      "code": "e118da",
+      "bundle": "e118dac20e2480896bc92fbf82b20c69019ba8222591cd0f5b4e2c9491102a6c",
+      "blindHash": "bc205b775cb1418e0a1d6fb58071549623bc66c89bb436b8d8aa982b2d3f3ed3",
+      "package": {
+        "pass": 8,
+        "fail": 0,
+        "pending": 0
+      },
+      "review": null
+    }
+  ]
+}

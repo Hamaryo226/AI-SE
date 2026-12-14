@@ -1,0 +1,20 @@
+{
+  "revision": "4af4fe7ab413633cd0046790f279a2ee4c1e283df49f23f5ce5ccafda4f448bc",
+  "results": [
+    {
+      "test": "TC-01",
+      "observed": "000000001234",
+      "outcome": "passed"
+    },
+    {
+      "test": "TC-02",
+      "observed": "000012340000",
+      "outcome": "passed"
+    },
+    {
+      "test": "TC-03",
+      "observed": "要確認",
+      "outcome": "passed"
+    }
+  ]
+}

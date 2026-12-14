@@ -1,0 +1,180 @@
+{
+  "arms": {
+    "X": "anthropic",
+    "Y": "aise"
+  },
+  "initial": [
+    {
+      "arm": "X",
+      "trial": 3,
+      "id": "1858a5"
+    },
+    {
+      "arm": "X",
+      "trial": 2,
+      "id": "a0a44d"
+    },
+    {
+      "arm": "Y",
+      "trial": 2,
+      "id": "8c9694"
+    },
+    {
+      "arm": "Y",
+      "trial": 3,
+      "id": "76a2ad"
+    },
+    {
+      "arm": "X",
+      "trial": 1,
+      "id": "7e9307"
+    },
+    {
+      "arm": "Y",
+      "trial": 1,
+      "id": "5d1206"
+    }
+  ],
+  "revised": [
+    {
+      "arm": "Y",
+      "trial": 3,
+      "id": "f31428"
+    },
+    {
+      "arm": "X",
+      "trial": 1,
+      "id": "13726b"
+    },
+    {
+      "arm": "X",
+      "trial": 3,
+      "id": "7473dd"
+    },
+    {
+      "arm": "Y",
+      "trial": 2,
+      "id": "d3e813"
+    },
+    {
+      "arm": "Y",
+      "trial": 1,
+      "id": "72b9c9"
+    },
+    {
+      "arm": "X",
+      "trial": 2,
+      "id": "1e55c4"
+    }
+  ],
+  "use": [
+    {
+      "arm": "X",
+      "stage": "initial",
+      "trial": 1,
+      "id": "3b5f2c"
+    },
+    {
+      "arm": "X",
+      "stage": "revised",
+      "trial": 3,
+      "id": "3aa934"
+    },
+    {
+      "arm": "Y",
+      "stage": "initial",
+      "trial": 2,
+      "id": "7f9b0e"
+    },
+    {
+      "arm": "Y",
+      "stage": "initial",
+      "trial": 1,
+      "id": "1448dc"
+    },
+    {
+      "arm": "Y",
+      "stage": "revised",
+      "trial": 2,
+      "id": "453ecd"
+    },
+    {
+      "arm": "Y",
+      "stage": "revised",
+      "trial": 3,
+      "id": "15528d"
+    },
+    {
+      "arm": "N",
+      "stage": "initial",
+      "trial": 3,
+      "id": "311f42"
+    },
+    {
+      "arm": "Y",
+      "stage": "initial",
+      "trial": 3,
+      "id": "acff0a"
+    },
+    {
+      "arm": "X",
+      "stage": "revised",
+      "trial": 1,
+      "id": "e01ada"
+    },
+    {
+      "arm": "X",
+      "stage": "revised",
+      "trial": 2,
+      "id": "3bb3e8"
+    },
+    {
+      "arm": "N",
+      "stage": "revised",
+      "trial": 1,
+      "id": "090c3c"
+    },
+    {
+      "arm": "N",
+      "stage": "initial",
+      "trial": 1,
+      "id": "29ef8d"
+    },
+    {
+      "arm": "Y",
+      "stage": "revised",
+      "trial": 1,
+      "id": "5e2b8f"
+    },
+    {
+      "arm": "N",
+      "stage": "revised",
+      "trial": 3,
+      "id": "eba875"
+    },
+    {
+      "arm": "X",
+      "stage": "initial",
+      "trial": 3,
+      "id": "86be57"
+    },
+    {
+      "arm": "N",
+      "stage": "initial",
+      "trial": 2,
+      "id": "4c4f5a"
+    },
+    {
+      "arm": "N",
+      "stage": "revised",
+      "trial": 2,
+      "id": "05557d"
+    },
+    {
+      "arm": "X",
+      "stage": "initial",
+      "trial": 2,
+      "id": "3130ea"
+    }
+  ]
+}

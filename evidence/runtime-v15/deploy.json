@@ -1,0 +1,63 @@
+{
+  "release": "0.15.0",
+  "platform": "darwin",
+  "node": "v24.22.3",
+  "scope": "一時領域の実ファイルを比較。AI製品の認識、組織端末への配布と人間の受入は未確認。",
+  "rootsPerCase": {
+    "direct": 1,
+    "installer": 1,
+    "fleet": 2
+  },
+  "results": [
+    {
+      "products": [
+        "codex"
+      ],
+      "skills": 15,
+      "roles": 24,
+      "files": 49,
+      "layoutHash": "31fe21b6b200c38ef19c490ff708943ef759dcd29d2b0382f232611aaf6b5a08",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "skills": 15,
+      "roles": 24,
+      "files": 49,
+      "layoutHash": "9f9709b877857a114ba263a78b70cde5c3d788cb3ec10a496f15c63c4baf4ee7",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "skills": 15,
+      "roles": 24,
+      "files": 49,
+      "layoutHash": "a5c9224e328aa3e4a52614c61c058dfda42abb48e18ddcca23ca6e583fc3c32b",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "skills": 30,
+      "roles": 72,
+      "files": 121,
+      "layoutHash": "c0705c8bd9ffd790173e523b0770e9835c19d0914f9f4e54e717123b34006207",
+      "identicalPayload": true,
+      "reinstallChanges": 0,
+      "originalsRestored": true
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "scope": "説明文だけを提示した強制選択。実際の製品の自動発動率は未観測。",
+  "catalogHash": "aa24d2bbc3459e74641730fa3a9f3e246e68abeecbadb7e28b873235dda1cd14",
+  "positive": 18,
+  "positiveSelections": 18,
+  "negative": 18,
+  "falseSelections": 0,
+  "mismatches": [],
+  "rows": [
+    {
+      "trial": 1,
+      "id": "R1",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 1,
+      "id": "R2",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-return-check"
+    },
+    {
+      "trial": 1,
+      "id": "R3",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 1,
+      "id": "R4",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-migration"
+    },
+    {
+      "trial": 1,
+      "id": "R5",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 1,
+      "id": "R6",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-reservation-audit"
+    },
+    {
+      "trial": 1,
+      "id": "R7",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 1,
+      "id": "R8",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-incident"
+    },
+    {
+      "trial": 1,
+      "id": "R9",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 1,
+      "id": "R10",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-story"
+    },
+    {
+      "trial": 1,
+      "id": "R11",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 1,
+      "id": "R12",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-handover"
+    },
+    {
+      "trial": 2,
+      "id": "R1",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 2,
+      "id": "R2",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-return-check"
+    },
+    {
+      "trial": 2,
+      "id": "R3",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 2,
+      "id": "R4",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-migration"
+    },
+    {
+      "trial": 2,
+      "id": "R5",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 2,
+      "id": "R6",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-reservation-audit"
+    },
+    {
+      "trial": 2,
+      "id": "R7",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 2,
+      "id": "R8",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-incident"
+    },
+    {
+      "trial": 2,
+      "id": "R9",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 2,
+      "id": "R10",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-story"
+    },
+    {
+      "trial": 2,
+      "id": "R11",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 2,
+      "id": "R12",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-handover"
+    },
+    {
+      "trial": 3,
+      "id": "R1",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 3,
+      "id": "R2",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-return-check"
+    },
+    {
+      "trial": 3,
+      "id": "R3",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 3,
+      "id": "R4",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-migration"
+    },
+    {
+      "trial": 3,
+      "id": "R5",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 3,
+      "id": "R6",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-reservation-audit"
+    },
+    {
+      "trial": 3,
+      "id": "R7",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 3,
+      "id": "R8",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-incident"
+    },
+    {
+      "trial": 3,
+      "id": "R9",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 3,
+      "id": "R10",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-story"
+    },
+    {
+      "trial": 3,
+      "id": "R11",
+      "positive": true,
+      "selected": true,
+      "skill": "ai-se-skill-factory"
+    },
+    {
+      "trial": 3,
+      "id": "R12",
+      "positive": false,
+      "selected": false,
+      "skill": "ai-se-handover"
+    }
+  ],
+  "publicationApproved": false
+}

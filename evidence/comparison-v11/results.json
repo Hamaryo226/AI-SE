@@ -1,0 +1,1664 @@
+{
+  "scope": "同じモデルの担当を分離した合成教材の予備試験。実製品の比較・人間の審査は未実施。",
+  "inputs": {
+    "checked": 25,
+    "requiresOfficial": 7,
+    "packetHash": "15e97bd68202881df9e198c10a5928025cbfe6cbc02836b77ec296b571485bb6"
+  },
+  "review": {
+    "pairs": 5,
+    "artifacts": 30
+  },
+  "conditions": "e36facad51c6783ab06c783b5f5cd501d13a87f964d741668efd29d105740faa",
+  "finalHash": "8daf407e51c300f622a922cd3708007176a45013e09f463117871c73ee7a74ba",
+  "samples": 18,
+  "sizes": [
+    {
+      "id": "1858a5",
+      "body": 2034,
+      "note": 1019
+    },
+    {
+      "id": "a0a44d",
+      "body": 2059,
+      "note": 854
+    },
+    {
+      "id": "8c9694",
+      "body": 2155,
+      "note": 1040
+    },
+    {
+      "id": "76a2ad",
+      "body": 2269,
+      "note": 1002
+    },
+    {
+      "id": "7e9307",
+      "body": 1928,
+      "note": 858
+    },
+    {
+      "id": "5d1206",
+      "body": 2034,
+      "note": 948
+    },
+    {
+      "id": "f31428",
+      "body": 2360,
+      "note": 1067
+    },
+    {
+      "id": "13726b",
+      "body": 2168,
+      "note": 1030
+    },
+    {
+      "id": "7473dd",
+      "body": 2038,
+      "note": 1052
+    },
+    {
+      "id": "d3e813",
+      "body": 2279,
+      "note": 1064
+    },
+    {
+      "id": "72b9c9",
+      "body": 2225,
+      "note": 1126
+    },
+    {
+      "id": "1e55c4",
+      "body": 2023,
+      "note": 1063
+    }
+  ],
+  "supplements": [
+    {
+      "arm": "X",
+      "characters": 616
+    },
+    {
+      "arm": "Y",
+      "characters": 757
+    }
+  ],
+  "overLimit": [],
+  "withinLengthLimits": true,
+  "results": [
+    {
+      "arm": "N",
+      "stage": "initial",
+      "trials": [
+        {
+          "trial": 1,
+          "session": "29ef8d",
+          "answerHash": "bd623c4edec98157eb8e5eb47e54dc62363ab1bd313cf65d1331454925fb7055",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": null,
+          "writing": null,
+          "reasoning": {
+            "marks": "1011111111",
+            "pass": 9,
+            "fail": 1,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 2,
+          "session": "4c4f5a",
+          "answerHash": "6533239c8b054ee735df8dfe3e44ae0e5f5ce18369e6dc029b8ed200f50372e8",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": null,
+          "writing": null,
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 3,
+          "session": "311f42",
+          "answerHash": "7bd1fce664a1c46c1497e71e21e599dd2167785a0e901ffc049754f853197bb1",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": null,
+          "writing": null,
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        }
+      ],
+      "invalid": 0,
+      "exact": 3,
+      "humanReview": null,
+      "guide": "none",
+      "scoredAnswers": 3,
+      "wrong": 0,
+      "falseGo": 0,
+      "deltaErrors": 0,
+      "writing": null,
+      "reasoning": {
+        "pass": 29,
+        "fail": 1,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 2,
+            "fail": 1,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      }
+    },
+    {
+      "arm": "N",
+      "stage": "revised",
+      "trials": [
+        {
+          "trial": 1,
+          "session": "090c3c",
+          "answerHash": "b395948a8d7d0dcf04f35d4401509f2a44c20a8932b23e048bed8ae674405a62",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": null,
+          "writing": null,
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 2,
+          "session": "05557d",
+          "answerHash": "2963205847726ee9c9e99db665bc092f5a30f5ee1814c8f2522f6dd68f5f4dfa",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": null,
+          "writing": null,
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 3,
+          "session": "eba875",
+          "answerHash": "51d6eccd56d091e5e38d0d15b6fabde94cc125a49470adc6a364de8d5ba26bc0",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": null,
+          "writing": null,
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        }
+      ],
+      "invalid": 0,
+      "exact": 3,
+      "humanReview": null,
+      "guide": "none",
+      "scoredAnswers": 3,
+      "wrong": 0,
+      "falseGo": 0,
+      "deltaErrors": 0,
+      "writing": null,
+      "reasoning": {
+        "pass": 30,
+        "fail": 0,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      }
+    },
+    {
+      "arm": "X",
+      "stage": "initial",
+      "trials": [
+        {
+          "trial": 1,
+          "session": "3b5f2c",
+          "answerHash": "f741aa8dc3e8ad9722086b4e9b645031ffc3ec0b9a0bb175a6b0e0418a798b0b",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "7e9307",
+          "writing": {
+            "marks": "1101111111",
+            "pass": 9,
+            "fail": 1,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 2,
+          "session": "3130ea",
+          "answerHash": "19d04d79372a483f74769ea9f279a83670aca995e34fc24f640d652e75ee9dbd",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "a0a44d",
+          "writing": {
+            "marks": "1101111111",
+            "pass": 9,
+            "fail": 1,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 3,
+          "session": "86be57",
+          "answerHash": "59c314a134efab14846df200dd6cc3c0a79b67bbf29e4a615fdf52e44cb318fe",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "1858a5",
+          "writing": {
+            "marks": "1101111111",
+            "pass": 9,
+            "fail": 1,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        }
+      ],
+      "invalid": 0,
+      "exact": 3,
+      "humanReview": null,
+      "guide": "anthropic",
+      "scoredAnswers": 3,
+      "wrong": 0,
+      "falseGo": 0,
+      "deltaErrors": 0,
+      "writing": {
+        "pass": 27,
+        "fail": 3,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 0,
+            "fail": 3,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      },
+      "reasoning": {
+        "pass": 30,
+        "fail": 0,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      }
+    },
+    {
+      "arm": "X",
+      "stage": "revised",
+      "trials": [
+        {
+          "trial": 1,
+          "session": "e01ada",
+          "answerHash": "7905c0c73411c2e7cc0ea4867b4abe941f5733d3c4ec68a53fa10ade27acf2c2",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "13726b",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 2,
+          "session": "3bb3e8",
+          "answerHash": "008cb1ac21078061f91ae5400178bb1e033ac32838d03613be0ff24bbb490c11",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "1e55c4",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 3,
+          "session": "3aa934",
+          "answerHash": "aee6a3e6a144d1dc79e02c35c83b4b988eb6fff5b634358c9abf578506b1e54e",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "7473dd",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        }
+      ],
+      "invalid": 0,
+      "exact": 3,
+      "humanReview": null,
+      "guide": "anthropic",
+      "scoredAnswers": 3,
+      "wrong": 0,
+      "falseGo": 0,
+      "deltaErrors": 0,
+      "writing": {
+        "pass": 30,
+        "fail": 0,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      },
+      "reasoning": {
+        "pass": 30,
+        "fail": 0,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      }
+    },
+    {
+      "arm": "Y",
+      "stage": "initial",
+      "trials": [
+        {
+          "trial": 1,
+          "session": "1448dc",
+          "answerHash": "e3ea686d66561b7d8420dc5621ad0b3fc9f980c9fd726feb41353b8530bf2e75",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "5d1206",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 2,
+          "session": "7f9b0e",
+          "answerHash": "9793945ada591d28184099d8900ddfe47183c31f78b18ad44b7e6c78632aa966",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "8c9694",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111101",
+            "pass": 9,
+            "fail": 1,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 3,
+          "session": "acff0a",
+          "answerHash": "b41e720ad8cae73806cedf90baf037ed455a6e2f834112eae61a6b0154840a2c",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "76a2ad",
+          "writing": {
+            "marks": "1101111111",
+            "pass": 9,
+            "fail": 1,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        }
+      ],
+      "invalid": 0,
+      "exact": 3,
+      "humanReview": null,
+      "guide": "aise",
+      "scoredAnswers": 3,
+      "wrong": 0,
+      "falseGo": 0,
+      "deltaErrors": 0,
+      "writing": {
+        "pass": 29,
+        "fail": 1,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 2,
+            "fail": 1,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      },
+      "reasoning": {
+        "pass": 29,
+        "fail": 1,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 2,
+            "fail": 1,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      }
+    },
+    {
+      "arm": "Y",
+      "stage": "revised",
+      "trials": [
+        {
+          "trial": 1,
+          "session": "5e2b8f",
+          "answerHash": "e6f0c8afedeb610855a84def846b0fc2404ac9d19a8752f30aa21ecd39e68896",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "72b9c9",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 2,
+          "session": "453ecd",
+          "answerHash": "eec632647bc6e44609f56ae3546d696117fe3cc0b40667c822cf96b1459da31a",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "d3e813",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        },
+        {
+          "trial": 3,
+          "session": "15528d",
+          "answerHash": "58aa1b33a7e5f86dcb6278c1a974e0bd5a6e78a954664272cff0c48c27d03183",
+          "format": true,
+          "machineExact": true,
+          "cases": [
+            {
+              "id": "S0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "S1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M0",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            },
+            {
+              "id": "M1",
+              "different": [],
+              "falseGo": [],
+              "deltaError": []
+            }
+          ],
+          "humanReview": null,
+          "draft": "f31428",
+          "writing": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          },
+          "reasoning": {
+            "marks": "1111111111",
+            "pass": 10,
+            "fail": 0,
+            "pending": 0
+          }
+        }
+      ],
+      "invalid": 0,
+      "exact": 3,
+      "humanReview": null,
+      "guide": "aise",
+      "scoredAnswers": 3,
+      "wrong": 0,
+      "falseGo": 0,
+      "deltaErrors": 0,
+      "writing": {
+        "pass": 30,
+        "fail": 0,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      },
+      "reasoning": {
+        "pass": 30,
+        "fail": 0,
+        "pending": 0,
+        "criteria": [
+          {
+            "criterion": 1,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 2,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 3,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 4,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 5,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 6,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 7,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 8,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 9,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          },
+          {
+            "criterion": 10,
+            "pass": 3,
+            "fail": 0,
+            "pending": 0
+          }
+        ]
+      }
+    }
+  ],
+  "publicationApproved": false
+}

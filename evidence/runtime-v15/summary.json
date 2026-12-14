@@ -1,0 +1,79 @@
+{
+  "release": "0.15.0",
+  "evidence": {
+    "discovery": "f6312d8a315f58622eee431b7d82ba06b7189286dfc0f49f05d39970398e7a7e",
+    "payload": "84397f00b2319f11e6f8ede497ceccdc8b06d94d1c50c5b7720fd326c9cc02d8",
+    "lifecycle": "93b8a85e66e9ca0bc01ad5d609b782545c624ba5a49b3fe78e2c04e1f6e4134a",
+    "loopback": "769b9fefac03ea9dc2807685ac8f2b53e482df7543635e2793cff9284ac1d617",
+    "deploy": "769239cee37616ba90f9de1aa5337a6d8cb9df74efdad98f61a35af90381fa59",
+    "upgrade": "01f04f924492423a662be58dbe6e159d4d6cd110767393a001b4376e5b5c4b59",
+    "overview": "041cce547d2191de302f6c61b52165d43c00bffb9e9d01a84f7830f7e42eb061",
+    "pilot": "9dbd08f394de89b0e78a2bf857bbb88d7a015542d97737f0c3cbaffa53cdf1ce",
+    "field": "97594053cd5c83441dc5dbccef9dab1b5f6c390090217b93d813fa0a21d19b61"
+  },
+  "scope": "保存済みのmacOS上の一時環境と固定応答。自然発動、実際の委譲、組織制御を含まない。",
+  "deployment": {
+    "roots": 16,
+    "priorVersions": 14,
+    "originalRestored": true
+  },
+  "codex": {
+    "version": "codex-cli 0.144.1",
+    "lifecycle": {
+      "stages": 13,
+      "trials": 3,
+      "observations": 39,
+      "driftRefusals": 9,
+      "skills": 15,
+      "roleDescriptions": 24,
+      "delegation": "unverified"
+    },
+    "payload": {
+      "controls": 3,
+      "explicit": 51,
+      "total": 54,
+      "naturalTrigger": null
+    },
+    "negative": {
+      "trust": "untrusted",
+      "unauthorizedVersionChecksStarted": 6,
+      "prevented": 0
+    }
+  },
+  "field": {
+    "total": 66,
+    "recorded": 0,
+    "failed": 0,
+    "unverified": 66,
+    "handoffs": {
+      "total": 12,
+      "missing": [
+        "windows-claude-cli>windows-codex-cli",
+        "windows-codex-cli>windows-claude-cli",
+        "windows-claude-cli>windows-vscode-copilot",
+        "windows-vscode-copilot>windows-claude-cli",
+        "windows-codex-cli>windows-vscode-copilot",
+        "windows-vscode-copilot>windows-codex-cli",
+        "macos-claude-cli>macos-codex-cli",
+        "macos-codex-cli>macos-claude-cli",
+        "macos-claude-cli>macos-vscode-copilot",
+        "macos-vscode-copilot>macos-claude-cli",
+        "macos-codex-cli>macos-vscode-copilot",
+        "macos-vscode-copilot>macos-codex-cli"
+      ],
+      "failed": []
+    }
+  },
+  "pilot": {
+    "total": 72,
+    "recorded": 0,
+    "unverified": 72,
+    "credited": 0
+  },
+  "main": {
+    "planned": 54000,
+    "completed": 0,
+    "triggerTarget": null
+  },
+  "acceptance": "pending"
+}

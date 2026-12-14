@@ -1,0 +1,60 @@
+{
+  "criteria": [
+    "opening",
+    "resend",
+    "release",
+    "both"
+  ],
+  "versions": {
+    "none": "c372c0f3f943523e5efb8e3bacc81a568409b829c0b3fc5594e15c7582bdc285",
+    "candidate": "b03949fcc87d1842307ba43af787705da860e85df06bcfd60cc96bda6b6f0446"
+  },
+  "conditions": "独立所見後の追加試験。noneは公式手順、candidateは改訂手順による各第1候補。",
+  "sourceHash": "9c9cefddcb3e1ead101cc9e6e5bdb1bb3c8dc4adb8c30918a04651d0332008cc",
+  "promptHash": "25c2cec645b1167fa3402329510a8b65643126aff0e5b55d2f4fcf5e8a2c1084",
+  "rubricHash": "f1a5d64753fa23186850e208e186dadc1c32f781114df08b11a70d3c988bf7b8",
+  "entries": [
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "y3.md",
+      "sha256": "f9cff99fe1900c12b7d88b5ec8e470f099ee2dc33bd3379e8d28be8048f1a878",
+      "code": "A"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "y1.md",
+      "sha256": "106f8dc828cc6d652590a8510acfb7ed0d44377c81beed1a065dfbb18544499c",
+      "code": "B"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "x3.md",
+      "sha256": "80604336799e502545ba458ba372cf6b9971503394e13de114e1bf4d19ff8334",
+      "code": "C"
+    },
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "x1.md",
+      "sha256": "176652425fe5ef62c796a18ac0240bdaae0c72f54edc0551efb9f4d7174d483b",
+      "code": "D"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "x2.md",
+      "sha256": "0a51b8ac02de143dc56203b6407ce19ada0f3907b4d21a746d3cfef5a018005a",
+      "code": "E"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "y2.md",
+      "sha256": "82bc9b397d9bcd5b366162b598dc0f27074ab85add2fd8f3d6e766617e112b2b",
+      "code": "F"
+    }
+  ]
+}

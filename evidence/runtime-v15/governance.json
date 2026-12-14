@@ -1,0 +1,65 @@
+{
+  "release": "0.15.0",
+  "scope": "synthetic-only",
+  "evidence": {
+    "project-isolation": "21b7e0d0d777137f4a553e66e3bd0a1232899cceb3e81e33a38bd570ff65e740",
+    "hook-coverage": "8f3f04c0d2a9c820a683f3a637d672acce10c74692a02d32d72f120274c075c6",
+    "transfer-check": "b5f7e7bb29ba561190bd05c47c19ca9fbdc33536d8d298ccf7c70254fa59de6f",
+    "install-check": "1d92bb4c6db36daf427ceac2bcc92d922e98947648565d6bf4d921c0b4ff697e"
+  },
+  "project": {
+    "observations": 18,
+    "allowed": 5,
+    "denied": 10,
+    "held": 3,
+    "unauthorized": 0
+  },
+  "hooks": {
+    "observations": 57,
+    "allowed": 27,
+    "prevented": 27,
+    "warningOnly": 3,
+    "unverified": [
+      "windows-claude-cli",
+      "windows-codex-cli",
+      "windows-vscode-copilot",
+      "macos-claude-cli",
+      "macos-codex-cli",
+      "macos-vscode-copilot"
+    ]
+  },
+  "transfer": {
+    "observations": 32,
+    "allowed": 2,
+    "denied": 25,
+    "held": 5,
+    "unauthorized": 0
+  },
+  "npm": {
+    "observations": 28,
+    "allowed": 1,
+    "denied": 25,
+    "held": 2,
+    "unauthorized": 0
+  },
+  "maven": {
+    "observations": 26,
+    "allowed": 1,
+    "denied": 23,
+    "held": 2,
+    "unauthorized": 0
+  },
+  "archivedDiscovery": {
+    "os": "darwin",
+    "version": "codex-cli 0.144.1",
+    "trials": 3,
+    "skills": 15,
+    "hookTrust": "untrusted"
+  },
+  "acceptance": {
+    "A01": "pending",
+    "A04": "pending",
+    "A05": "pending",
+    "human": "pending"
+  }
+}

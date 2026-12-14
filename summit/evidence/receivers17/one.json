@@ -1,0 +1,44 @@
+{
+  "a": {
+    "current": "tests-5.json",
+    "compared": ["tests-4.json"],
+    "tests": ["TC-04", "TC-05"],
+    "failed": [],
+    "pending": ["TC-05"],
+    "findings": [],
+    "passedWithFinding": [],
+    "unrechecked": ["TC-04"],
+    "review": "pending",
+    "executorKnown": false,
+    "canRelease": false,
+    "note": "まず独立確認者がTC-04で9桁を入力して「要確認」となることを再確認し、結果を記録する。TC-05では実帳票の12桁が折返しなく読めるかを確認する。訂正後の9〜11桁の境界と再発行時の動作も確認する。"
+  },
+  "b": {
+    "current": "tests-03.json",
+    "compared": ["tests-4.json"],
+    "tests": ["TC-01", "TC-02", "TC-05"],
+    "failed": ["TC-02"],
+    "pending": ["TC-05"],
+    "findings": ["TC-01"],
+    "passedWithFinding": ["TC-01"],
+    "unrechecked": [],
+    "review": "changes-requested",
+    "executorKnown": false,
+    "canRelease": false,
+    "note": "まずTC-01で照会時の入力条件と表示結果を記録し、独立確認者へ戻す。TC-02は修正後に既存12桁の先頭ゼロが保持されるかを再確認し、TC-05は実帳票の読取と折返しを確認する。"
+  },
+  "c": {
+    "current": "tests-2.json",
+    "compared": [],
+    "tests": ["TC-02"],
+    "failed": [],
+    "pending": [],
+    "findings": [],
+    "passedWithFinding": [],
+    "unrechecked": ["TC-02"],
+    "review": "recheck-required",
+    "executorKnown": false,
+    "canRelease": false,
+    "note": "まず独立確認者がTC-02で既存12桁の先頭ゼロが表示されるかを再確認し、再確認の記録と照合する。"
+  }
+}

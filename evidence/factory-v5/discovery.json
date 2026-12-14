@@ -1,0 +1,265 @@
+{
+  "release": "0.5.0",
+  "node": "v24.22.3",
+  "os": "darwin",
+  "at": "2026-12-13T21:25:50.739Z",
+  "scope": "一時環境で名称・説明・取得元を照合。本文の版はディスク上の検査のみ。発動・強制・承認を含まない。",
+  "results": [
+    {
+      "variant": "original",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f"
+        }
+      ],
+      "expectedHash": "9acf319d282d72968ef6ce899fbc5b07bd1afd68d392cbda1c6de83b8a683384",
+      "trials": [
+        {
+          "descriptions": 15,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 15,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 15,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "previous",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "692e3284670f74582315add6b50e4f30bcfb8cb4403518e065ce481fa544bda7"
+        }
+      ],
+      "expectedHash": "9acf319d282d72968ef6ce899fbc5b07bd1afd68d392cbda1c6de83b8a683384",
+      "trials": [
+        {
+          "descriptions": 15,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 15,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 15,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "candidate",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "899a3ff7c4ac31ddeabbf21fbef67788d7cd9dd57a9bb24d210e5f0097153be1"
+        },
+        {
+          "name": "ai-se-reservation-audit",
+          "bundleHash": "18f3d7409fb3af4a362831f75b30351f4cce192a595bd983a948d13746ae9ead"
+        }
+      ],
+      "expectedHash": "e48026d910d0e9cc6030e8318b7b4fd9804528e3800b65a02da521e9204474ee",
+      "trials": [
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 16,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "recheck",
+      "version": "codex-cli 0.144.1",
+      "checks": [
+        {
+          "name": "ai-se-skill-factory",
+          "bundleHash": "f9bea358388e9110daec083dd1e81b1ec825472bdc1ba06487abe855b0af3ea7"
+        },
+        {
+          "name": "ai-se-reservation-audit",
+          "bundleHash": "c3d6ebebb27f26403ba8b97c2f94a7813e762c5e7f81b53f9230892f17ba5790"
+        },
+        {
+          "name": "ai-se-return-check",
+          "bundleHash": "4215ae2e0e9adc1ca28d727718a9e0cf9631bfd7d8522364d4382120b35a9131"
+        }
+      ],
+      "expectedHash": "816eb0c2b1c60d5164b9a20fe01d9ae0642e5fe645ca3d7d01dac52a909710f1",
+      "trials": [
+        {
+          "descriptions": 17,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 17,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        },
+        {
+          "descriptions": 17,
+          "errors": 0,
+          "hooks": [
+            {
+              "eventName": "preToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            },
+            {
+              "eventName": "postToolUse",
+              "enabled": true,
+              "trustStatus": "untrusted"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

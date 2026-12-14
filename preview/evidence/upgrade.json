@@ -1,0 +1,38 @@
+{
+  "release": "0.16.5",
+  "previous": "0.15.0",
+  "archive": "f0ab290cc4755d9d618b3af1ef8033c0650d3285f0f93985f691e418292d18f0",
+  "combinations": [
+    [
+      "codex"
+    ],
+    [
+      "claude"
+    ],
+    [
+      "codex",
+      "claude"
+    ],
+    [
+      "copilot"
+    ],
+    [
+      "codex",
+      "copilot"
+    ],
+    [
+      "claude",
+      "copilot"
+    ],
+    [
+      "codex",
+      "claude",
+      "copilot"
+    ]
+  ],
+  "reviewedSkills": 15,
+  "updateAndRollback": true,
+  "lockedFleetChanges": 0,
+  "originalFilesRestored": true,
+  "productExecution": false
+}

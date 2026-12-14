@@ -1,0 +1,481 @@
+{
+  "scope": "synthetic-model",
+  "decision": "pending",
+  "searches": [
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "",
+      "oldExact": [],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        },
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        },
+        {
+          "id": "123400001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "0000",
+      "oldExact": [],
+      "newPrefix": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        },
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newExact": [],
+      "currentPrefix": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        },
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "00001234",
+      "oldExact": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newPrefix": [
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newExact": [],
+      "currentPrefix": [
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "000000001234",
+      "oldExact": [],
+      "newPrefix": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newExact": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "currentPrefix": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "123400001234",
+      "oldExact": [],
+      "newPrefix": [
+        {
+          "id": "123400001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newExact": [
+        {
+          "id": "123400001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "currentPrefix": [
+        {
+          "id": "123400001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "77777777",
+      "oldExact": [],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": []
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "０",
+      "oldExact": [],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": []
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "0000000012345",
+      "oldExact": [],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": []
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "02",
+        "role": "reader"
+      },
+      "query": "00001234",
+      "oldExact": [],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": []
+    },
+    {
+      "actor": {
+        "tenant": "B",
+        "branch": "01",
+        "role": "reader"
+      },
+      "query": "00001234",
+      "oldExact": [
+        {
+          "id": "000000001234",
+          "fee": 5000,
+          "renew": false
+        }
+      ],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": []
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "clerk"
+      },
+      "query": "00001234",
+      "oldExact": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": true
+        }
+      ],
+      "newPrefix": [
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": true
+        }
+      ],
+      "newExact": [],
+      "currentPrefix": [
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": true
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "approver"
+      },
+      "query": "00001234",
+      "oldExact": [
+        {
+          "id": "000000001234",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newPrefix": [
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        }
+      ],
+      "newExact": [],
+      "currentPrefix": [
+        {
+          "id": "000012340000",
+          "fee": 1005,
+          "renew": false
+        }
+      ]
+    },
+    {
+      "actor": {
+        "tenant": "A",
+        "branch": "01",
+        "role": "unknown"
+      },
+      "query": "00001234",
+      "oldExact": [],
+      "newPrefix": [],
+      "newExact": [],
+      "currentPrefix": []
+    }
+  ],
+  "day": "2026-12-13",
+  "requestId": "X1",
+  "receipts": [
+    {
+      "id": "wrong-route",
+      "sender": "source-A",
+      "tenant": "B",
+      "lines": [
+        "000012340000001005",
+        "000000010000008499"
+      ],
+      "state": "ROUTE_MISMATCH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "wrong-sender",
+      "sender": "source-B",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005",
+        "000000010000008499"
+      ],
+      "state": "ROUTE_MISMATCH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "unknown-sender",
+      "sender": "unknown",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005",
+        "000000010000008499"
+      ],
+      "state": "ROUTE_MISMATCH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "wrong-body",
+      "sender": "source-B",
+      "tenant": "B",
+      "lines": [
+        "000012340000001005",
+        "000000010000008499"
+      ],
+      "state": "ID_MAP_REQUIRED",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "same-number-mixed",
+      "sender": "source-B",
+      "tenant": "B",
+      "lines": [
+        "000012340000001005",
+        "999999990000001100"
+      ],
+      "state": "TOTAL_MISMATCH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "missing-row",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005"
+      ],
+      "state": "COUNT_MISMATCH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "bad-last-row",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005",
+        "00000010000008499"
+      ],
+      "state": "BAD_FIXED_WIDTH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "unmapped",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005",
+        "777777770000008499"
+      ],
+      "state": "ID_MAP_REQUIRED",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "balanced-change",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001006",
+        "000000010000008498"
+      ],
+      "state": "DETAIL_MISMATCH",
+      "added": 0,
+      "ledgerCount": 0,
+      "ledgerYen": 0
+    },
+    {
+      "id": "corrected",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005",
+        "000000010000008499"
+      ],
+      "state": "RECEIVED",
+      "added": 2,
+      "ledgerCount": 2,
+      "ledgerYen": 9504
+    },
+    {
+      "id": "replay",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001005",
+        "000000010000008499"
+      ],
+      "state": "REPLAY",
+      "added": 0,
+      "ledgerCount": 2,
+      "ledgerYen": 9504
+    },
+    {
+      "id": "changed-replay",
+      "sender": "source-A",
+      "tenant": "A",
+      "lines": [
+        "000012340000001006",
+        "000000010000008499"
+      ],
+      "state": "TOTAL_MISMATCH",
+      "added": 0,
+      "ledgerCount": 2,
+      "ledgerYen": 9504
+    },
+    {
+      "id": "other-tenant",
+      "sender": "source-B",
+      "tenant": "B",
+      "lines": [
+        "000012340000005000",
+        "999999990000001100"
+      ],
+      "state": "RECEIVED",
+      "added": 2,
+      "ledgerCount": 4,
+      "ledgerYen": 15604
+    },
+    {
+      "id": "other-replay",
+      "sender": "source-B",
+      "tenant": "B",
+      "lines": [
+        "000012340000005000",
+        "999999990000001100"
+      ],
+      "state": "REPLAY",
+      "added": 0,
+      "ledgerCount": 4,
+      "ledgerYen": 15604
+    }
+  ]
+}

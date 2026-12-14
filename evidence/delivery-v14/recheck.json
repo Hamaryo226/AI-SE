@@ -1,0 +1,49 @@
+{
+  "release": "0.14.0",
+  "scope": "review-copy",
+  "platform": "darwin",
+  "converter": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "layout": "9cf64e5e5c7885bb72011227e5b18a4dd873941d8924dcd33d67c2054d23c8ae",
+  "pages": {
+    "impact": [
+      {
+        "page": 1,
+        "textCells": 59,
+        "words": 63,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "3232fdc269b1a256e0de4ee13add66eeaf459be1f60bf860849a50f7b4595264"
+      }
+    ],
+    "results": [
+      {
+        "page": 1,
+        "textCells": 51,
+        "words": 86,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "d339e86b7e3ec6a4c9601205356e10fbd2904ba88eb01ad0f5b93ed0747773d5"
+      },
+      {
+        "page": 2,
+        "textCells": 51,
+        "words": 86,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "6af8e681a62c2732c5f166a1fdd29f63cf2928c4eddea43b2932e84fc3cf7fad"
+      }
+    ]
+  },
+  "gapPoints": {
+    "before": 3.214648000000011,
+    "after": 69.80964800000004
+  },
+  "adopted": false,
+  "humanAcceptance": "pending"
+}

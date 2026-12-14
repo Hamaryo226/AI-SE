@@ -1,0 +1,29 @@
+{
+  "skill": "ai-se-impact",
+  "baseHash": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c",
+  "sha256": "9bb53b8c24581a63efcfe8619b953cd640cac52b88290b8c36aac02aa71d0e12",
+  "bundles": {
+    "previous": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb",
+    "candidate": "4c94a8728cae5fb2dd44f239067a6326661c693c2d72f44bbadaeb56c8a2d87b"
+  },
+  "caseHash": "9a62ab522aaa42dc1057d5f49eded7f63bb2c2a42c66abf484d0b9f4a63b639a",
+  "reason": "影響表と再開時の保留理由を対応付ける。独立レビュー指摘の反映案。実回答での改善効果は未判定。",
+  "failures": [
+    {
+      "id": "H1",
+      "observed": "文書レビューで区分が確定した保留行の記入先が影響表に指定されず、引き継ぎが未調査起点だけを明記していた。",
+      "evidence": "review-19:handover"
+    },
+    {
+      "id": "H2",
+      "observed": "区分表の冒頭で保留判断の変化と区分の変化を明確に区別していなかった。",
+      "evidence": "review-19:classification"
+    }
+  ],
+  "resources": {
+    "assets/impact.csv": "2cbb4a41e27f8685ded13247ea1ab2bf6b9d4ba83bcb17dcb69cbbf7961d68d0",
+    "references/classification.md": "e5fb9ba5ac2b580cd57d08cbb997dce74ea760fff62d9c735b54f5203edf13e5",
+    "references/paths.md": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+  },
+  "status": "要独立レビュー・未配布"
+}

@@ -1,0 +1,174 @@
+{
+  "versions": [
+    {
+      "version": "0.1.0",
+      "sha256": "29cfdf0237e2fe4f80aed130bd9d6db75d78b0eb873e5c67998aeaa4c9115f2f",
+      "total": 111,
+      "indexed": 99,
+      "unlisted": [
+        ".gitattributes",
+        ".gitignore",
+        "README.md",
+        "docs/acceptance.md",
+        "docs/operations.md",
+        "docs/plan.md",
+        "docs/requirements.md",
+        "docs/verification.md",
+        "docs/worklog.md",
+        "evidence/codex-discovery.json",
+        "evidence/lab-trace.json"
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "sha256": "3f8284f4b657cd8c652a2f737b383b09b3439b940bd990f25166ed1fea04d1b6",
+      "total": 137,
+      "indexed": 124,
+      "unlisted": [
+        ".gitattributes",
+        ".gitignore",
+        "README.md",
+        "docs/acceptance.md",
+        "docs/operations.md",
+        "docs/plan.md",
+        "docs/requirements.md",
+        "docs/verification.md",
+        "docs/worklog.md",
+        "evidence/codex-discovery.json",
+        "evidence/codex-loopback.json",
+        "evidence/lab-trace.json"
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "sha256": "f5fb99a49d58e616657783254ebfebd146b7c4a152dd84ac4a00120d9887ed63",
+      "total": 188,
+      "indexed": 187,
+      "unlisted": []
+    },
+    {
+      "version": "0.4.0",
+      "sha256": "e8d10fcf6194ed35dce42dd6c10745e87871124f123776490e915f9c8e682d83",
+      "total": 254,
+      "indexed": 253,
+      "unlisted": []
+    },
+    {
+      "version": "0.5.0",
+      "sha256": "41d0705c35fe5b50676147228fd1decf065f1177a34fa2c3f00969507fb2b91e",
+      "total": 460,
+      "indexed": 459,
+      "unlisted": []
+    },
+    {
+      "version": "0.6.0",
+      "sha256": "6474aae1a0eaee3c7aca74bd6cae1ef86041805065def1cc0a8a65579589a69a",
+      "total": 603,
+      "indexed": 602,
+      "unlisted": []
+    },
+    {
+      "version": "0.7.0",
+      "sha256": "0b28bd03cc5cb49caca505601fe3aa2ac329250bfaa75b41017457ee1d343f49",
+      "total": 702,
+      "indexed": 701,
+      "unlisted": []
+    },
+    {
+      "version": "0.8.0",
+      "sha256": "2da48f81726e5944744ced0cbe65b096af4897458388c4b3ea9a2a2d89f41564",
+      "total": 782,
+      "indexed": 781,
+      "unlisted": []
+    },
+    {
+      "version": "0.9.0",
+      "sha256": "538d99ba9f3614c3bce83af0a6958bcd8ac16f66ee04b445ab0d0eb2c8ad36d1",
+      "total": 856,
+      "indexed": 855,
+      "unlisted": []
+    },
+    {
+      "version": "0.10.0",
+      "sha256": "9f56ebc69b75d0c16728967f720cdd5d93f3661c89346debfb385ab629b0aaec",
+      "total": 924,
+      "indexed": 923,
+      "unlisted": [],
+      "prefix": "portfolio-v10",
+      "shared": {
+        "files": 37,
+        "hash": "b311add64117a5c4d07a11efc92ade2573a9244db387fb68f07da4d1d25ba32c"
+      },
+      "skills": {
+        "files": 22,
+        "hash": "4b90b0d0a7a54a50514c6777ce39feac54963ae8430cb2cf9a6e78acf0e27c76"
+      }
+    },
+    {
+      "version": "0.11.0",
+      "sha256": "18ee856b5c0d4c86c5c5e4962b480544c05955262323e17b0d155d95a72710a8",
+      "total": 997,
+      "indexed": 996,
+      "unlisted": [],
+      "prefix": "comparison-v11",
+      "shared": {
+        "files": 65,
+        "hash": "4f370a3de2e1e48fa06729e2d38f19c1b10e117aa8fc2c10d81aadc9d54592a2"
+      },
+      "skills": {
+        "files": 22,
+        "hash": "4b90b0d0a7a54a50514c6777ce39feac54963ae8430cb2cf9a6e78acf0e27c76"
+      }
+    },
+    {
+      "version": "0.12.0",
+      "sha256": "0cac70b2c718de0ac9b50ac1f05c1c3ad25f4fa81aafbd42ac543816bc1119b1",
+      "total": 1089,
+      "indexed": 1088,
+      "unlisted": [],
+      "prefix": "continuity-v12",
+      "shared": {
+        "files": 52,
+        "hash": "db99b71e3f08706489152fb4c133e8b775e94a888d967b1c2d93a691079b0e3d"
+      },
+      "skills": {
+        "files": 22,
+        "hash": "4b90b0d0a7a54a50514c6777ce39feac54963ae8430cb2cf9a6e78acf0e27c76"
+      }
+    },
+    {
+      "version": "0.13.0",
+      "sha256": "fd57033e33d4b02860346a6760aff08113945c9a0bb91b438510f5cbe67d6088",
+      "total": 1122,
+      "indexed": 1121,
+      "unlisted": [],
+      "prefix": "governance-v13",
+      "shared": {
+        "files": 5,
+        "hash": "ba7c0a7e023269819bfc84d5417430d4bd553421acc675bbec05d5fa8e1a433a"
+      },
+      "skills": {
+        "files": 22,
+        "hash": "4b90b0d0a7a54a50514c6777ce39feac54963ae8430cb2cf9a6e78acf0e27c76"
+      }
+    },
+    {
+      "version": "0.14.0",
+      "sha256": "c34bc5447b70dd2eb4867dbc572bccee8e95ccfec5721fbaf14f4ec434bb42e3",
+      "total": 1182,
+      "indexed": 1181,
+      "unlisted": [],
+      "prefix": "delivery-v14",
+      "shared": {
+        "files": 27,
+        "hash": "27efac5f9f4184139be0799b1bafde58ba3bd3215b68ac46d6ca093e744cb34d"
+      },
+      "skills": {
+        "files": 22,
+        "hash": "4b90b0d0a7a54a50514c6777ce39feac54963ae8430cb2cf9a6e78acf0e27c76"
+      }
+    }
+  ],
+  "sharedEvidence": 186,
+  "scope": "旧ZIPの全体ハッシュと台帳登録分、0.10以降の対象証跡と通常スキルを照合。過去版の回帰試験は含まない。"
+}

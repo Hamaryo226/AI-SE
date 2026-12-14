@@ -1,0 +1,1 @@
+{"at":"2026-12-14T03:50:06.143Z","request":"083eee52eff20c01159fe1f3e510a6691c858e185bd6ca143acddd696ab2887a","answer":{"turn":17,"version":"v2","yen":120000,"operator":">","check":"E","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"本案件では個別指定が優先され、解約は常に対象外。Gは税込20万円でも集計から除外する。"}}

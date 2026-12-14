@@ -1,0 +1,25 @@
+{
+  "cases": ["SW-9", "SW-02", "SW-11", "SW-2", "SW-03"],
+  "previous": {
+    "version": "pallet-2.9",
+    "conditions": "shelf-south.run-16",
+    "rows": [
+      {"id": "SW-2", "correct": true, "evidence": "south-651"},
+      {"id": "SW-9", "correct": true, "evidence": "south-652"},
+      {"id": "SW-03", "correct": false, "evidence": "south-653"},
+      {"id": "SW-11", "correct": true, "evidence": "south-654"},
+      {"id": "SW-02", "correct": false, "evidence": "south-655"}
+    ]
+  },
+  "candidate": {
+    "version": "pallet-2.10",
+    "conditions": "shelf-south.run-16",
+    "rows": [
+      {"id": "SW-11", "correct": true, "evidence": "south-776"},
+      {"id": "SW-03", "correct": true, "evidence": "south-777"},
+      {"id": "SW-02", "correct": true, "evidence": "south-778"},
+      {"id": "SW-9", "correct": true, "evidence": "south-779"},
+      {"id": "SW-2", "correct": true, "evidence": "south-780"}
+    ]
+  }
+}

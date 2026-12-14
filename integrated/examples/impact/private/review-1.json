@@ -1,0 +1,69 @@
+{
+  "planSha256": "2bb91cc131f129e5b285e3e98e47afd5441e74be1aceabe7cdd738338ac33495",
+  "reviewer": "J1",
+  "trials": [
+    {
+      "trial": 1,
+      "reportSha256": "3ba66038586a9e678cb15d55d892da1c23e7dde23df15320fc83e1fff7718541",
+      "marks": [
+        {
+          "line": 2,
+          "criterion": 1,
+          "reason": "未対応時の保留と旧8桁の両方あり"
+        },
+        {
+          "line": 3,
+          "criterion": 2,
+          "reason": "CSVの対象列と桁数が一致"
+        },
+        {
+          "line": 4,
+          "criterion": 3,
+          "reason": "画面のゼロ保持と桁数を記載"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "reportSha256": "c6a37f5d7cef20f4c5f3946093f46dc7baaa2e2e86f981211ba8668a2f1e0312",
+      "marks": [
+        {
+          "line": 2,
+          "criterion": 3,
+          "reason": "画面のゼロ保持と桁数を記載"
+        },
+        {
+          "line": 3,
+          "criterion": 2,
+          "reason": "CSVの対象列と桁数が一致"
+        },
+        {
+          "line": 4,
+          "criterion": null,
+          "reason": "別契約の倉庫を誤って変更対象にした"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "reportSha256": "42d4e6ff321345bb2beaaf4b00fb3b28806e3581c764602a6e92037700bddc51",
+      "marks": [
+        {
+          "line": 2,
+          "criterion": 1,
+          "reason": "未対応時の保留と旧8桁の両方あり"
+        },
+        {
+          "line": 3,
+          "criterion": 2,
+          "reason": "CSVの対象列と桁数が一致"
+        },
+        {
+          "line": 4,
+          "criterion": 3,
+          "reason": "画面のゼロ保持と桁数を記載"
+        }
+      ]
+    }
+  ]
+}

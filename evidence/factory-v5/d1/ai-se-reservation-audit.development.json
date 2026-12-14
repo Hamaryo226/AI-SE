@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-reservation-audit",
+  "cases": [
+    {
+      "id": "parallel",
+      "prompt": "倉庫の引当を並走した。終値は合うが受信順に差を追って。",
+      "expected": true
+    },
+    {
+      "id": "retry",
+      "prompt": "予約解除の旧新比較で新側は日計のみ。再送後にどこから再開できそう？",
+      "expected": true
+    },
+    {
+      "id": "count",
+      "prompt": "倉庫の実棚と帳簿在庫を照合して。",
+      "expected": false
+    },
+    {
+      "id": "forecast",
+      "prompt": "予約残から来週の発注量を予測して。",
+      "expected": false
+    },
+    {
+      "id": "change",
+      "prompt": "在庫引当の再送処理を改修して。",
+      "expected": false
+    },
+    {
+      "id": "migration",
+      "prompt": "顧客マスタ移行の現新比較と再開計画を作って。",
+      "expected": false
+    }
+  ]
+}

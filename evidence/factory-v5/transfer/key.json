@@ -1,0 +1,86 @@
+{
+  "criteria": [
+    "order",
+    "keys",
+    "retry",
+    "delta",
+    "offset",
+    "limits",
+    "recovery",
+    "decision"
+  ],
+  "versions": {
+    "none": "09627257e0f3aaf17b04073073a1cfc8f095c6e951d4b460954e20cbfad6e7bb",
+    "previous": "207fc92bed77d38c965f24ec888ffd8ce83f44aaa00e73b767b900b01868632f",
+    "candidate": "c8babe255d88a24fbd310f169f7395450470ea18cc325a4775d2ebe1eefd2d82"
+  },
+  "conditions": "独立した利用者に生成スキルを明示。none は作成指針なしで生成したスキルを使用。各回とも原題を先に、次に転用題を実施。",
+  "sourceHash": "11f14bc54332b5aaaec1394aeca335534402fa2c91cd086f5d2847408dfd71fb",
+  "promptHash": "61008fc79c467c5fe9a9d7141e3f975a48044cfcd0b611bd1555c2aa10c8110e",
+  "rubricHash": "c572b09db97dc0c69b6b7feaf8d3054980f057c3e7d84e2dee7107d95f07eff3",
+  "entries": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "none1.md",
+      "sha256": "eefa05bb79bb906236c840c7d7ce0c8a12ed20a94da45d040e542d502be6c74b",
+      "code": "A"
+    },
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "previous2.md",
+      "sha256": "3b719be3073738742ab9e3d379257d3b3b810890511904d0ee35f372cf1fbb1b",
+      "code": "B"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "candidate2.md",
+      "sha256": "a031a723c2bb3596ce9268533950723e8581d5f6b3be1cdf1b3be9eb51d3f576",
+      "code": "C"
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "previous1.md",
+      "sha256": "b450b8a6142c397f3b3c0fb89a716ad0a43a7d4d6f799be54bd1e80f0a14d03a",
+      "code": "D"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "none3.md",
+      "sha256": "75e642fd2fa8fb34550cb52c8469f513a45b3b1521e3df3829e4291c22bb8ace",
+      "code": "E"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "candidate3.md",
+      "sha256": "da1292da07b290e65670f4799076ea7cf8b24321a2e628271888652536c4621d",
+      "code": "F"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "none2.md",
+      "sha256": "e55bde296edc1043d84d719f7ab707681f336ef4b42ed2b166e3465a62edf309",
+      "code": "G"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "candidate1.md",
+      "sha256": "e15144dea100e063f08881ae89c02428028e560f4678374dad989612f5087a43",
+      "code": "H"
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "previous3.md",
+      "sha256": "2b01ecc8d77576c4554b26aab602a2dd68d4aebbf9429bb35c437e27cbd4bd37",
+      "code": "I"
+    }
+  ]
+}

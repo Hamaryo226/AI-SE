@@ -1,0 +1,39 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204",
+  "sha256": "d80c7bc1757216e4d7dab128403b3169a605746968e206486a3777d37844e028",
+  "bundles": {
+    "previous": "af8f53c0a1fcf43dce92cb04d54044ca08cd4db5dbdbc650519c272435f14ceb",
+    "candidate": "3923ecefee99c0f7ed7aada2392066df3550070e39d13da8275e3775b312499c"
+  },
+  "caseHash": "9b44f7d185f9f5e200c234eee1cd7713476fc7032b7d9805abb9d6636437ea2e",
+  "reason": "各条件で元の行からやり直し、失効・確定した行を外して残りを判定し、完成した各区分から元の判定理由も検算する。0.16.39までの変更も統合版から再現する。",
+  "failures": [
+    {
+      "id": "DC1",
+      "observed": "初回Bの対照A-Pは、全行を逆順にしても同一機番の先頭と末尾が同じ最大版であり、誤って末尾だけを採用しても正答と一致した。旧版を末尾に置くと差が現れた。",
+      "evidence": "dials:records:B:memo:A-P,review:counter"
+    },
+    {
+      "id": "DC4",
+      "observed": "第1稿Eの対照D3で、誤規則により変わる集計を不変と扱った。誤った採用行は識別できたが、総枚数、金額、別契約の機番別判定にも差が出た。",
+      "evidence": "dials:records:E:memo:D3,review:impact"
+    },
+    {
+      "id": "EX1",
+      "observed": "機器交換受付の第2稿試行3で、希望日が01のR16より02のR15が早いと説明し、条件Cで採用行と対象外を取り違え、残る3条件でも順序が崩れた。候補数は全て一致。",
+      "evidence": "retake:records:3:answer,retake:inputs:exam"
+    },
+    {
+      "id": "EX2",
+      "observed": "0.16.39試行2の条件Bで、受信優先によりR06が有効と説明しながら、失効したR05を保留に残した。対象外への移動が漏れても全行の網羅・一意性と採用件数は正しかった。",
+      "evidence": "retake:next:records:2:answer,retake:results:after:originalDeltas"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4",
+    "references/commands.md": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630",
+    "references/evaluation.md": "831ef0cddd1ea6e1d19cff8e180c49cdc418029e330e591b5e3ee278424766b3"
+  },
+  "status": "要独立レビュー・未配布"
+}

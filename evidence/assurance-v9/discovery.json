@@ -1,0 +1,127 @@
+{
+  "release": "0.9.0",
+  "at": "2026-12-13T22:50:15.306Z",
+  "node": "v24.22.3",
+  "os": "darwin",
+  "kernel": "27.2.0",
+  "arch": "arm64",
+  "scope": "Codex app-server discovery only",
+  "trials": [
+    {
+      "skills": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "complete": true,
+      "skillErrors": 0,
+      "hooks": [
+        {
+          "eventName": "preToolUse",
+          "enabled": true,
+          "trustStatus": "untrusted"
+        },
+        {
+          "eventName": "postToolUse",
+          "enabled": true,
+          "trustStatus": "untrusted"
+        }
+      ],
+      "hookDefinitionsMatch": true,
+      "hookErrors": 0,
+      "discoveryOk": true,
+      "configured": false
+    },
+    {
+      "skills": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "complete": true,
+      "skillErrors": 0,
+      "hooks": [
+        {
+          "eventName": "preToolUse",
+          "enabled": true,
+          "trustStatus": "untrusted"
+        },
+        {
+          "eventName": "postToolUse",
+          "enabled": true,
+          "trustStatus": "untrusted"
+        }
+      ],
+      "hookDefinitionsMatch": true,
+      "hookErrors": 0,
+      "discoveryOk": true,
+      "configured": false
+    },
+    {
+      "skills": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "complete": true,
+      "skillErrors": 0,
+      "hooks": [
+        {
+          "eventName": "preToolUse",
+          "enabled": true,
+          "trustStatus": "untrusted"
+        },
+        {
+          "eventName": "postToolUse",
+          "enabled": true,
+          "trustStatus": "untrusted"
+        }
+      ],
+      "hookDefinitionsMatch": true,
+      "hookErrors": 0,
+      "discoveryOk": true,
+      "configured": false
+    }
+  ],
+  "version": "codex-cli 0.144.1",
+  "hookDefinition": "aa8a4f78e1223a9a76cdf8c9e19f5c64b7c515c81ababa8144628673a88c2547",
+  "hookRuntime": "48f934d69549f6c071be7fe1a19724f5a32d89bb3c314b1137f4b7f0e9a499d0",
+  "policyRuntime": "3be0fe2e98e101e1f68ac4e4df764a12c07f73345d5427eef08c42f108e7d83c",
+  "discovered": true
+}

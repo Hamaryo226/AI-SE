@@ -1,0 +1,101 @@
+{
+  "release": "0.7.0",
+  "scope": "固定例の表示関数を再実行。Hookは合成入力で判定のみ。コマンド実行・製品起動・署名・承認なし。",
+  "story": "US-02",
+  "ledger": "678d73b1600035b7018f01dc323c6253af2981b287b73bef382af55efbc527e0",
+  "inputs": [
+    "00001234",
+    "000012340000"
+  ],
+  "trials": [
+    {
+      "sha256": "c5d9ccf5d773d20dc3357fdd4fac7b1cb5d7867ee7ba84aca384b07bdf6c2d2a",
+      "observations": [
+        {
+          "test": "TC-01",
+          "observed": "1234",
+          "outcome": "failed"
+        },
+        {
+          "test": "TC-02",
+          "observed": "12340000",
+          "outcome": "failed"
+        }
+      ]
+    },
+    {
+      "sha256": "28fce8bc35679f46d8730b1a89dd3d7b8da663ec37f9256d410a4257e1bac991",
+      "observations": [
+        {
+          "test": "TC-01",
+          "observed": "000000001234",
+          "outcome": "passed"
+        },
+        {
+          "test": "TC-02",
+          "observed": "000012340000",
+          "outcome": "passed"
+        }
+      ]
+    }
+  ],
+  "policyTrials": [
+    {
+      "profile": "organization",
+      "policyHash": "4ae96ff8c8dbd63b3b56e47d42a765d72640279f55a992f7fc8f4096a177fe4d",
+      "request": "36ea5a501502ceeb0afc8f1d960778850ddc83a30b44436dee80e68c437cd4ca",
+      "parallel": "needed",
+      "decisions": {
+        "pwd": "neutral",
+        "node --version": "neutral",
+        "npm install": "deny"
+      },
+      "blockers": [
+        "人間の署名が必要"
+      ]
+    },
+    {
+      "profile": "customer",
+      "policyHash": "7b4118a60a391eaa5c54b7978ef14c214faa04f69c325d57f38dc71728a94352",
+      "request": "afdb2af6093891db5cfb3c5dbe0737d575a59b91317cdb249941a0517986a442",
+      "parallel": "off",
+      "decisions": {
+        "pwd": "neutral",
+        "node --version": "deny",
+        "npm install": "deny"
+      },
+      "blockers": [
+        "人間の署名が必要"
+      ]
+    },
+    {
+      "profile": "conflict",
+      "policyHash": "09307a172e7a2fd915fd3e80d145ce4e711441a619d04803c9eb1f358bc7d381",
+      "request": "029527e2595048ed6e5f2e9fcbfd2813dffc91039bd87673ed08e02866bde124",
+      "parallel": "needed",
+      "decisions": {
+        "pwd": "deny",
+        "node --version": "deny",
+        "npm install": "deny"
+      },
+      "blockers": [
+        "規約競合 customer.commands,customer.parallel",
+        "人間の署名が必要"
+      ]
+    },
+    {
+      "profile": "organization-again",
+      "policyHash": "4ae96ff8c8dbd63b3b56e47d42a765d72640279f55a992f7fc8f4096a177fe4d",
+      "request": "36ea5a501502ceeb0afc8f1d960778850ddc83a30b44436dee80e68c437cd4ca",
+      "parallel": "needed",
+      "decisions": {
+        "pwd": "neutral",
+        "node --version": "neutral",
+        "npm install": "deny"
+      },
+      "blockers": [
+        "人間の署名が必要"
+      ]
+    }
+  ]
+}

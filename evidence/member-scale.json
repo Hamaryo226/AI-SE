@@ -1,0 +1,127 @@
+{
+  "scope": "合成データによる法人別完全一致の検証候補。旧新アプリ・DB・実通信・人間の承認を含まない。",
+  "accepted": false,
+  "tenantCount": 10,
+  "source": 100000,
+  "ready": 100000,
+  "held": 10,
+  "batches": [
+    {
+      "tenants": [
+        "A",
+        "B"
+      ],
+      "count": 20000,
+      "feeYen": {
+        "A": 10060042984,
+        "B": 10099984994
+      },
+      "resumeOffsets": [
+        9999,
+        10001
+      ],
+      "inputHash": "08b8ca1620a7e1117b89a0f117f25f6b017a486477f2e64818edbf2b29092f9b",
+      "outputHash": "560d843642b9d460fe9e5442b15bbb70b3cfd312cda643db350207850be339d7",
+      "restoredHash": "08b8ca1620a7e1117b89a0f117f25f6b017a486477f2e64818edbf2b29092f9b",
+      "ready": 20000,
+      "held": 2,
+      "queueHash": "5e3379ddb6b4111868c39ffa3f436963d44346032145417775daf64d575a5e0b"
+    },
+    {
+      "tenants": [
+        "C",
+        "D"
+      ],
+      "count": 20000,
+      "feeYen": {
+        "C": 10139927004,
+        "D": 10179869014
+      },
+      "resumeOffsets": [
+        9999,
+        10001
+      ],
+      "inputHash": "f443223c92006b0bdf8fd5e489f4ba26c157ed0f53eb1db56a06752da6ea6f80",
+      "outputHash": "987ad19d77efe6f41a681873f20e4b9b3bc68e14490660865645140b0707ae03",
+      "restoredHash": "f443223c92006b0bdf8fd5e489f4ba26c157ed0f53eb1db56a06752da6ea6f80",
+      "ready": 20000,
+      "held": 2,
+      "queueHash": "43cbf39a37f7d24e47388c6cd204dee580f1a99a64ccf3099338f5b7bff8f01e"
+    },
+    {
+      "tenants": [
+        "E",
+        "F"
+      ],
+      "count": 20000,
+      "feeYen": {
+        "E": 10219811024,
+        "F": 10259753034
+      },
+      "resumeOffsets": [
+        9999,
+        10001
+      ],
+      "inputHash": "f7066156d640d29b9d4c62cd37075bac02534df687f5197d6127b3465ea43169",
+      "outputHash": "7f9b960d3d0a297c67dce9088718bfc1d1ae332cb14e92a8329835e5b88198a4",
+      "restoredHash": "f7066156d640d29b9d4c62cd37075bac02534df687f5197d6127b3465ea43169",
+      "ready": 20000,
+      "held": 2,
+      "queueHash": "246768783fc8e6cd45805e0d1844954d27928cf4230693b0f1ceaf1afe04b0b2"
+    },
+    {
+      "tenants": [
+        "G",
+        "H"
+      ],
+      "count": 20000,
+      "feeYen": {
+        "G": 10299695044,
+        "H": 10339637054
+      },
+      "resumeOffsets": [
+        9999,
+        10001
+      ],
+      "inputHash": "54d97dee5ef692940705c7babdc16ac2be0c00216db1a4363f9369bf7b87aa2f",
+      "outputHash": "fcdc1d058196765165f8c398f0729a1a19a23cf2154cf15f5a68f9763e153fb5",
+      "restoredHash": "54d97dee5ef692940705c7babdc16ac2be0c00216db1a4363f9369bf7b87aa2f",
+      "ready": 20000,
+      "held": 2,
+      "queueHash": "5bddca0bd6f40745fe5ff4510c8afe527e97b063f4943f59b9f95d929c06d59e"
+    },
+    {
+      "tenants": [
+        "I",
+        "J"
+      ],
+      "count": 20000,
+      "feeYen": {
+        "I": 10379579064,
+        "J": 10419521074
+      },
+      "resumeOffsets": [
+        9999,
+        10001
+      ],
+      "inputHash": "899e9ec9a5061f0753cc0994e986f2f1e9eefe1e31dde1264505eaa8a4908fe9",
+      "outputHash": "9bb2846ad869d0317099356a2b8fae8263ed774a5177c9d8271c781d8c58f7f6",
+      "restoredHash": "899e9ec9a5061f0753cc0994e986f2f1e9eefe1e31dde1264505eaa8a4908fe9",
+      "ready": 20000,
+      "held": 2,
+      "queueHash": "39f01ef85ad89f4cfe66fb3c475baf5dc5b94454d57c85f5802d371d8793f267"
+    }
+  ],
+  "stopped": {
+    "duplicateSource": "DUPLICATE_MEMBER",
+    "partialRead": "NOT_READY",
+    "falseCompletion": "BAD_COMPLETION",
+    "sourceDriftAfterCursor": "SOURCE_CHANGED",
+    "missingMapAtResume": "BAD_CHECKPOINT",
+    "swappedMap": "TARGET_CHANGED",
+    "balancedFeeChange": "TARGET_CHANGED",
+    "duplicateAfterSwitch": "DUPLICATE_MEMBER",
+    "missingFinalRow": "TARGET_CHANGED",
+    "backupDrift": "BACKUP_CHANGED"
+  }
+}

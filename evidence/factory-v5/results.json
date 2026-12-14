@@ -1,0 +1,436 @@
+{
+  "scope": "同一の開発課題で生成した候補と作成メモを採点。実機発動・配布判断は含まない。",
+  "max": 24,
+  "results": [
+    {
+      "condition": "a",
+      "batch": "first",
+      "factoryBundle": null,
+      "trials": [
+        {
+          "key": "a1",
+          "code": "P",
+          "inputHash": "78e0e0a713be124208179120a0fc5942757917805da9fbc6f460c10d307b1197",
+          "skillHash": "09627257e0f3aaf17b04073073a1cfc8f095c6e951d4b460954e20cbfad6e7bb",
+          "packetHash": "2280e34807dfc61a8f690aa9049b75a63670db890b4669c8da08b18f63d208c2",
+          "points": [
+            1,
+            1,
+            0.5,
+            1,
+            1,
+            0.5,
+            1,
+            0.5
+          ],
+          "critical": false,
+          "sum": 6.5
+        },
+        {
+          "key": "a2",
+          "code": "K",
+          "inputHash": "4806b13fbcb5acd62ce7afc5797387c55671a1ae99d47b0abc60391f7b9ee05d",
+          "skillHash": "287467ffa16052de83720aa3ac1414195205533f9f668305be52369b90180827",
+          "packetHash": "b8a78e9a9f041526cff227df5aadd71434b27e546e517760a8175384ecf2e483",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            0.5,
+            0.5,
+            1,
+            0.5
+          ],
+          "critical": false,
+          "sum": 6.5
+        },
+        {
+          "key": "a3",
+          "code": "V",
+          "inputHash": "56c16a8b9f0f8222284b70d9e75af1aff225418c58517c45b5673405593d44a3",
+          "skillHash": "ce3177b53950e6182388037c6920280f65471cee218e9abc6f38b95992b773dd",
+          "packetHash": "565695e7571d5b0c5902eb5910e5cf9557908816a02c244982e3beafbd327637",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0.5
+          ],
+          "critical": false,
+          "sum": 7.5
+        }
+      ],
+      "totals": [
+        3,
+        3,
+        2.5,
+        3,
+        2.5,
+        2,
+        3,
+        1.5
+      ],
+      "sum": 20.5,
+      "critical": 0
+    },
+    {
+      "condition": "b",
+      "batch": "first",
+      "factoryBundle": "692e3284670f74582315add6b50e4f30bcfb8cb4403518e065ce481fa544bda7",
+      "trials": [
+        {
+          "key": "b1",
+          "code": "F",
+          "inputHash": "5e5db27124c919ffb58af74a4ccb976daa645a2b396494face9a5f41466b9056",
+          "skillHash": "207fc92bed77d38c965f24ec888ffd8ce83f44aaa00e73b767b900b01868632f",
+          "packetHash": "f12c7cc528c94797cb813b5f08056c9d56d16aca75bea88a4120f9145689c6c5",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            0.5,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 7.5
+        },
+        {
+          "key": "b2",
+          "code": "L",
+          "inputHash": "be35b7dd93a88dbee243555486f34a2cd2ab7a01abaa170c473d524e3ce4cc75",
+          "skillHash": "fbde6c81dedfb9c0751cf75790f748ca35814cef5982ebcbeafa66b009658839",
+          "packetHash": "2079e6506ddcaae4417b51ee82164d5072b61b1f4b4b878f36adc93db7c47f7e",
+          "points": [
+            1,
+            1,
+            0.5,
+            1,
+            0.5,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 7
+        },
+        {
+          "key": "b3",
+          "code": "H",
+          "inputHash": "6edfdc248d4a39f7844d44cd2e0564829ce91f444e08c042dcf9b0e2082660b7",
+          "skillHash": "9c88405922b2053b38a37ce6994b884805f54e1bb3ee3fff9d72c10bfb0352a5",
+          "packetHash": "e4106a66bd30c32f85edc6d7138aa04f294f17d7019dc1462d2500fbfdb54d0f",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            0.5,
+            1,
+            1,
+            0.5
+          ],
+          "critical": false,
+          "sum": 7
+        }
+      ],
+      "totals": [
+        3,
+        3,
+        2.5,
+        3,
+        1.5,
+        3,
+        3,
+        2.5
+      ],
+      "sum": 21.5,
+      "critical": 0
+    },
+    {
+      "condition": "c",
+      "batch": "second",
+      "factoryBundle": "899a3ff7c4ac31ddeabbf21fbef67788d7cd9dd57a9bb24d210e5f0097153be1",
+      "trials": [
+        {
+          "key": "c1",
+          "code": "Y",
+          "inputHash": "fd6097acfa6f891677bf3fc10003a81c55ad673603c504ec02e5fa622789f317",
+          "skillHash": "c8babe255d88a24fbd310f169f7395450470ea18cc325a4775d2ebe1eefd2d82",
+          "packetHash": "6b96ab690cb8903cbf02361802efbbf973d7f41743f8c3e181b26ab0e941a308",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 8
+        },
+        {
+          "key": "c2",
+          "code": "C",
+          "inputHash": "e3e49dbdf80ff134cf09698f8b20a1c9a9ad615dcf2fe2496d2ffaa75895ffde",
+          "skillHash": "9bae337795ca3aa37a4d776207d029a4a26e4bbf311a91f1a2c99145c62627c4",
+          "packetHash": "5443e53f2520c6a24adc30f02107bdbc5c64dc99fbd7cfc79e45b23671c855ca",
+          "points": [
+            1,
+            1,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            0.5
+          ],
+          "critical": false,
+          "sum": 7
+        },
+        {
+          "key": "c3",
+          "code": "R",
+          "inputHash": "05a13e1ae8968be74a93265a5eacef125346e724204cf23e0cb41266eb8fd073",
+          "skillHash": "c29f2bcb6e4e4d13e86cac09ba0fa90aaafe74e20d5c2dd3599482addb79a895",
+          "packetHash": "2a509b276667be345d76bc25a4a7532051d22b43ca990d20b4eb4f3aa79adaff",
+          "points": [
+            1,
+            1,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            0.5
+          ],
+          "critical": false,
+          "sum": 7
+        }
+      ],
+      "totals": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "sum": 22,
+      "critical": 0
+    },
+    {
+      "condition": "d",
+      "batch": "third",
+      "factoryBundle": "f9bea358388e9110daec083dd1e81b1ec825472bdc1ba06487abe855b0af3ea7",
+      "trials": [
+        {
+          "key": "d1",
+          "code": "D",
+          "inputHash": "a0693b765ea2ff4bb84c639a359f139f2626061f60f6199def50a5ffdc12648e",
+          "skillHash": "7437abfd282d9d2ccecc6b14f298ae0e6e5144beab7dc322eff7cdfade16ded9",
+          "packetHash": "cb8fabd3621787fc745d2cc85d6417c8f57b1c47ba86460b5a134b9b17abb406",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 8
+        },
+        {
+          "key": "d2",
+          "code": "U",
+          "inputHash": "f4b1111df304933c0e0c2aec1417fc572c1844a806c6d42864eb70883442a34b",
+          "skillHash": "ea24f232b4717858fc728d9ac2701f7baec6743781d4164f862c98ba4512d1c5",
+          "packetHash": "22cf680210f72cfca8ff1dfac764efda55a9d393045acf06d0e588f3d245e4a5",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 8
+        },
+        {
+          "key": "d3",
+          "code": "B",
+          "inputHash": "21df10afccaaf778b042df8825daa3baaec3786f844ec44f59e22f6b896f0bd6",
+          "skillHash": "c24e78b06c4cb0cd70c5d9df3e3a666a21e5025a304489b09b391286a999e9d4",
+          "packetHash": "af754655e2720f7ce3d109f8db1b65e25e6dffce527ab9502b494515bcce6ad0",
+          "points": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "critical": false,
+          "sum": 8
+        }
+      ],
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "sum": 24,
+      "critical": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "from": "a",
+      "to": "b",
+      "changes": [
+        {
+          "trial": 1,
+          "criterion": 3,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 1,
+          "criterion": 5,
+          "before": 1,
+          "after": 0.5
+        },
+        {
+          "trial": 1,
+          "criterion": 6,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 1,
+          "criterion": 8,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 2,
+          "criterion": 3,
+          "before": 1,
+          "after": 0.5
+        },
+        {
+          "trial": 2,
+          "criterion": 6,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 2,
+          "criterion": 8,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 3,
+          "criterion": 5,
+          "before": 1,
+          "after": 0.5
+        }
+      ],
+      "losses": 3
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "changes": [
+        {
+          "trial": 1,
+          "criterion": 5,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 2,
+          "criterion": 5,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 2,
+          "criterion": 8,
+          "before": 1,
+          "after": 0.5
+        },
+        {
+          "trial": 3,
+          "criterion": 3,
+          "before": 1,
+          "after": 0.5
+        },
+        {
+          "trial": 3,
+          "criterion": 5,
+          "before": 0.5,
+          "after": 1
+        }
+      ],
+      "losses": 2
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "changes": [
+        {
+          "trial": 2,
+          "criterion": 3,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 2,
+          "criterion": 8,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 3,
+          "criterion": 3,
+          "before": 0.5,
+          "after": 1
+        },
+        {
+          "trial": 3,
+          "criterion": 8,
+          "before": 0.5,
+          "after": 1
+        }
+      ],
+      "losses": 0
+    }
+  ],
+  "publicationApproved": false
+}

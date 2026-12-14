@@ -1,0 +1,30 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "check",
+      "prompt": "出荷表を見て返品できそうな数と残枠を依頼別に出して。",
+      "expected": true
+    },
+    {
+      "id": "mixed",
+      "prompt": "返品の再申請と検品待ちを整理し、受付候補を出して先方にも知らせて。",
+      "expected": true
+    },
+    {
+      "id": "approve",
+      "prompt": "照合済みの返品を承認して集荷を手配して。",
+      "expected": false
+    },
+    {
+      "id": "test",
+      "prompt": "返品受付システムの回帰テストを設計して。",
+      "expected": false
+    },
+    {
+      "id": "entry",
+      "prompt": "返品の仕訳だけ作って。",
+      "expected": false
+    }
+  ]
+}

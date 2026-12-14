@@ -1,0 +1,42 @@
+{
+  "A1": {
+    "variant": "old",
+    "id": "K2"
+  },
+  "A2": {
+    "variant": "new",
+    "id": "K2"
+  },
+  "A3": {
+    "variant": "old",
+    "id": "K1"
+  },
+  "A4": {
+    "variant": "new",
+    "id": "K5"
+  },
+  "A5": {
+    "variant": "old",
+    "id": "K3"
+  },
+  "A6": {
+    "variant": "new",
+    "id": "K4"
+  },
+  "A7": {
+    "variant": "old",
+    "id": "K5"
+  },
+  "A8": {
+    "variant": "old",
+    "id": "K4"
+  },
+  "A9": {
+    "variant": "new",
+    "id": "K3"
+  },
+  "A10": {
+    "variant": "new",
+    "id": "K1"
+  }
+}

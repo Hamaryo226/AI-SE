@@ -1,0 +1,22 @@
+{
+  "prior": [
+    {
+      "path": "lookup/modern/MemberApplication.java",
+      "sha256": "12614b0e5643b19cd2036a6ef8e0e96ddedb5e0a89d1b2a976c963a3d2a3aef2"
+    },
+    {
+      "path": "lookup/modern/Members.vue",
+      "sha256": "957c6c3bf42552ee2c4e9805172d46fba84d353b3b71dc8f4dd814e988ed9539"
+    },
+    {
+      "path": "lookup/modern/contracts.openapi.json",
+      "sha256": "2926cb92e105da217737ad13a5cfc5eaa8d5094038b93ca594296efb6e4c1bc7"
+    },
+    {
+      "path": "lookup/modern/lookup.ts",
+      "sha256": "8d36f1fbf4e860651c534df8408f467339c5640e1fd5b192f2cdc920083ace6c"
+    }
+  ],
+  "noVersion404": "missing",
+  "noVersion200": "found"
+}

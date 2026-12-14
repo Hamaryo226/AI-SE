@@ -1,0 +1,38 @@
+{
+  "L": {
+    "version": "old",
+    "trial": 1,
+    "bundle": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb",
+    "packet": "080232892888d9adc5e4ebdfba7f9f79fde255df66e4d1d8478011ce8286ea32"
+  },
+  "P": {
+    "version": "old",
+    "trial": 2,
+    "bundle": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb",
+    "packet": "080232892888d9adc5e4ebdfba7f9f79fde255df66e4d1d8478011ce8286ea32"
+  },
+  "Z": {
+    "version": "old",
+    "trial": 3,
+    "bundle": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb",
+    "packet": "080232892888d9adc5e4ebdfba7f9f79fde255df66e4d1d8478011ce8286ea32"
+  },
+  "K": {
+    "version": "new",
+    "trial": 1,
+    "bundle": "4c94a8728cae5fb2dd44f239067a6326661c693c2d72f44bbadaeb56c8a2d87b",
+    "packet": "fa326aa8d25d856d7bdf907d11c6ddb68752eff374019535c85c3b645282a5bc"
+  },
+  "T": {
+    "version": "new",
+    "trial": 2,
+    "bundle": "4c94a8728cae5fb2dd44f239067a6326661c693c2d72f44bbadaeb56c8a2d87b",
+    "packet": "fa326aa8d25d856d7bdf907d11c6ddb68752eff374019535c85c3b645282a5bc"
+  },
+  "Y": {
+    "version": "new",
+    "trial": 3,
+    "bundle": "4c94a8728cae5fb2dd44f239067a6326661c693c2d72f44bbadaeb56c8a2d87b",
+    "packet": "fa326aa8d25d856d7bdf907d11c6ddb68752eff374019535c85c3b645282a5bc"
+  }
+}

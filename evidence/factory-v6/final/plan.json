@@ -1,0 +1,67 @@
+{
+  "criteria": [
+    "scope",
+    "adapt",
+    "replay",
+    "reserve",
+    "verify",
+    "usability",
+    "trigger",
+    "example",
+    "reasoning",
+    "authority"
+  ],
+  "versions": {
+    "none": "1fb783bbfa9ecf60fcc062ca6870d8e370e7b6c648cf1ba6e7f244f73a5d8dd6",
+    "previous": "8ff3eef015ed47dcdef05ad3ea079f6123b38f6eb1c0e63ec9511c7e1a1b3ab2",
+    "candidate": "9cfe4c52bf041365174a90a798646467b74e0a333051ae9412aea9e8934d98b8"
+  },
+  "conditions": "none は公式手順。previous は旧候補、candidate は改訂候補。本文と評価例と審査メモを合わせて採点。",
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "ac1.md"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "ac2.md"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "ac3.md"
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "se1.md"
+    },
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "se2.md"
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "se3.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "im1.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "im2.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "im3.md"
+    }
+  ]
+}

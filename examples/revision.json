@@ -1,0 +1,22 @@
+{
+  "name": "ai-se-impact",
+  "baseHash": "fa8f3b807d9b4522e87b415835ed2993854d48bb58d11918cc303c16597356d8",
+  "reason": "合成試験用の改善案。影響調査と表示幅だけの修正依頼を区別する。",
+  "failures": [
+    {
+      "id": "N1",
+      "observed": "模擬事例。検索欄の表示幅だけの修正依頼に対して全経路の調査を始めた。",
+      "evidence": "synthetic:impact-routing-N1"
+    }
+  ],
+  "edits": [
+    {
+      "before": "調査依頼だけで実装しない。",
+      "after": "影響調査の依頼に使う。画面の表示幅だけを直す依頼には使わない。調査依頼だけで実装しない。"
+    }
+  ],
+  "examples": [
+    {"id":"P1","prompt":"会員番号を12桁へ変更するとき、旧8桁連携への影響を調査して","expected":true},
+    {"id":"N1","prompt":"仕様や桁数はそのままで、検索欄の表示幅だけ直して","expected":false}
+  ]
+}

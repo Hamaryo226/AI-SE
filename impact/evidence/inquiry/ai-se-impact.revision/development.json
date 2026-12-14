@@ -1,0 +1,29 @@
+{
+  "skill": "ai-se-impact",
+  "cases": [
+    {
+      "id": "C1",
+      "prompt": "旧8桁契約の連携先へ新番号が届く場合の影響を調査して",
+      "expected": true
+    },
+    {
+      "id": "C2",
+      "prompt": "実装とログで上限が異なるので、変更の波及先と保留事項を整理して",
+      "expected": true
+    },
+    {
+      "id": "C3",
+      "prompt": "現状の番号規程だけを復元して",
+      "expected": false
+    },
+    {
+      "id": "C4",
+      "prompt": "既に決まった入力幅に従って画面だけ修正して",
+      "expected": false
+    }
+  ],
+  "bundles": {
+    "previous": "8a32de3fe3192f4753865ab5734b1390c0aee244363e49938e8948462d5e79ec",
+    "candidate": "de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"
+  }
+}

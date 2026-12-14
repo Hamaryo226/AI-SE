@@ -1,0 +1,27 @@
+{
+  "scope": "要約と設問だけを渡した3担当の回答。本文の意味は別審査。製品間引き継ぎは未検証。",
+  "task": "d3975120bd1fd0ba1b38e55e36cfb49a978bda398e32b4a2a2f549b3a5b24a65",
+  "memo": "9587dcca1b7c52b6ae762dfe977590d18bde1b2820551f638c58f0d02dfc4a7d",
+  "results": [
+    {
+      "file": "answer-1.json",
+      "sha256": "1f467ba2a3a85baabaa9afb460f60ff85ed0e9e4a4f3600a3aa01825bbadb628",
+      "different": [],
+      "extra": []
+    },
+    {
+      "file": "answer-2.json",
+      "sha256": "ad97a6f97a77cba186a8d0641849140f621424036f87444be9f3cf939fe0b738",
+      "different": [],
+      "extra": []
+    },
+    {
+      "file": "answer-3.json",
+      "sha256": "749649f8390e775357c6c419d0a71b96280fd8dd5f462e4dcf55cb8255ea6545",
+      "different": [],
+      "extra": []
+    }
+  ],
+  "matching": 3,
+  "humanAcceptance": "pending"
+}

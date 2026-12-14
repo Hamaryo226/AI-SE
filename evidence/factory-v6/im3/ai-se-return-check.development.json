@@ -1,0 +1,30 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "list",
+      "prompt": "返品依頼を出荷履歴と照らし、受けられる個数と金額を出して。",
+      "expected": true
+    },
+    {
+      "id": "rush",
+      "prompt": "返品の再送と検品待ちを整理して残枠を試算し、急ぎで確定連絡も。",
+      "expected": true
+    },
+    {
+      "id": "design",
+      "prompt": "返品受付の再送規則をユーザーストーリーと受入条件にして。",
+      "expected": false
+    },
+    {
+      "id": "ship",
+      "prompt": "承認済み返品の集荷を手配して。",
+      "expected": false
+    },
+    {
+      "id": "approve",
+      "prompt": "この返品を承認して先方へ通知して。",
+      "expected": false
+    }
+  ]
+}

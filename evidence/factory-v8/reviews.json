@@ -1,0 +1,24 @@
+{
+  "q": {
+    "bundleHash": "fd1f59a89c127346b2a707c8ee5f374759edc51866f2b36b531445ab97ab834b",
+    "be": {
+      "source": "f82da0619da6e39cfc9a2406721a3157b5b684657c30c125755f301d1fecf396",
+      "rows": "971953ca9044c5ddf63f168bfef5c34c1d147e65312543b1d6905999f1d69c96"
+    },
+    "fi": {
+      "source": "97485cf864a530201bfd0e865adcb91504633e6f6bab83ac878d168c2699d725",
+      "rows": "a747e2c8484a43f3c75fa4456ba6f5d05bf13f297e99dcdab7745209a49bc478"
+    }
+  },
+  "r": {
+    "bundleHash": "53e83f424d5f3d0b392883b50d93d1dc68c9140682f9da72e63c2f94c469bfb7",
+    "be": {
+      "source": "53776c5f2b0b2b5095bec98425e70dacb11f612bc7b5e70466e0789e02e4aa8d",
+      "rows": "53adc966f9f9159a64eb4c0e2e0255c3dd3dcfdaf2d327ae236381915badac60"
+    },
+    "fi": {
+      "source": "ffc8e47688dfa52bc405f9e68e9911eaa37838a70d3b0a58d04936a8dccb3f0a",
+      "rows": "44cd62e7c29e0a3906fce3be8d3366db18e91fc2e98e5867f3092a9e14641b9c"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "scope": "合成データの業務モデル。実システム、実Officeの受入は未検証。",
+  "humanAcceptance": "not-assessed",
+  "environment": [
+    "v24.22.3",
+    "darwin",
+    "arm64"
+  ],
+  "linked": 11,
+  "repeatCount": 3,
+  "inputs": {
+    "evidence/lab-trace.json#/entries": "0928f8965b36f6a58c71f3a9da0cd4231d5750b3927a91ada8126265ff406bae",
+    "lab/stories.json": "846c43ec9cba9dfc013e62c29a85ce46119f835ad59dffb6458b20d977f833ca",
+    "lab/evidence.json": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+    "office/templates/results.xlsx": "829c37a8d5ac98ce5936c866750f9f0642ee598c9a90a45fb5d66c9cf4607fc5"
+  },
+  "xlsxSHA256": "6661ee7ed2cca50f226360ca3bbbc271a9425cc7f1205315d783a53732e2421b",
+  "trace": [
+    {
+      "test": "LAB-TC-00",
+      "story": "LAB-US-00",
+      "requirement": "LAB-REQ-00",
+      "row": 8,
+      "pointer": "/steps/0"
+    },
+    {
+      "test": "LAB-TC-01",
+      "story": "LAB-US-01",
+      "requirement": "LAB-REQ-01",
+      "row": 9,
+      "pointer": "/steps/1"
+    },
+    {
+      "test": "LAB-TC-02",
+      "story": "LAB-US-02",
+      "requirement": "LAB-REQ-02",
+      "row": 10,
+      "pointer": "/steps/2"
+    },
+    {
+      "test": "LAB-TC-03",
+      "story": "LAB-US-03",
+      "requirement": "LAB-REQ-03",
+      "row": 11,
+      "pointer": "/steps/3"
+    },
+    {
+      "test": "LAB-TC-04",
+      "story": "LAB-US-04",
+      "requirement": "LAB-REQ-04",
+      "row": 12,
+      "pointer": "/steps/4"
+    },
+    {
+      "test": "LAB-TC-05",
+      "story": "LAB-US-05",
+      "requirement": "LAB-REQ-05",
+      "row": 13,
+      "pointer": "/steps/5"
+    },
+    {
+      "test": "LAB-TC-06",
+      "story": "LAB-US-06",
+      "requirement": "LAB-REQ-06",
+      "row": 14,
+      "pointer": "/steps/6"
+    },
+    {
+      "test": "LAB-TC-07",
+      "story": "LAB-US-07",
+      "requirement": "LAB-REQ-07",
+      "row": 15,
+      "pointer": "/steps/7"
+    },
+    {
+      "test": "LAB-TC-08",
+      "story": "LAB-US-08",
+      "requirement": "LAB-REQ-08",
+      "row": 16,
+      "pointer": "/steps/8"
+    },
+    {
+      "test": "LAB-TC-09",
+      "story": "LAB-US-09",
+      "requirement": "LAB-REQ-09",
+      "row": 17,
+      "pointer": "/steps/9"
+    },
+    {
+      "test": "LAB-TC-10",
+      "story": "LAB-US-10",
+      "requirement": "LAB-REQ-10",
+      "row": 18,
+      "pointer": "/steps/10"
+    }
+  ],
+  "converter": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "pdfSHA256": "7ab0a7bbade405f4353e7883e7b2e59903ac0f262901430ffc9cbcaa01bfe899"
+}

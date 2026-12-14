@@ -1,0 +1,4 @@
+{"trial":3,"taskSha256":"40613202e7f640126c9f087d8fa6714fb13d51d78f7050cf76af0a03ed25b2a2","conditionsSha256":"260698032c7543d2fcddb13f134cb0b63fd41f10228c91ec8e978fc96a3f12cb","skillSha256":"de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"}
+旧番号のある会員のみ8桁を出力し、その他は保留。
+夜間CSVの会員番号を12桁で出力。
+表示時に12桁の先頭ゼロを落とさない。

@@ -1,0 +1,421 @@
+{
+  "release": "0.16.25",
+  "previous": "0.16.19",
+  "archive": "5c77c2f17c77cad750f75f03ba667581105e169eeac5feb8c4952a41d65dde33",
+  "combinations": [
+    [
+      "codex"
+    ],
+    [
+      "claude"
+    ],
+    [
+      "codex",
+      "claude"
+    ],
+    [
+      "copilot"
+    ],
+    [
+      "codex",
+      "copilot"
+    ],
+    [
+      "claude",
+      "copilot"
+    ],
+    [
+      "codex",
+      "claude",
+      "copilot"
+    ]
+  ],
+  "policyChange": null,
+  "impactChanges": [],
+  "migrationChange": {
+    "path": "skills/ai-se-migration/SKILL.md",
+    "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+    "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+  },
+  "reviewedSkills": 15,
+  "verifiedPlans": [
+    {
+      "products": [
+        "codex"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "6b086e33ccd9fe31341cf7d1d6154e7dd8edb96b70101ba22a6aa37eae281928"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "4eb1f3d54d710b733ae25ebeff4d5a00d9db7b2a39c980536f0420d645060d7f",
+          "to": "f56a7486051aec14f4ede8cfc39cb608aee4a3d505dfba801aaa7dae58c3fd32"
+        }
+      ]
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "changes": [
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "74a9230afb499c0dac60a6858772c101b7771f32fe529573c61645dd797fd7c7"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "f8a43574109535fa6cd39c8ea76097cf4c763d2bc2f707c1c3b95612ee3090be",
+          "to": "678a17d4e9afc11f69fbc5955c9d83f0c8a345d97bd10e66f09c52f852eb3b11"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        }
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "5d7c97227d0417571334247d925eefc8021d4341b6aef85d6fd18d0840547e75"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "1ad58ee12c290b36bf6b7ab0cc7594972dbb9efa4ab7938b89058c04a5342f6c",
+          "to": "bee9865baad9e84dbed5cfa99e5cb5f55bccce9797e77c5d52ddcf9698f6198d"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        }
+      ]
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "9e9a2fe13f44726f5b180f74365c55e1d180cf5f85324da0e45e7092adbaf909"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "ca1f2d9e6ce7a9a3adf395e60c43a6a48d7bc0af40e123ac0bf6bfb832bf0502",
+          "to": "c7f0427f8deb83b5d578ca15582314bdd526945e3e659c1e3d43aa77ad0f767a"
+        },
+        {
+          "path": ".github/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        }
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "ac754877639bc77af9c6e46afb9a2178c2341b11e835d316de196bdffbac2ce2"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "b60f9ba9cdf7f1d5a971888e178c98b81770d29157055a8afa94838c835ccb08",
+          "to": "ca3022e9981915b2f4172584f509abf1b763b3d8d456bc89a2d5ace64b15e6f0"
+        }
+      ]
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "7ac549c7146e37b02076edfe473b7771f9f56b8086fb501f79ef485b6032acd0"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "ba46d99dd0f4a6c645a82ca9f862f582cdf1ee3b84357ba9876e110c52887dc3",
+          "to": "f0556a2e55505ff3ba0c4725937aafa9514d83d1279edfae636e9b99af1996d5"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        }
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "dcc737789d219d0418a15e504ddbe8b414cd810c0cd553acd47637053fd4f53b"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "699939f9a944e239b9f46273b12ac5fe9dd7d34fde389cc04049a50beb424e3c",
+          "to": "2470354294809e19386a04e250bfb524b43245c244c69197f6cdd861f25d833a"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        }
+      ]
+    }
+  ],
+  "verifiedPayloadChanges": 9,
+  "verifiedStateChanges": 14,
+  "refusedLocalEdits": [
+    {
+      "products": [
+        "codex"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/hooks.json"
+      ]
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "paths": [
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-migration/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/hooks.json"
+      ]
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "paths": [
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/hooks/ai-se.json",
+        ".github/skills/ai-se-impact/SKILL.md",
+        ".github/skills/ai-se-impact/references/classification.md",
+        ".github/skills/ai-se-migration/SKILL.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/hooks.json",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/hooks/ai-se.json"
+      ]
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "paths": [
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/hooks/ai-se.json"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/hooks.json",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/hooks/ai-se.json"
+      ]
+    }
+  ],
+  "refusedFleetEdits": [
+    ".agents/skills/ai-se-impact/SKILL.md",
+    ".agents/skills/ai-se-impact/references/classification.md",
+    ".agents/skills/ai-se-migration/SKILL.md",
+    ".ai-se/runtime/hook.mjs",
+    ".ai-se/runtime/policy.mjs",
+    ".claude/agents/ai-se-analyst.md",
+    ".claude/settings.json",
+    ".claude/skills/ai-se-impact/SKILL.md",
+    ".claude/skills/ai-se-impact/references/classification.md",
+    ".claude/skills/ai-se-migration/SKILL.md",
+    ".codex/agents/ai-se-analyst.toml",
+    ".codex/hooks.json",
+    ".github/agents/ai-se-analyst.agent.md",
+    ".github/hooks/ai-se.json"
+  ],
+  "refusedEditChanges": 0,
+  "refusedLocalCollisions": [
+    {
+      "products": [
+        "codex"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "paths": []
+    }
+  ],
+  "refusedFleetCollisions": [],
+  "refusedCollisionChanges": 0,
+  "lockedFleetChecks": [
+    "before-update",
+    "after-update"
+  ],
+  "matchedFreshInstalls": 7,
+  "interruptedFleet": {
+    "failure": "last-ledger-rename",
+    "restoredProjects": 7,
+    "retry": true
+  },
+  "updateMethods": [
+    "fleet",
+    "single"
+  ],
+  "updateAndRollback": true,
+  "lockedFleetChanges": 0,
+  "originalFilesRestored": true,
+  "productExecution": false
+}

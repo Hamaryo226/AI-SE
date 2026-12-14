@@ -1,0 +1,133 @@
+{
+  "project": "P72",
+  "story": "ST14",
+  "current": [
+    {
+      "id": "A01",
+      "owner": "endo",
+      "base": "3ca0e4af1c44f0849b98d05b997c168b62795a535834c5a6447365976cce562b",
+      "patch": "64e35ef6690cb90492b4376fd198834befcfcbdcec4c0a9e02985510ed874fd7",
+      "needs": [],
+      "outcome": "known"
+    },
+    {
+      "id": "A02",
+      "owner": "ito",
+      "base": "474ffa8c8cb7e88ede0890b3c50286653a22e1bf80981c4f416630be8e0359b5",
+      "patch": "b06800c16ecd6042be0e0d56f068c1ff591d7d5f9e4d0a602cc05baca98b91d7",
+      "needs": [
+        "A01"
+      ],
+      "outcome": "known"
+    },
+    {
+      "id": "A03",
+      "owner": "nishi",
+      "base": "40f5b57b09f073ed62dbe30f4830f77826856c7fded7243fae981f65ed312800",
+      "patch": "b8dbdb7004850aca608a68336ace095513defb8b303e8c59a55c5250d2846b94",
+      "needs": [
+        "A01"
+      ],
+      "outcome": "known"
+    },
+    {
+      "id": "A04",
+      "owner": "kato",
+      "base": "3435560937871f9c4bfa0988dcb646eb575fdf048c61767829bd6f4c8d365e27",
+      "patch": "9c6e16af7e87637054517c391e54963d4293adec0060ed98b5a00a1b13b79c3c",
+      "needs": [
+        "A02"
+      ],
+      "outcome": "known"
+    },
+    {
+      "id": "A05",
+      "owner": "mori",
+      "base": "5abe6ed555720a3e0cc01f35d36ebd96925d883cf4ea558e18335ea391d93042",
+      "patch": "51a21786c02e535d996724f219860376099b7b01cd465d38200d70a0cc0c5178",
+      "needs": [
+        "A03"
+      ],
+      "outcome": "known"
+    },
+    {
+      "id": "A06",
+      "owner": "abe",
+      "base": "a5cb6b1a1d08d8233e6b1f3c8da1dd197023f36a26e3f5da5cd0c38d4a198b69",
+      "patch": "c7aa8a2391338a7496a8593deed74e83e6cc045ed78e16bf082a9506d4bd9bbc",
+      "needs": [
+        "A04",
+        "A05"
+      ],
+      "outcome": "known"
+    },
+    {
+      "id": "A07",
+      "owner": "sato",
+      "base": "f2a369a3b17169d7bea4b9f29a2c37a26ef8f80919f9000a7864c03690bb0034",
+      "patch": null,
+      "needs": [
+        "A06"
+      ],
+      "outcome": "known"
+    },
+    {
+      "id": "A08",
+      "owner": "uda",
+      "base": "297c138806bdb5dd377294574b6e74fd0ed879249d67ba64da4c445554b8a732",
+      "patch": null,
+      "needs": [],
+      "outcome": "known"
+    }
+  ],
+  "answers": [
+    {
+      "id": "R01",
+      "project": "P72",
+      "story": "ST14",
+      "issue": "Q1",
+      "target": "A01",
+      "owner": "asset",
+      "condition": "C11",
+      "base": "3ca0e4af1c44f0849b98d05b997c168b62795a535834c5a6447365976cce562b",
+      "replaces": null,
+      "state": "closed"
+    },
+    {
+      "id": "R02",
+      "project": "P72",
+      "story": "ST14",
+      "issue": "Q2",
+      "target": "A02",
+      "owner": "service",
+      "condition": "C12",
+      "base": "f9418773503e50b64e686dd72c10ac23bfa1d5a2313e561a5e6d2640dd7638aa",
+      "replaces": null,
+      "state": "closed"
+    },
+    {
+      "id": "R03",
+      "project": "P72",
+      "story": "ST14",
+      "issue": "Q3",
+      "target": "A03",
+      "owner": "quality",
+      "condition": "C13",
+      "base": "40f5b57b09f073ed62dbe30f4830f77826856c7fded7243fae981f65ed312800",
+      "replaces": null,
+      "state": "open"
+    },
+    {
+      "id": "R04",
+      "project": "P72",
+      "story": "ST14",
+      "issue": "Q4",
+      "target": "A05",
+      "owner": "finance",
+      "condition": "C14",
+      "base": "5abe6ed555720a3e0cc01f35d36ebd96925d883cf4ea558e18335ea391d93042",
+      "replaces": null,
+      "state": "closed"
+    }
+  ]
+}

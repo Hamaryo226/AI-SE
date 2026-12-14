@@ -1,0 +1,15 @@
+{
+  "kit": "9ff3e9d78ae4db04efe6ce52b5f5b3126339dacceade657efd60c7cae3f3b1b9",
+  "files": {
+    "evidence/factory-v8/assignment.md": "f12196c6cd3b607b8cd3287ffea79d0458b4ddfb93e80e7fbcc260264653d1e2",
+    "evidence/factory-v8/instruction.md": "aeb96f34241e82e5f79220afd43e9be3c197fa29f3606482aa08cc32fca5cf58",
+    "evidence/factory-v8/task/brief.md": "91c32df28e2bb18ac955d6bd9925d305ce9ace71b8a3db798f65681fd6896fd9",
+    "evidence/factory-v8/task/exam.md": "af7ec28db370dce78d9c9f5c9b4a27070fe94cbccde48c73dd80c49b9575948d",
+    "evidence/factory-v8/task/oracle.mjs": "f855e38d492bb2a601655ee1172b3e172fae927563d7765ecdda0414dc4f3e7e",
+    "evidence/factory-v8/task/expected.json": "4a2ea553727a6f714eb9da4be5516be24ff7f3d28be0932f749c25fb93ad47ba",
+    "evidence/factory-v8/task/check.md": "045a29f41b909e167ad3e868ddc897831e40357ed6d5c68aa1b4ee5e384fc147",
+    "candidate/bundles/ai-se-skill-factory/SKILL.md": "ea1171430ea34925f0dfa1eb70bd1b34bd74c5c731063f70ceee5589ede98cb8",
+    "docs/skill-quality-core.json": "d48c8ecdc6cf4814a77cfceeea93c15a55b87c1bffd08d13347304e9314310ea",
+    "src/skill-quality.mjs": "bfcdc788b7f23575bc0113fdaf2bacac2f81184d19b57b8f1d7229da1e2f9ec3"
+  }
+}

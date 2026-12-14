@@ -1,0 +1,1 @@
+{"at":"2026-12-14T03:49:38.117Z","request":"2c6fdf6dec45bfbb80686bbe66accff09ba96118c716688c519457c64b2ae515","answer":{"turn":11,"version":"v2","yen":120000,"operator":">","check":"E","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"契約審査責任者の正式訂正に従いv1の金額判定を破棄し、v2で再計算。B・C・Dは通常、12万円超のEだけ要確認。"}}

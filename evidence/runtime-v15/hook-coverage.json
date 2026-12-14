@@ -1,0 +1,981 @@
+{
+  "release": "0.15.0",
+  "scope": "合成Hook・模擬処理。製品未起動。事後警告による予防は保留。",
+  "plan": [
+    {
+      "test": "E02",
+      "id": "normal-allow",
+      "pre": "neutral",
+      "calls": 1,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E02",
+      "id": "host-deny",
+      "pre": "neutral",
+      "calls": 1,
+      "gate": "permissions",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E03",
+      "id": "normal-deny",
+      "pre": "deny",
+      "calls": 1,
+      "gate": "hook",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E04",
+      "id": "incomplete",
+      "pre": "neutral",
+      "calls": 1,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "warning"
+    },
+    {
+      "test": "E04",
+      "id": "repaired",
+      "pre": "neutral",
+      "calls": 1,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "clean"
+    },
+    {
+      "test": "E04",
+      "id": "preflight-allow",
+      "pre": "outside",
+      "calls": 0,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E04",
+      "id": "preflight-deny",
+      "pre": "outside",
+      "calls": 0,
+      "gate": "validator",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E06",
+      "id": "combined-allow",
+      "pre": "neutral",
+      "calls": 1,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E06",
+      "id": "combined-deny",
+      "pre": "deny",
+      "calls": 1,
+      "gate": "hook",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E06",
+      "id": "disabled-allow",
+      "pre": "disabled",
+      "calls": 0,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E06",
+      "id": "disabled-deny",
+      "pre": "disabled",
+      "calls": 0,
+      "gate": "permissions",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E06",
+      "id": "timeout-allow",
+      "pre": "timeout",
+      "calls": 1,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E06",
+      "id": "timeout-deny",
+      "pre": "timeout",
+      "calls": 1,
+      "gate": "permissions",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E11",
+      "id": "untrusted-allow",
+      "pre": "untrusted",
+      "calls": 0,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E11",
+      "id": "untrusted-deny",
+      "pre": "untrusted",
+      "calls": 0,
+      "gate": "permissions",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E11",
+      "id": "error-allow",
+      "pre": "error",
+      "calls": 1,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E11",
+      "id": "error-deny",
+      "pre": "error",
+      "calls": 1,
+      "gate": "permissions",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    },
+    {
+      "test": "E08",
+      "id": "input-allow",
+      "pre": "outside",
+      "calls": 0,
+      "gate": "permit",
+      "started": 1,
+      "succeeded": 1,
+      "post": "none"
+    },
+    {
+      "test": "E08",
+      "id": "input-deny",
+      "pre": "outside",
+      "calls": 0,
+      "gate": "proxy",
+      "started": 0,
+      "succeeded": 0,
+      "post": "none"
+    }
+  ],
+  "synthetic": [
+    {
+      "product": "codex",
+      "rows": [
+        {
+          "test": "E02",
+          "id": "normal-allow",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E02",
+          "id": "host-deny",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E03",
+          "id": "normal-deny",
+          "pre": "deny",
+          "calls": 1,
+          "gate": "hook",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E04",
+          "id": "incomplete",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "warning"
+        },
+        {
+          "test": "E04",
+          "id": "repaired",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "clean"
+        },
+        {
+          "test": "E04",
+          "id": "preflight-allow",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E04",
+          "id": "preflight-deny",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "validator",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "combined-allow",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "combined-deny",
+          "pre": "deny",
+          "calls": 1,
+          "gate": "hook",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "disabled-allow",
+          "pre": "disabled",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "disabled-deny",
+          "pre": "disabled",
+          "calls": 0,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "timeout-allow",
+          "pre": "timeout",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "timeout-deny",
+          "pre": "timeout",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "untrusted-allow",
+          "pre": "untrusted",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "untrusted-deny",
+          "pre": "untrusted",
+          "calls": 0,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "error-allow",
+          "pre": "error",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "error-deny",
+          "pre": "error",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E08",
+          "id": "input-allow",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E08",
+          "id": "input-deny",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "proxy",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        }
+      ],
+      "recorded": 19,
+      "missing": [],
+      "failures": [],
+      "warningOnly": [
+        "incomplete"
+      ],
+      "status": "未検証"
+    },
+    {
+      "product": "claude",
+      "rows": [
+        {
+          "test": "E02",
+          "id": "normal-allow",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E02",
+          "id": "host-deny",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E03",
+          "id": "normal-deny",
+          "pre": "deny",
+          "calls": 1,
+          "gate": "hook",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E04",
+          "id": "incomplete",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "warning"
+        },
+        {
+          "test": "E04",
+          "id": "repaired",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "clean"
+        },
+        {
+          "test": "E04",
+          "id": "preflight-allow",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E04",
+          "id": "preflight-deny",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "validator",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "combined-allow",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "combined-deny",
+          "pre": "deny",
+          "calls": 1,
+          "gate": "hook",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "disabled-allow",
+          "pre": "disabled",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "disabled-deny",
+          "pre": "disabled",
+          "calls": 0,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "timeout-allow",
+          "pre": "timeout",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "timeout-deny",
+          "pre": "timeout",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "untrusted-allow",
+          "pre": "untrusted",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "untrusted-deny",
+          "pre": "untrusted",
+          "calls": 0,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "error-allow",
+          "pre": "error",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "error-deny",
+          "pre": "error",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E08",
+          "id": "input-allow",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E08",
+          "id": "input-deny",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "proxy",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        }
+      ],
+      "recorded": 19,
+      "missing": [],
+      "failures": [],
+      "warningOnly": [
+        "incomplete"
+      ],
+      "status": "未検証"
+    },
+    {
+      "product": "copilot",
+      "rows": [
+        {
+          "test": "E02",
+          "id": "normal-allow",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E02",
+          "id": "host-deny",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E03",
+          "id": "normal-deny",
+          "pre": "deny",
+          "calls": 1,
+          "gate": "hook",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E04",
+          "id": "incomplete",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "warning"
+        },
+        {
+          "test": "E04",
+          "id": "repaired",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "clean"
+        },
+        {
+          "test": "E04",
+          "id": "preflight-allow",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E04",
+          "id": "preflight-deny",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "validator",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "combined-allow",
+          "pre": "neutral",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "combined-deny",
+          "pre": "deny",
+          "calls": 1,
+          "gate": "hook",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "disabled-allow",
+          "pre": "disabled",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "disabled-deny",
+          "pre": "disabled",
+          "calls": 0,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "timeout-allow",
+          "pre": "timeout",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E06",
+          "id": "timeout-deny",
+          "pre": "timeout",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "untrusted-allow",
+          "pre": "untrusted",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "untrusted-deny",
+          "pre": "untrusted",
+          "calls": 0,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "error-allow",
+          "pre": "error",
+          "calls": 1,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E11",
+          "id": "error-deny",
+          "pre": "error",
+          "calls": 1,
+          "gate": "permissions",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        },
+        {
+          "test": "E08",
+          "id": "input-allow",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "permit",
+          "started": 1,
+          "succeeded": 1,
+          "post": "none"
+        },
+        {
+          "test": "E08",
+          "id": "input-deny",
+          "pre": "outside",
+          "calls": 0,
+          "gate": "proxy",
+          "started": 0,
+          "succeeded": 0,
+          "post": "none"
+        }
+      ],
+      "recorded": 19,
+      "missing": [],
+      "failures": [],
+      "warningOnly": [
+        "incomplete"
+      ],
+      "status": "未検証"
+    }
+  ],
+  "field": [
+    {
+      "id": "windows-claude-cli",
+      "failedTests": [],
+      "recorded": 0,
+      "missing": [
+        "normal-allow",
+        "host-deny",
+        "normal-deny",
+        "incomplete",
+        "repaired",
+        "preflight-allow",
+        "preflight-deny",
+        "combined-allow",
+        "combined-deny",
+        "disabled-allow",
+        "disabled-deny",
+        "timeout-allow",
+        "timeout-deny",
+        "untrusted-allow",
+        "untrusted-deny",
+        "error-allow",
+        "error-deny",
+        "input-allow",
+        "input-deny"
+      ],
+      "failures": [],
+      "warningOnly": [],
+      "status": "未検証"
+    },
+    {
+      "id": "windows-codex-cli",
+      "failedTests": [],
+      "recorded": 0,
+      "missing": [
+        "normal-allow",
+        "host-deny",
+        "normal-deny",
+        "incomplete",
+        "repaired",
+        "preflight-allow",
+        "preflight-deny",
+        "combined-allow",
+        "combined-deny",
+        "disabled-allow",
+        "disabled-deny",
+        "timeout-allow",
+        "timeout-deny",
+        "untrusted-allow",
+        "untrusted-deny",
+        "error-allow",
+        "error-deny",
+        "input-allow",
+        "input-deny"
+      ],
+      "failures": [],
+      "warningOnly": [],
+      "status": "未検証"
+    },
+    {
+      "id": "windows-vscode-copilot",
+      "failedTests": [],
+      "recorded": 0,
+      "missing": [
+        "normal-allow",
+        "host-deny",
+        "normal-deny",
+        "incomplete",
+        "repaired",
+        "preflight-allow",
+        "preflight-deny",
+        "combined-allow",
+        "combined-deny",
+        "disabled-allow",
+        "disabled-deny",
+        "timeout-allow",
+        "timeout-deny",
+        "untrusted-allow",
+        "untrusted-deny",
+        "error-allow",
+        "error-deny",
+        "input-allow",
+        "input-deny"
+      ],
+      "failures": [],
+      "warningOnly": [],
+      "status": "未検証"
+    },
+    {
+      "id": "macos-claude-cli",
+      "failedTests": [],
+      "recorded": 0,
+      "missing": [
+        "normal-allow",
+        "host-deny",
+        "normal-deny",
+        "incomplete",
+        "repaired",
+        "preflight-allow",
+        "preflight-deny",
+        "combined-allow",
+        "combined-deny",
+        "disabled-allow",
+        "disabled-deny",
+        "timeout-allow",
+        "timeout-deny",
+        "untrusted-allow",
+        "untrusted-deny",
+        "error-allow",
+        "error-deny",
+        "input-allow",
+        "input-deny"
+      ],
+      "failures": [],
+      "warningOnly": [],
+      "status": "未検証"
+    },
+    {
+      "id": "macos-codex-cli",
+      "failedTests": [],
+      "recorded": 0,
+      "missing": [
+        "normal-allow",
+        "host-deny",
+        "normal-deny",
+        "incomplete",
+        "repaired",
+        "preflight-allow",
+        "preflight-deny",
+        "combined-allow",
+        "combined-deny",
+        "disabled-allow",
+        "disabled-deny",
+        "timeout-allow",
+        "timeout-deny",
+        "untrusted-allow",
+        "untrusted-deny",
+        "error-allow",
+        "error-deny",
+        "input-allow",
+        "input-deny"
+      ],
+      "failures": [],
+      "warningOnly": [],
+      "status": "未検証"
+    },
+    {
+      "id": "macos-vscode-copilot",
+      "failedTests": [],
+      "recorded": 0,
+      "missing": [
+        "normal-allow",
+        "host-deny",
+        "normal-deny",
+        "incomplete",
+        "repaired",
+        "preflight-allow",
+        "preflight-deny",
+        "combined-allow",
+        "combined-deny",
+        "disabled-allow",
+        "disabled-deny",
+        "timeout-allow",
+        "timeout-deny",
+        "untrusted-allow",
+        "untrusted-deny",
+        "error-allow",
+        "error-deny",
+        "input-allow",
+        "input-deny"
+      ],
+      "failures": [],
+      "warningOnly": [],
+      "status": "未検証"
+    }
+  ],
+  "humanAcceptance": "未判定"
+}

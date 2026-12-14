@@ -1,0 +1,23 @@
+{
+  "cases": ["DX-01", "DX-02", "DX-03", "DX-04"],
+  "previous": {
+    "version": "pallet-2.9",
+    "conditions": "shelf-west.run-27.t15",
+    "rows": [
+      {"id": "DX-01", "correct": false, "evidence": "west-371"},
+      {"id": "DX-03", "correct": true, "evidence": "west-372"},
+      {"id": "DX-02", "correct": false, "evidence": "west-373"},
+      {"id": "DX-04", "correct": false, "evidence": "west-374"}
+    ]
+  },
+  "candidate": {
+    "version": "pallet-2.10",
+    "conditions": "shelf-west.run-27.t16",
+    "rows": [
+      {"id": "DX-01", "correct": true, "evidence": "west-381"},
+      {"id": "DX-02", "correct": true, "evidence": "west-382"},
+      {"id": "DX-04", "correct": true, "evidence": "west-383"},
+      {"id": "DX-03", "correct": true, "evidence": "west-384"}
+    ]
+  }
+}

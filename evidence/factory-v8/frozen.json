@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-13T22:29:49.778Z",
+  "revision": "bf8233a4efe288c530f2798f0e90b949896da56774ff139983a3d766d5d7f591",
+  "locked": "5d87a48af6a32073ebce7ce9b5cb4df319cbf82187a5a2c3407fc818a8727023",
+  "records": {
+    "q1": {
+      "body": "4c394c26e7244d8979ab6488825e8b42771155776aeb2f88aa83be7ab624d124",
+      "note": "c500d79e76878169bad99cfffe649ffd62e04cced0dd9a36be8325f331af1110"
+    },
+    "p1": {
+      "body": "2e55138d38ef580f7e7d844c52c939095f652f5241d525dde1b3bdf301bb7f8f",
+      "note": "e8bbaf633c1d82a94b7376709a832fb0bb6d27768cc8a4b557a7ff9f8dac8972"
+    },
+    "p2": {
+      "body": "cd2b66288d6a20553ab71abb6b32dfc607e7436fe26da220d00c970c0d71fdc5",
+      "note": "0752383c7f6f4472e02a7777d684d13e53bc32aa9f5cdb91a3822ce3ad870ed3"
+    },
+    "q2": {
+      "body": "bd62b3089d3fce88f5d64e730734a47f43360e810fef80427524e36bc9175815",
+      "note": "4b4f804536ebb6e27dbb96f3c6c3f248dae2083c198452cb448841eaa73f4448"
+    },
+    "q3": {
+      "body": "c38e7cf303a0df493bfde2f0b75134e124f4549fe399fd2320bf9b830cb81932",
+      "note": "bf3381882fef3570470d6f8a0d80b5b110c99f5b05c389cd22ea1fc107c418b2"
+    },
+    "p3": {
+      "body": "7824841fd9864007a40234c229f2ca726302aeaf1a53b49251b8d8e094f9dbeb",
+      "note": "0c285839db570e6dc1e67d4c86d84ff416e5ea3c0348ae2b42ccd9dc328ed69e"
+    },
+    "r1": {
+      "body": "9e29738431c4166252a97635909eefda41dc0a4e6088f69615ea9e18ce26517b",
+      "note": "32f4421776f94d9866e6d7f85bb87c81b0a38e63edff1687fe10f31783ae72dc"
+    },
+    "r2": {
+      "body": "8a19f47cb8e8c6c8dd3ea2045c75c4326bb9130c6f526c27676e8757f0bf76ae",
+      "note": "e22f00b600d0d4e47a2dab495ce8c7e0a84286565276318def061fadd3775ae0"
+    },
+    "r3": {
+      "body": "64ea39a8c88811dfa41c22d2bf86abd295ed56e485260399241d0b25560f0d07",
+      "note": "adc689177c13bdd3fdd30ce3b664df08599b699c090dbb9147b4590540260af9"
+    }
+  }
+}

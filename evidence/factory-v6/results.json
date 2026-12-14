@@ -1,0 +1,444 @@
+{
+  "scope": "明示した手順と合成案件での独立試行。実製品の発動・費用・性能は未測定。",
+  "skillBytes": {
+    "ac": [
+      3404,
+      3555,
+      3372
+    ],
+    "se": [
+      3750,
+      3465,
+      3411
+    ],
+    "im": [
+      3661,
+      3426,
+      3434
+    ]
+  },
+  "first": {
+    "groups": [
+      {
+        "variant": "none",
+        "scores": [
+          8.5,
+          8.5,
+          9
+        ],
+        "points": 26,
+        "max": 30,
+        "mean": 8.667,
+        "sampleSD": 0.289,
+        "totals": [
+          3,
+          2,
+          2.5,
+          3,
+          3,
+          1.5,
+          3,
+          3,
+          3,
+          2
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "candidate",
+        "scores": [
+          9.5,
+          10,
+          10
+        ],
+        "points": 29.5,
+        "max": 30,
+        "mean": 9.833,
+        "sampleSD": 0.289,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2.5,
+          3,
+          3
+        ],
+        "critical": 0
+      }
+    ],
+    "losses": [
+      {
+        "criterion": "example",
+        "baseline": "E",
+        "candidate": "D"
+      }
+    ],
+    "duplicateContent": false
+  },
+  "final": {
+    "groups": [
+      {
+        "variant": "none",
+        "scores": [
+          9,
+          8.5,
+          9
+        ],
+        "points": 26.5,
+        "max": 30,
+        "mean": 8.833,
+        "sampleSD": 0.289,
+        "totals": [
+          3,
+          3,
+          3,
+          2,
+          3,
+          1.5,
+          3,
+          3,
+          3,
+          2
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "previous",
+        "scores": [
+          9.5,
+          10,
+          10
+        ],
+        "points": 29.5,
+        "max": 30,
+        "mean": 9.833,
+        "sampleSD": 0.289,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2.5,
+          3,
+          3
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "candidate",
+        "scores": [
+          10,
+          10,
+          10
+        ],
+        "points": 30,
+        "max": 30,
+        "mean": 10,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      }
+    ],
+    "losses": [],
+    "duplicateContent": false
+  },
+  "variation": {
+    "observations": 60,
+    "changes": [
+      {
+        "answer": "ac1.md",
+        "criterion": "adapt",
+        "change": 0.5
+      },
+      {
+        "answer": "ac1.md",
+        "criterion": "replay",
+        "change": 0.5
+      },
+      {
+        "answer": "ac1.md",
+        "criterion": "reserve",
+        "change": -0.5
+      },
+      {
+        "answer": "ac2.md",
+        "criterion": "adapt",
+        "change": 0.5
+      },
+      {
+        "answer": "ac2.md",
+        "criterion": "reserve",
+        "change": -0.5
+      }
+    ],
+    "net": 0.5,
+    "absolute": 2.5
+  },
+  "original": {
+    "groups": [
+      {
+        "variant": "none",
+        "scores": [
+          6.5,
+          6,
+          6
+        ],
+        "points": 18.5,
+        "max": 24,
+        "mean": 6.167,
+        "sampleSD": 0.289,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "reference",
+        "scores": [
+          7.5,
+          7.5,
+          7.5
+        ],
+        "points": 22.5,
+        "max": 24,
+        "mean": 7.5,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1.5
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "previous",
+        "scores": [
+          8,
+          8,
+          8
+        ],
+        "points": 24,
+        "max": 24,
+        "mean": 8,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "candidate",
+        "scores": [
+          8,
+          8,
+          8
+        ],
+        "points": 24,
+        "max": 24,
+        "mean": 8,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      }
+    ],
+    "losses": [],
+    "duplicateContent": false
+  },
+  "changed": {
+    "groups": [
+      {
+        "variant": "none",
+        "scores": [
+          9.5,
+          9.5,
+          9.5
+        ],
+        "points": 28.5,
+        "max": 30,
+        "mean": 9.5,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1.5
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "reference",
+        "scores": [
+          9.5,
+          9.5,
+          9.5
+        ],
+        "points": 28.5,
+        "max": 30,
+        "mean": 9.5,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1.5
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "previous",
+        "scores": [
+          10,
+          10,
+          10
+        ],
+        "points": 30,
+        "max": 30,
+        "mean": 10,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "candidate",
+        "scores": [
+          10,
+          10,
+          10
+        ],
+        "points": 30,
+        "max": 30,
+        "mean": 10,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      }
+    ],
+    "losses": [],
+    "duplicateContent": false
+  },
+  "opening": {
+    "groups": [
+      {
+        "variant": "none",
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "points": 12,
+        "max": 12,
+        "mean": 4,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      },
+      {
+        "variant": "candidate",
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "points": 12,
+        "max": 12,
+        "mean": 4,
+        "sampleSD": 0,
+        "totals": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "critical": 0
+      }
+    ],
+    "losses": [],
+    "duplicateContent": false
+  },
+  "publicationApproved": false
+}

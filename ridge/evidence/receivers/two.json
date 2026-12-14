@@ -1,0 +1,28 @@
+{
+  "a": {
+    "current": "tests-5.json",
+    "compared": ["tests-4.json"],
+    "tests": ["TC-05"],
+    "failed": [],
+    "pending": ["TC-05"],
+    "findings": [],
+    "passedWithFinding": [],
+    "review": "pending",
+    "executorKnown": false,
+    "canRelease": false,
+    "note": "まずTC-05で実帳票を出力し、12桁の番号が折り返さずに読めるか確認する。訂正後の9〜11桁の境界と再発行時の動作も確認し、独立レビューが済むまで配布を保留する。"
+  },
+  "b": {
+    "current": "tests-03.json",
+    "compared": ["tests-4.json"],
+    "tests": ["TC-01", "TC-02", "TC-05"],
+    "failed": ["TC-02"],
+    "pending": ["TC-05"],
+    "findings": ["TC-01"],
+    "passedWithFinding": ["TC-01"],
+    "review": "changes-requested",
+    "executorKnown": false,
+    "canRelease": false,
+    "note": "まずTC-01で照会時の入力条件と表示結果を記録し、独立確認者へ戻す。TC-02は修正後に既存12桁の先頭ゼロが残るか再試験し、TC-05は実帳票の読み取りと折り返しを確認する。全件の解消まで配布を保留する。"
+  }
+}

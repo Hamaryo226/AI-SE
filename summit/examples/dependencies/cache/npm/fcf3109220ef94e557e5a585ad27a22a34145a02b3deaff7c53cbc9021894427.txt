@@ -1,0 +1,1 @@
+synthetic-@demo/format@1.0.0

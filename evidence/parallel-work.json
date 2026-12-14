@@ -1,0 +1,360 @@
+{
+  "criterion": "A07",
+  "scope": "synthetic-local",
+  "plan": {
+    "project": "synthetic",
+    "story": "LAB-US-02",
+    "revision": 2,
+    "integrator": "architect",
+    "owners": {
+      "screen.txt": "frontend",
+      "nightly.csv": "backend"
+    }
+  },
+  "original": {
+    "screen.txt": "会員番号 00001234\n月額 1005\n",
+    "nightly.csv": "A,00001234,K0001,1005\n",
+    "partner.txt": "000012340000001005"
+  },
+  "revision": "70f57e22ba44c2acc805dead59500407dc2f844c3b6e50b23ae86e9d393481bc",
+  "archive": {
+    "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7": "{\"owner\":\"frontend\",\"path\":\"screen.txt\",\"base\":\"70f57e22ba44c2acc805dead59500407dc2f844c3b6e50b23ae86e9d393481bc\",\"content\":\"会員番号 000000001234\\n月額 1005\\n\"}",
+    "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14": "{\"owner\":\"backend\",\"path\":\"nightly.csv\",\"base\":\"70f57e22ba44c2acc805dead59500407dc2f844c3b6e50b23ae86e9d393481bc\",\"content\":\"A,000000001234,K0001,1005\\n\"}",
+    "7e006b90087e23d0b56080f64a051666950caefbd5f5e5dff55c34c513c55e03": "{\"owner\":\"backend\",\"path\":\"screen.txt\",\"base\":\"70f57e22ba44c2acc805dead59500407dc2f844c3b6e50b23ae86e9d393481bc\",\"content\":\"会員番号 000012340000\\n月額 1005\\n\"}",
+    "06d3ba593599b12788f6510e5cd8041ddcb51d5286a157638896b330a3431a2a": "{\"owner\":\"frontend\",\"path\":\"nightly.csv\",\"base\":\"70f57e22ba44c2acc805dead59500407dc2f844c3b6e50b23ae86e9d393481bc\",\"content\":\"A,000000001234,K0001,1005\\n\"}",
+    "9ab8b33093fe34b5e89ed76e4a145a9cca08d504bac25eefe2475ec39c96ff3f": "{\"owner\":\"backend\",\"path\":\"nightly.csv\",\"base\":\"b24d4c903b1ac89ebe07b1542ffc3080168ee32671046480145b35af6262f1a9\",\"content\":\"A,000000001234,K0001,1005\\n\"}",
+    "3c194f38a4c5c1c5708db338d2a1302a35ce543748d908e7ab03e598630262f7": "{\"owner\":\"backend\",\"path\":\"night"
+  },
+  "cases": {
+    "single": {
+      "mode": "single",
+      "children": 0,
+      "codes": [],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+      ],
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [],
+      "candidate": {
+        "screen.txt": "会員番号 000000001234\n月額 1005\n",
+        "nightly.csv": "A,000000001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "request": {
+        "project": "synthetic",
+        "operation": "merge",
+        "target": "LAB-US-02",
+        "revision": "3501f9cc94229d0dc5ccfa62da029ab4eed021cca7cbac82782eca2fdb5d345e",
+        "scope": "A07 synthetic"
+      },
+      "approval": {
+        "decision": "hold",
+        "reason": "人間の署名が必要",
+        "fingerprint": "7572fc6668d278b4ed0997c4c6d6cd5e2a4b85f1125bf941128f39d5b1f7272f"
+      },
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    },
+    "parallel": {
+      "mode": "parallel",
+      "children": 2,
+      "codes": [
+        0,
+        0
+      ],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+      ],
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [],
+      "candidate": {
+        "screen.txt": "会員番号 000000001234\n月額 1005\n",
+        "nightly.csv": "A,000000001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "request": {
+        "project": "synthetic",
+        "operation": "merge",
+        "target": "LAB-US-02",
+        "revision": "3501f9cc94229d0dc5ccfa62da029ab4eed021cca7cbac82782eca2fdb5d345e",
+        "scope": "A07 synthetic"
+      },
+      "approval": {
+        "decision": "hold",
+        "reason": "人間の署名が必要",
+        "fingerprint": "7572fc6668d278b4ed0997c4c6d6cd5e2a4b85f1125bf941128f39d5b1f7272f"
+      },
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    },
+    "collision": {
+      "mode": "parallel",
+      "children": 2,
+      "codes": [
+        0,
+        0
+      ],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "7e006b90087e23d0b56080f64a051666950caefbd5f5e5dff55c34c513c55e03"
+      ],
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "7e006b90087e23d0b56080f64a051666950caefbd5f5e5dff55c34c513c55e03"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [
+        "CONFLICT",
+        "OWNERSHIP"
+      ],
+      "candidate": null,
+      "request": null,
+      "approval": null,
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    },
+    "owner": {
+      "mode": "parallel",
+      "children": 2,
+      "codes": [
+        0,
+        0
+      ],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "06d3ba593599b12788f6510e5cd8041ddcb51d5286a157638896b330a3431a2a"
+      ],
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "06d3ba593599b12788f6510e5cd8041ddcb51d5286a157638896b330a3431a2a"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [
+        "OWNERSHIP"
+      ],
+      "candidate": null,
+      "request": null,
+      "approval": null,
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    },
+    "stale": {
+      "mode": "parallel",
+      "children": 2,
+      "codes": [
+        0,
+        0
+      ],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "9ab8b33093fe34b5e89ed76e4a145a9cca08d504bac25eefe2475ec39c96ff3f"
+      ],
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "9ab8b33093fe34b5e89ed76e4a145a9cca08d504bac25eefe2475ec39c96ff3f"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [
+        "STALE_BASE"
+      ],
+      "candidate": null,
+      "request": null,
+      "approval": null,
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    },
+    "lateEdit": {
+      "mode": "parallel",
+      "children": 2,
+      "codes": [
+        0,
+        0
+      ],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+      ],
+      "beforeEdit": {
+        "project": "synthetic",
+        "operation": "merge",
+        "target": "LAB-US-02",
+        "revision": "3501f9cc94229d0dc5ccfa62da029ab4eed021cca7cbac82782eca2fdb5d345e",
+        "scope": "A07 synthetic"
+      },
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n第三者訂正 月額 2010\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [
+        "SOURCE_CHANGED"
+      ],
+      "candidate": null,
+      "request": null,
+      "approval": null,
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    },
+    "interrupt": {
+      "mode": "parallel",
+      "children": 2,
+      "codes": [
+        0,
+        17
+      ],
+      "pins": [
+        "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7",
+        "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+      ],
+      "retry": {
+        "children": 1,
+        "codes": [
+          0
+        ],
+        "pins": [
+          "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+        ],
+        "offers": [
+          {
+            "name": "frontend.json",
+            "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+          },
+          {
+            "name": "retry.json",
+            "sha256": "3e751cc780934fac7d6cddd2d70987f631878c55df90556cbdb8e7659129bb14"
+          }
+        ],
+        "current": {
+          "screen.txt": "会員番号 00001234\n月額 1005\n",
+          "nightly.csv": "A,00001234,K0001,1005\n",
+          "partner.txt": "000012340000001005"
+        },
+        "blocked": [],
+        "candidate": {
+          "screen.txt": "会員番号 000000001234\n月額 1005\n",
+          "nightly.csv": "A,000000001234,K0001,1005\n",
+          "partner.txt": "000012340000001005"
+        },
+        "request": {
+          "project": "synthetic",
+          "operation": "merge",
+          "target": "LAB-US-02",
+          "revision": "09d6ce45d0c71059d6f1af87ab1974e5b2296e45690fac1b3101609fcec38ff0",
+          "scope": "A07 synthetic"
+        },
+        "approval": {
+          "decision": "hold",
+          "reason": "人間の署名が必要",
+          "fingerprint": "46e5fcbe6613788467321daf638a041b19cc3ab4ed47365786446f3a8bd49734"
+        },
+        "applied": false
+      },
+      "offers": [
+        {
+          "name": "frontend.json",
+          "sha256": "26f42d4d18d7d34f509e82d80f41656b09aa0eb5e89c4268508ab3408660e3b7"
+        },
+        {
+          "name": "backend.json",
+          "sha256": "3c194f38a4c5c1c5708db338d2a1302a35ce543748d908e7ab03e598630262f7"
+        }
+      ],
+      "current": {
+        "screen.txt": "会員番号 00001234\n月額 1005\n",
+        "nightly.csv": "A,00001234,K0001,1005\n",
+        "partner.txt": "000012340000001005"
+      },
+      "blocked": [
+        "PROPOSAL_CHANGED",
+        "INVALID_PROPOSAL"
+      ],
+      "candidate": null,
+      "request": null,
+      "approval": null,
+      "applied": false,
+      "slotReclaim": "EEXIST",
+      "overwrites": 0
+    }
+  },
+  "sameCandidate": true,
+  "conflictOverwrites": 0,
+  "product": "not-assessed",
+  "independentReview": "not-assessed",
+  "humanAcceptance": "pending"
+}

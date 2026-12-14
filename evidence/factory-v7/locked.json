@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-13T21:59:02.091Z",
+  "test": {
+    "expected.json": "862e2077b9e1e2f3b06dfc147efab7cb3de1edd3ca7fec16dace053cf220cfc4",
+    "question.md": "b23b3a084ce108a6b8ea13cdc94911ffca26f1fb5891498a777e26862be7018d",
+    "oracle.mjs": "365d38b353300ffede5a2f9af866ad058dfad0f02dd62ae9c375011d87b05719",
+    "rubric.md": "3fa172b2a3247338f9b07a91b5daab7ac64bde8806526a3255dc2cf35d9288cc"
+  },
+  "inputs": {
+    "brief.md": "25b8f464b8ab3856e6ce6a8554e0eb21547208e63c9007a8d3304868c96007e7",
+    "assignment.md": "ed2a84cf85060d0eb812c958a63a8638242f802b4b2ecba4406fe97fd911612d",
+    "protocol.md": "23197dc366986f4f4256727b778292f16d17125636fa84ac04043ad819165255",
+    "creation-key.md": "17087d4e6ee68ce91eafbbdf79c8772b8f60e6ab6c4d9bf9ed97451e5e1189dd",
+    "dev/question.md": "1f5b1dd8761601fada88b9e7104e42de0d72bc439cd7120307243dea7014c61e",
+    "dev/expected.json": "45ce0a2c1b1cef953232470508a1a40112ed818088bbcc5cb0065904a11618f5",
+    "dev/oracle.mjs": "3055853fb578c1bf8d2161055b1fef55f38834367038c444bed0f75faf83a79d",
+    "dev/rubric.md": "703732ab33727e8bbad383c84367dc41c6309b90c0649468f27bec6efb6a55d0",
+    "../../examples/reservation/catalog.txt": "dd4b50a4834c71964394c6e300114cf95da546db613c6a1277b36aa6bd7987cd"
+  },
+  "guides": {
+    "p": "1fb783bbfa9ecf60fcc062ca6870d8e370e7b6c648cf1ba6e7f244f73a5d8dd6",
+    "q": "9cfe4c52bf041365174a90a798646467b74e0a333051ae9412aea9e8934d98b8"
+  }
+}

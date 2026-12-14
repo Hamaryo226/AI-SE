@@ -1,0 +1,50 @@
+name: ai-se-deliverables
+description: 顧客向けExcel設計書の部分更新・仕様抽出、PDF出力、PowerPoint説明資料の作成と納品前点検に使う。
+
+name: ai-se-design
+description: 業務システムの基本設計、詳細設計、API・データ契約やアーキテクチャ選定の比較と判断記録を作る。
+
+name: ai-se-discovery
+description: 現行の仕様書が古い、業務ルールが不明、既存システムの動作を復元したいときに、資料とソースと実測を照合する。個別の変更影響調査は除く。
+
+name: ai-se-governance
+description: OSSやツール導入の事前審査、外部送信・個人情報の扱い、組織と顧客の開発規約の適用可否を確認する。
+
+name: ai-se-handover
+description: 担当者やAI製品の交代、セッションの中断・再開、長期保守の判断記録と作業の引き継ぎに使う。
+
+name: ai-se-impact
+description: 会員番号の桁数変更など、既存改修の影響範囲、変更不要箇所、回帰試験候補を根拠付きで調べる。調査依頼だけで実装しない。
+
+name: ai-se-implement
+description: 承認済みの業務ストーリーを実装・改修・リファクタリングし、変更前後のテストと差分を残す。調査だけの依頼には使わない。
+
+name: ai-se-incident
+description: 障害発生時の影響整理、時系列の復元、原因の切り分け、復旧確認、再発防止の作成に使う。
+
+name: ai-se-migration
+description: システム刷新、データ移行、現新比較、移行中断からの再開や切り戻しを設計・検証する。単一の画面修正や通常のバージョン更新は除く。
+
+name: ai-se-quality
+description: 受入条件に基づくテスト設計、回帰試験、品質判定、試験エビデンスの不足分析に使う。独立したコードレビューは除く。
+
+name: ai-se-release
+description: リリースや組織配布の計画、導入・更新・復旧の事前確認、稼働判定資料を作成するときに使う。
+
+name: ai-se-reservation-audit
+description: "卸の在庫引当・予約解除の新旧並走で、受信履歴と処理結果を突合し、差異と再処理・途中再開の判断材料を示す。棚卸、発注量予測、システム変更、一般の移行計画は除く。"
+
+name: ai-se-return-check
+description: "返品担当者が依頼明細を出荷・受付履歴と事前照合し、受付候補数、理由、残枠、金額と確認事項を一覧化するときに使う。規約の復元、システム設計、試験作成、承認や連絡だけの依頼は除く。"
+
+name: ai-se-review
+description: 実装担当から独立したコード・設計・テストのレビューを依頼されたとき、変更の誤りと根拠、再現方法を報告する。修正は別の依頼で扱う。
+
+name: ai-se-skill-factory
+description: エージェント用スキルの新規作成、既存SKILL.mdの改善、発動漏れ・誤発動の評価、回帰試験や配布審査に使う。一般の業務アプリ開発は除く。
+
+name: ai-se-sprint
+description: Scrumのスプリント計画、バックログ整理、作業分担、レビュー、振り返りの進行に使う。個別機能の実装は別に扱う。
+
+name: ai-se-story
+description: 業務要求をユーザーストーリー、受入条件、判断表に分解する。仕様変更の合意形成や曖昧さの解消に使う。

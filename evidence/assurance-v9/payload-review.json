@@ -1,0 +1,184 @@
+{
+  "scope": "Codex CLI と端末内の固定応答先。input 配列を再直列化したUTF-8バイト数。意味判断・モデル応答性能・トークンの測定を含まない。",
+  "runs": 54,
+  "all": 38264,
+  "selected": 10847,
+  "percentFewer": 71.7,
+  "tokens": null,
+  "cost": null,
+  "explicitLoaded": true,
+  "hookTrusted": false,
+  "guide": {
+    "p": {
+      "bytes": 28408,
+      "hash": "b955c4843ef5544f3eb11468d387124548b8de6359861bb959344fddd2f6748a"
+    },
+    "q": {
+      "bytes": 6579,
+      "hash": "f4abc3999a7443bf10c4919a113cdc31346e8bdf2e0d8888fc4a419080d3d9c3"
+    },
+    "r": {
+      "bytes": 10555,
+      "hash": "7da6dc14bf2c0d3b03a61b7e50c52bc54fe19db2ae988fc7d34fcd6f43501d27"
+    }
+  },
+  "measures": [
+    {
+      "mode": "distributed",
+      "selection": [],
+      "medianInputBytes": 9032,
+      "medianLocalMs": 66
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-deliverables"
+      ],
+      "medianInputBytes": 11076,
+      "medianLocalMs": 64
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-design"
+      ],
+      "medianInputBytes": 10657,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-discovery"
+      ],
+      "medianInputBytes": 10993,
+      "medianLocalMs": 63
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-governance"
+      ],
+      "medianInputBytes": 10899,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-handover"
+      ],
+      "medianInputBytes": 10644,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-impact"
+      ],
+      "medianInputBytes": 11035,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-implement"
+      ],
+      "medianInputBytes": 10832,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-incident"
+      ],
+      "medianInputBytes": 10634,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-migration"
+      ],
+      "medianInputBytes": 11094,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-quality"
+      ],
+      "medianInputBytes": 10847,
+      "medianLocalMs": 64
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-release"
+      ],
+      "medianInputBytes": 10758,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-review"
+      ],
+      "medianInputBytes": 11020,
+      "medianLocalMs": 63
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "medianInputBytes": 12676,
+      "medianLocalMs": 62
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-sprint"
+      ],
+      "medianInputBytes": 10796,
+      "medianLocalMs": 65
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-story"
+      ],
+      "medianInputBytes": 10737,
+      "medianLocalMs": 63
+    },
+    {
+      "mode": "distributed",
+      "selection": [
+        "ai-se-deliverables",
+        "ai-se-design",
+        "ai-se-discovery",
+        "ai-se-governance",
+        "ai-se-handover",
+        "ai-se-impact",
+        "ai-se-implement",
+        "ai-se-incident",
+        "ai-se-migration",
+        "ai-se-quality",
+        "ai-se-release",
+        "ai-se-review",
+        "ai-se-skill-factory",
+        "ai-se-sprint",
+        "ai-se-story"
+      ],
+      "medianInputBytes": 38264,
+      "medianLocalMs": 66
+    },
+    {
+      "mode": "review",
+      "selection": [
+        "ai-se-skill-factory"
+      ],
+      "medianInputBytes": 19933,
+      "medianLocalMs": 63
+    }
+  ],
+  "publicationApproved": false
+}

@@ -1,0 +1,813 @@
+{
+  "release": "0.16.35",
+  "previous": "0.16.5",
+  "archive": "e8e010dbe22513697baa189ea6edf9f697fcb1f6fa11e15e11e1ed9bb55b534f",
+  "combinations": [
+    [
+      "codex"
+    ],
+    [
+      "claude"
+    ],
+    [
+      "codex",
+      "claude"
+    ],
+    [
+      "copilot"
+    ],
+    [
+      "codex",
+      "copilot"
+    ],
+    [
+      "claude",
+      "copilot"
+    ],
+    [
+      "codex",
+      "claude",
+      "copilot"
+    ]
+  ],
+  "policyChange": {
+    "path": ".ai-se/runtime/policy.mjs",
+    "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+    "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+  },
+  "impactChanges": [
+    {
+      "path": "skills/ai-se-impact/SKILL.md",
+      "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+      "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+    },
+    {
+      "path": "skills/ai-se-impact/references/classification.md",
+      "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+      "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+    }
+  ],
+  "migrationChange": {
+    "path": "skills/ai-se-migration/SKILL.md",
+    "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+    "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+  },
+  "factoryChange": {
+    "path": "skills/ai-se-skill-factory/SKILL.md",
+    "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+    "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+  },
+  "factoryBundleChange": {
+    "from": "cda8e65a04a3fbb1ec99bc031e0f4acd9946ebb41b190790d50b73f736789363",
+    "to": "af8f53c0a1fcf43dce92cb04d54044ca08cd4db5dbdbc650519c272435f14ceb"
+  },
+  "reviewedSkills": 15,
+  "verifiedPlans": [
+    {
+      "products": [
+        "codex"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "7b6eaca0f2266a1e98dff9810cb411de03559effda55fd9da3f866343f4cc193"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "7ebdf874e93ae66c1097bbe14a3dd3cad79a42fbe6163d2e89bada149e1090fe",
+          "to": "3e8b7dbfca0fe60ac97300e2d187ed8cf916aaf9a217e290529f4ed9f127be76"
+        },
+        {
+          "path": ".codex/agents/ai-se-skill-evaluator.toml",
+          "from": "9fbc251c9a5d78d3c7ee560d35f7388c8e052297b4360e2a5c3a66d7d850952d",
+          "to": "215a267d62b99c6df383d4fed63b4749f34a4a6103fffe37b46efe12812f5514"
+        }
+      ]
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "changes": [
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "c9c6f5db29ff9012043c37cdeb672dc734e35d7dcc3eeb2d09286e177ef0d263"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "2464a2b86928627a925cf71efb5b4d4c32c7a971f9ccf58b9b72c0f3793ceccb",
+          "to": "64575056af2e48c9b9b15aebed1c1afafba8c8566a2b24522a8bf13f55e10e27"
+        },
+        {
+          "path": ".claude/agents/ai-se-skill-evaluator.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        }
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "6512779a57c0c5207fb16eab98ca3c2a218ff687a83fb0e9e8b317cc54ae7e67"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "9b2095066cf748b7ceb19a6a81d9a3fbd778c51911fb34f0124da6a9dd050205",
+          "to": "bd8acee2430671450ee8b93fce79c47f84ad2d8747347ca85deba4f6f0342400"
+        },
+        {
+          "path": ".claude/agents/ai-se-skill-evaluator.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".codex/agents/ai-se-skill-evaluator.toml",
+          "from": "9fbc251c9a5d78d3c7ee560d35f7388c8e052297b4360e2a5c3a66d7d850952d",
+          "to": "215a267d62b99c6df383d4fed63b4749f34a4a6103fffe37b46efe12812f5514"
+        }
+      ]
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "25a0612666f823cc687fd7426136cd4ff2fbd1cbe750202b934e04f7cf243bc1"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "c01d85d7369580be4d868e081fcf3823184604d30cf092d3edf55356e5215fb7",
+          "to": "de7c1e500591edd722b44e48c2ec70c6aa4ab6f4aa7c2d33f8d605a78a66f55d"
+        },
+        {
+          "path": ".github/agents/ai-se-skill-evaluator.agent.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        },
+        {
+          "path": ".github/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".github/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".github/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".github/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".github/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".github/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        }
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "44daf44e77bc90a18218f454bfb639b57c7250f8dd36d7dbdf0143e64de62cbd"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "f8cc69a7dc9dfefe792167fdb73f43bd5cf55f6a6daa0ae4a7a5b4517cfe8119",
+          "to": "0a3a78a123ba8bc30fafb5e67c481d28c497e22b5e48930918fe8198a481f8c9"
+        },
+        {
+          "path": ".codex/agents/ai-se-skill-evaluator.toml",
+          "from": "9fbc251c9a5d78d3c7ee560d35f7388c8e052297b4360e2a5c3a66d7d850952d",
+          "to": "215a267d62b99c6df383d4fed63b4749f34a4a6103fffe37b46efe12812f5514"
+        },
+        {
+          "path": ".github/agents/ai-se-skill-evaluator.agent.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        }
+      ]
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "52ac43ec0346e0e2fdb2c50155d6ccecf68a5fd5061d2030f7735e75defc0dcd"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "054ca73ca5b2658c1f8a3e25cdb90a463e17938edcfafa577672bfd407d6095c",
+          "to": "b04fcce0cda6cf5a85db130cbc81f09892d088e1a14d62819b77bcfd2d41b1f1"
+        },
+        {
+          "path": ".claude/agents/ai-se-skill-evaluator.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".github/agents/ai-se-skill-evaluator.agent.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        }
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "changes": [
+        {
+          "path": ".agents/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".agents/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".agents/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".agents/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".ai-se/runtime/policy.mjs",
+          "from": "08c9092f44dab698d0e8e5ff57829999bd75b8e5d8603393619b391d715ab9a9",
+          "to": "cfca449d33aa0a10ea5c108bcdaa70a7c3ac85fd7dcdc23c79570d9b25fa7ee1"
+        },
+        {
+          "path": ".ai-se/state/previous.json",
+          "from": null,
+          "to": "f7ede2cbf114606cf0cf94f52dca18d318f2ea0d3c26e607d6b2f76d3319cc3a"
+        },
+        {
+          "path": ".ai-se/state/release.json",
+          "from": "a84cc1ffd98e459a366e1bbaaeff528e9275b0d479f3523d141eac0ec85045af",
+          "to": "4810d9fb2de048716c0d511f19cdefb02f675af5c629a02dfd39121a855b5d04"
+        },
+        {
+          "path": ".claude/agents/ai-se-skill-evaluator.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/SKILL.md",
+          "from": "85d9e4d2eee6a34a0e6bbfb624a00cf3ebcc6647bda565f3f538bf6c8e974032",
+          "to": "bbdf345ae1f87631279c0770ec618bff788608878c4b6d8662bade6432a8fe5c"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/classification.md",
+          "from": "0f928bb3aa663c0c67b64ea4cc4d81047786915c62cfe0f1482f8a02598ea28f",
+          "to": "ec31e28f761a360054eba48bec683f3ee0b6098520169c9442d1599583c5e0ce"
+        },
+        {
+          "path": ".claude/skills/ai-se-impact/references/paths.md",
+          "from": "799566a99373e97684a8822993479ca4bf543e2b5c24ef3dd2dc96a986b757cb",
+          "to": "edc146add056594cb4ccc141371f9bf60d38b6471c6727895e108f982c80086d"
+        },
+        {
+          "path": ".claude/skills/ai-se-migration/SKILL.md",
+          "from": "fcf41fc9fced0451ebc1aa7355cdc87044c8d40b089a12c59c265c668e20f1aa",
+          "to": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/SKILL.md",
+          "from": "8f86d8e59e537d9431583e268f529e6a0de4e78a48e82782301b272937811426",
+          "to": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204"
+        },
+        {
+          "path": ".claude/skills/ai-se-skill-factory/references/commands.md",
+          "from": "d2577a4017256e26e94ea96c1ffe868f782796d4526e2a64b321198ae9f6bfdd",
+          "to": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630"
+        },
+        {
+          "path": ".codex/agents/ai-se-skill-evaluator.toml",
+          "from": "9fbc251c9a5d78d3c7ee560d35f7388c8e052297b4360e2a5c3a66d7d850952d",
+          "to": "215a267d62b99c6df383d4fed63b4749f34a4a6103fffe37b46efe12812f5514"
+        },
+        {
+          "path": ".github/agents/ai-se-skill-evaluator.agent.md",
+          "from": "eaeaa3018fa40850700297bce4b0d9aa6b83c74907b86f12eb4db7599deb2cb0",
+          "to": "af617f94074295d7c4d5d6bd08c2caa77d63e2d8f92fc1860cea3a7cd5246c99"
+        }
+      ]
+    }
+  ],
+  "verifiedPayloadChanges": 73,
+  "verifiedStateChanges": 14,
+  "refusedLocalEdits": [
+    {
+      "products": [
+        "codex"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-impact/references/paths.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/references/commands.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/agents/ai-se-skill-evaluator.toml",
+        ".codex/hooks.json"
+      ]
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "paths": [
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/agents/ai-se-skill-evaluator.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-impact/references/paths.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/references/commands.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-impact/references/paths.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/references/commands.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/agents/ai-se-skill-evaluator.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-impact/references/paths.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/references/commands.md",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/agents/ai-se-skill-evaluator.toml",
+        ".codex/hooks.json"
+      ]
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "paths": [
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/agents/ai-se-skill-evaluator.agent.md",
+        ".github/hooks/ai-se.json",
+        ".github/skills/ai-se-impact/SKILL.md",
+        ".github/skills/ai-se-impact/references/classification.md",
+        ".github/skills/ai-se-impact/references/paths.md",
+        ".github/skills/ai-se-migration/SKILL.md",
+        ".github/skills/ai-se-skill-factory/SKILL.md",
+        ".github/skills/ai-se-skill-factory/references/commands.md"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-impact/references/paths.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/references/commands.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/agents/ai-se-skill-evaluator.toml",
+        ".codex/hooks.json",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/agents/ai-se-skill-evaluator.agent.md",
+        ".github/hooks/ai-se.json"
+      ]
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "paths": [
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/agents/ai-se-skill-evaluator.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-impact/references/paths.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/references/commands.md",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/agents/ai-se-skill-evaluator.agent.md",
+        ".github/hooks/ai-se.json"
+      ]
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "paths": [
+        ".agents/skills/ai-se-impact/SKILL.md",
+        ".agents/skills/ai-se-impact/references/classification.md",
+        ".agents/skills/ai-se-impact/references/paths.md",
+        ".agents/skills/ai-se-migration/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/SKILL.md",
+        ".agents/skills/ai-se-skill-factory/references/commands.md",
+        ".ai-se/runtime/hook.mjs",
+        ".ai-se/runtime/policy.mjs",
+        ".claude/agents/ai-se-analyst.md",
+        ".claude/agents/ai-se-skill-evaluator.md",
+        ".claude/settings.json",
+        ".claude/skills/ai-se-impact/SKILL.md",
+        ".claude/skills/ai-se-impact/references/classification.md",
+        ".claude/skills/ai-se-impact/references/paths.md",
+        ".claude/skills/ai-se-migration/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/SKILL.md",
+        ".claude/skills/ai-se-skill-factory/references/commands.md",
+        ".codex/agents/ai-se-analyst.toml",
+        ".codex/agents/ai-se-skill-evaluator.toml",
+        ".codex/hooks.json",
+        ".github/agents/ai-se-analyst.agent.md",
+        ".github/agents/ai-se-skill-evaluator.agent.md",
+        ".github/hooks/ai-se.json"
+      ]
+    }
+  ],
+  "refusedFleetEdits": [
+    ".agents/skills/ai-se-impact/SKILL.md",
+    ".agents/skills/ai-se-impact/references/classification.md",
+    ".agents/skills/ai-se-impact/references/paths.md",
+    ".agents/skills/ai-se-migration/SKILL.md",
+    ".agents/skills/ai-se-skill-factory/SKILL.md",
+    ".agents/skills/ai-se-skill-factory/references/commands.md",
+    ".ai-se/runtime/hook.mjs",
+    ".ai-se/runtime/policy.mjs",
+    ".claude/agents/ai-se-analyst.md",
+    ".claude/agents/ai-se-skill-evaluator.md",
+    ".claude/settings.json",
+    ".claude/skills/ai-se-impact/SKILL.md",
+    ".claude/skills/ai-se-impact/references/classification.md",
+    ".claude/skills/ai-se-impact/references/paths.md",
+    ".claude/skills/ai-se-migration/SKILL.md",
+    ".claude/skills/ai-se-skill-factory/SKILL.md",
+    ".claude/skills/ai-se-skill-factory/references/commands.md",
+    ".codex/agents/ai-se-analyst.toml",
+    ".codex/agents/ai-se-skill-evaluator.toml",
+    ".codex/hooks.json",
+    ".github/agents/ai-se-analyst.agent.md",
+    ".github/agents/ai-se-skill-evaluator.agent.md",
+    ".github/hooks/ai-se.json"
+  ],
+  "refusedEditChanges": 0,
+  "refusedLocalCollisions": [
+    {
+      "products": [
+        "codex"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "claude"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "claude"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "claude",
+        "copilot"
+      ],
+      "paths": []
+    },
+    {
+      "products": [
+        "codex",
+        "claude",
+        "copilot"
+      ],
+      "paths": []
+    }
+  ],
+  "refusedFleetCollisions": [],
+  "refusedCollisionChanges": 0,
+  "lockedFleetChecks": [
+    "before-update",
+    "after-update"
+  ],
+  "matchedFreshInstalls": 7,
+  "interruptedFleet": {
+    "failure": "last-ledger-rename",
+    "restoredProjects": 7,
+    "retry": true
+  },
+  "updateMethods": [
+    "fleet",
+    "single"
+  ],
+  "updateAndRollback": true,
+  "lockedFleetChanges": 0,
+  "originalFilesRestored": true,
+  "productExecution": false
+}

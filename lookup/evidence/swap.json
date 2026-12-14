@@ -1,0 +1,56 @@
+{
+  "before": {
+    "lookup": {
+      "status": 200,
+      "row": {
+        "id": "000000001234",
+        "fee": 1005,
+        "renew": false
+      }
+    },
+    "lines": [
+      {
+        "contract": "K0005",
+        "state": "READY",
+        "record": "123400000000001005"
+      },
+      {
+        "contract": "K0001",
+        "state": "READY",
+        "record": "000012340000001005"
+      }
+    ],
+    "inspection": {
+      "conflicts": 0,
+      "feeChanges": 1,
+      "unmapped": 1,
+      "decision": "review",
+      "authorization": "none"
+    }
+  },
+  "after": {
+    "lookup": {
+      "status": 409,
+      "row": null
+    },
+    "lines": [
+      {
+        "contract": "K0005",
+        "state": "READY",
+        "record": "000012340000001005"
+      },
+      {
+        "contract": "K0001",
+        "state": "READY",
+        "record": "123400000000001005"
+      }
+    ],
+    "inspection": {
+      "conflicts": 2,
+      "feeChanges": 1,
+      "unmapped": 1,
+      "decision": "stop",
+      "authorization": "none"
+    }
+  }
+}

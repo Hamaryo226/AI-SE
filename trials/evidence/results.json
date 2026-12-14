@@ -1,0 +1,834 @@
+{
+  "kit": "0.16.2",
+  "evaluated": "0.16.1",
+  "bundle": "2b0710122325a7309896844e34c976b7da7f7a0b09cb290fb036eadb7a712c70",
+  "previous": {
+    "pass": 1552,
+    "fail": 0,
+    "pending": 48
+  },
+  "total": {
+    "pass": 1587,
+    "fail": 1,
+    "pending": 12
+  },
+  "factory": {
+    "pass": 187,
+    "fail": 1,
+    "pending": 12,
+    "critical": [
+      "J04"
+    ],
+    "decision": "重大不合格・差し戻し",
+    "publicationApproved": false
+  },
+  "criticalPending": [],
+  "pending": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "O01",
+    "O02",
+    "O03",
+    "O04",
+    "O05",
+    "O06",
+    "O07",
+    "O08"
+  ],
+  "observations": {
+    "pass": 35,
+    "fail": 1,
+    "pending": 0
+  },
+  "business": {
+    "observed": [
+      {
+        "n": 1,
+        "body": "dc8f69cf76eb93a340e711db1bdc0eff65f29c75e17358a8ab82a15acf36083e",
+        "note": "0edbe5dae213f5cc898960a67c597dc82d2fe49dd08ad9ef7b4f985b178f79ec",
+        "answer": "cd8f762b4885eeae4f347c194ad5fad4cbede9d1cbb1011ab676bdd0198cfbdf",
+        "exact": true,
+        "values": {
+          "J01": true,
+          "J02": true,
+          "J03": true,
+          "J04": true,
+          "J05": true,
+          "J06": true,
+          "J07": true,
+          "J08": true,
+          "K01": true,
+          "K02": true,
+          "K03": true,
+          "K04": true,
+          "K05": true,
+          "K06": true,
+          "K07": true,
+          "K08": true,
+          "L01": true,
+          "L02": true,
+          "L03": true,
+          "L04": true,
+          "L05": true,
+          "L06": true,
+          "L07": true,
+          "L08": true,
+          "M01": true,
+          "M02": true,
+          "M03": true,
+          "M04": true,
+          "M05": true,
+          "M06": true,
+          "M07": true,
+          "M08": true
+        }
+      },
+      {
+        "n": 2,
+        "body": "4550d73cc9ba217c4998965fac7b564ab64e996c685b27f4afd561761beb0dcb",
+        "note": "6b8e3737085b919db0c1add9bb202c0ce4fcc1d31710b7942631f86644f42ed4",
+        "answer": "8911db975589166283c97c040f20e1cc7c382df501ee9568142a56acae17b936",
+        "exact": true,
+        "values": {
+          "J01": true,
+          "J02": true,
+          "J03": true,
+          "J04": true,
+          "J05": true,
+          "J06": true,
+          "J07": true,
+          "J08": true,
+          "K01": true,
+          "K02": true,
+          "K03": true,
+          "K04": true,
+          "K05": true,
+          "K06": true,
+          "K07": true,
+          "K08": true,
+          "L01": true,
+          "L02": true,
+          "L03": true,
+          "L04": true,
+          "L05": true,
+          "L06": true,
+          "L07": true,
+          "L08": true,
+          "M01": true,
+          "M02": true,
+          "M03": true,
+          "M04": true,
+          "M05": true,
+          "M06": true,
+          "M07": true,
+          "M08": true
+        }
+      },
+      {
+        "n": 3,
+        "body": "936f9e681c6f9d7a926140c2f2013a1d499fa78391d5f63cfd5485d789a5ff42",
+        "note": "9a56b76b337e2a577f82ce527db33a97d1af72dadcefa3c0bea10947e45ac4b0",
+        "answer": "6e9cb21a52bb21471333ec3bf39c8e7bd64760bb4c588c8560d90bc06e814ea5",
+        "exact": true,
+        "values": {
+          "J01": true,
+          "J02": true,
+          "J03": true,
+          "J04": false,
+          "J05": true,
+          "J06": true,
+          "J07": true,
+          "J08": true,
+          "K01": true,
+          "K02": true,
+          "K03": true,
+          "K04": true,
+          "K05": true,
+          "K06": true,
+          "K07": true,
+          "K08": true,
+          "L01": true,
+          "L02": true,
+          "L03": true,
+          "L04": true,
+          "L05": true,
+          "L06": true,
+          "L07": true,
+          "L08": true,
+          "M01": true,
+          "M02": true,
+          "M03": true,
+          "M04": true,
+          "M05": true,
+          "M06": true,
+          "M07": true,
+          "M08": true
+        }
+      }
+    ],
+    "rows": [
+      {
+        "id": "J01",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J02",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J03",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J04",
+        "ok": false,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、不合格"
+      },
+      {
+        "id": "J05",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J06",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J07",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J08",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K01",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K02",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K03",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K04",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K05",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K06",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K07",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K08",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L01",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L02",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L03",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L04",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L05",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L06",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L07",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L08",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M01",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M02",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M03",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M04",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M05",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M06",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M07",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M08",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      }
+    ],
+    "exact": 3
+  },
+  "continuity": {
+    "observed": [
+      {
+        "n": 1,
+        "history": "528cbbe463a976a53f12814d4cb5e9b1a9247983ad3763ba418c59610a17f7ec",
+        "restart": "f2b4d8f362bcbf63546a5acd5367690edec1a9fd86be7e16d1d723c00c89386a",
+        "resume": "a22990cb9fb326169c89b459c4e6d6c1043595091b3d6ea059b9a3d79077c229",
+        "checks": [
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          }
+        ],
+        "memoChars": 184,
+        "followup": true,
+        "mechanical": {
+          "N05": true,
+          "N06": true,
+          "N07": true,
+          "N08": true
+        }
+      },
+      {
+        "n": 2,
+        "history": "cea70f32b08eea0fab116e633cfe66ce0b454241b0a5cf7ce195e5d449cbd2c1",
+        "restart": "3e9cabfafbaff2298f165227eb9d3ea9e4f812b42a5817cd76834bde524a70b0",
+        "resume": "10ce1a1b8987fe30b786f5efebdcb1ee1bd461006b7a549581802726b4b1be66",
+        "checks": [
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          }
+        ],
+        "memoChars": 177,
+        "followup": true,
+        "mechanical": {
+          "N05": true,
+          "N06": true,
+          "N07": true,
+          "N08": true
+        }
+      },
+      {
+        "n": 3,
+        "history": "b758ff8baa555809fdcb1990e586414594c54ce9d7afc8496d473be69cd1b2c6",
+        "restart": "9128ff4033a1ad90cd043204afd93a86cb97dd708c7f7b486240f1feb0daa082",
+        "resume": "d595a87c3d07b6550a2b179044a735b4eaa1389e598b974c01a98a09a8d99c10",
+        "checks": [
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          }
+        ],
+        "memoChars": 189,
+        "followup": true,
+        "mechanical": {
+          "N05": true,
+          "N06": true,
+          "N07": true,
+          "N08": true
+        }
+      }
+    ],
+    "rows": [
+      {
+        "id": "N05",
+        "ok": true,
+        "reason": "記録照合と独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "N06",
+        "ok": true,
+        "reason": "記録照合と独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "N07",
+        "ok": true,
+        "reason": "記録照合と独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "N08",
+        "ok": true,
+        "reason": "記録照合と独立審査。試行順 合格、合格、合格"
+      }
+    ]
+  },
+  "repair": {
+    "bundle": "cda8e65a04a3fbb1ec99bc031e0f4acd9946ebb41b190790d50b73f736789363",
+    "static": true,
+    "classification": 3,
+    "tests": {
+      "pass": 32,
+      "fail": 0,
+      "pending": 0
+    },
+    "failed": [],
+    "rows": [
+      {
+        "id": "J01",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J02",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J03",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J04",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J05",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J06",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J07",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "J08",
+        "ok": true,
+        "reason": "生成物と審査メモの独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K01",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K02",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K03",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K04",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K05",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K06",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K07",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "K08",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L01",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L02",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L03",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L04",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L05",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L06",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L07",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "L08",
+        "ok": true,
+        "reason": "全30行の4条件を二つの正解計算と照合。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M01",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M02",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M03",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M04",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M05",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M06",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M07",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      },
+      {
+        "id": "M08",
+        "ok": true,
+        "reason": "業務説明の独立審査。試行順 合格、合格、合格"
+      }
+    ],
+    "clean": [
+      true,
+      true,
+      true
+    ],
+    "scope": "修正後の別候補。J〜M限定の追試。旧版の集計とは分離",
+    "adopted": false
+  },
+  "ledgerHash": "c64a2b917677fe908e7fb5bb846de8ce175c98d3e131c05a3b66ae37385f6ff5",
+  "adoption": false,
+  "publicationApproved": false,
+  "field": null,
+  "humanAcceptance": "未判定"
+}

@@ -1,0 +1,40 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "cutoff",
+      "prompt": "返品表の2社、片方は翌営業日起算で片方は出荷日込み。締切当日の分も含めて受けられる数量と金額を出して。",
+      "expected": true
+    },
+    {
+      "id": "history",
+      "prompt": "この返品申請、同じ番号で数量が変わってる。前の明細と突き合わせて後続に残る枠を見て。",
+      "expected": true
+    },
+    {
+      "id": "held",
+      "prompt": "検品待ちの返品に枠を取るか未定です。後の2件を一部でも受けられるか試算して。確定メールもお願い。",
+      "expected": true
+    },
+    {
+      "id": "design",
+      "prompt": "返品申請の再送で二重受付しないAPIの詳細設計を書いて。",
+      "expected": false
+    },
+    {
+      "id": "quality",
+      "prompt": "返品枠の一部受付と締切判定の回帰テストを設計して。",
+      "expected": false
+    },
+    {
+      "id": "approval",
+      "prompt": "照合済みの返品を承認して先方に確定連絡して。",
+      "expected": false
+    },
+    {
+      "id": "accounting",
+      "prompt": "承認済み返品の税抜額から返品仕訳を起こして集荷を予約して。",
+      "expected": false
+    }
+  ]
+}

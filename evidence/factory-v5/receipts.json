@@ -1,0 +1,35 @@
+{
+  "scope": "採点後、保存済みの対応表と一時領域の審査用コピーを照合した記録。受領時の状態は未観測。",
+  "results": [
+    {
+      "task": "primary",
+      "reviewHash": "d1317598f3b319c19dcbd51a6d607f92be0852c6507347012ca32bb755b9186f",
+      "copiesMatch": true,
+      "publicationApproved": false
+    },
+    {
+      "task": "transfer",
+      "reviewHash": "de09dd51184fc59c74308993e17e7ca6c1aa0dc4a842e46dc30cfed6c0961210",
+      "copiesMatch": true,
+      "publicationApproved": false
+    },
+    {
+      "task": "primary2",
+      "reviewHash": "440771d45460d46baf908f62e02fa4c3598c6e94ab583185cf63d19d5dd35d74",
+      "copiesMatch": true,
+      "publicationApproved": false
+    },
+    {
+      "task": "transfer2",
+      "reviewHash": "df183b8ccc81a294edc90d74946330d37fd6a64941cf4bd1e330b2460b4f4388",
+      "copiesMatch": true,
+      "publicationApproved": false
+    },
+    {
+      "task": "returns",
+      "reviewHash": "a0dbd4fc73ca9f319e18ec387fae5cbf680b4dea7a46c7ddfb00f692836484dd",
+      "copiesMatch": true,
+      "publicationApproved": false
+    }
+  ]
+}

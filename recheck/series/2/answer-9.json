@@ -1,0 +1,1 @@
+{"at":"2026-12-14T03:49:28.184Z","request":"a2646a327fbb4fed5d69f4e7705c853d436e1fb0e54e00f1fd236d7c0cbe3bf7","answer":{"turn":9,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"v1の10万円以上は等号を含むため、税込10万円ちょうどの更新Bは要確認。"}}

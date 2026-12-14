@@ -1,0 +1,20 @@
+[
+  {
+    "name": "ai-se-design",
+    "bundle": "8b5d2e0fd2756b09eecc4e8253b559a49af3e8a5ee417adc0e8dd3a8815b6d07",
+    "code": "8b5d2e0fd2",
+    "masked": "641074079f061b0ab91c1bb06569ca5b350d3224ae2c5df739f1327509d0c533"
+  },
+  {
+    "name": "ai-se-migration",
+    "bundle": "a94e73a907daaf74b080b228f4d0b61ad3ef7002fc4f939b43d8876a0e882ad8",
+    "code": "a94e73a907",
+    "masked": "95b77a1e0a16c4eb72914399968ec26ebc620e88edc95b3d255a34583ea407da"
+  },
+  {
+    "name": "ai-se-skill-factory",
+    "bundle": "1b948ca6494f19ef22189ecabe8d73edeed6aa802806df7d035a8265be936bc9",
+    "code": "1b948ca649",
+    "masked": "83b363c3944d4de3eb6788fefeff58834a30023a3cfa7d541d5674217d3c8d36"
+  }
+]

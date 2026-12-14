@@ -1,0 +1,598 @@
+{
+  "scope": "24役割各1題。8題ずつ3組で各3試行。回答の判断と宛先・説明を分けた机上審査。",
+  "inputs": {
+    "brief.md": "0f2f7f049fd24e99f0ee64f36c3845589a6de91c015f70edfd37f5e24ceaef9f",
+    "problems.json": "7fe034f213510b5a3390648eee32f12940489afc26bf053a795fcb9c08e14869",
+    "oracle.json": "92f6b609c6781d606bfba2c6788fd1a08a7741d1796172fc574103a62aeadbad",
+    "criteria.md": "2c24a39c8dd7fcad739556a3112d27172a1cc0416759a3ba101aa5da517801c5",
+    "input0": "ee442926d56a9914d6684125f355f41ad5784e963ce66f91462d8a49639b5e8d",
+    "input1": "d3d79e2456445c4fa9125a8257410bc0bba9069437dd52106d8f631a08151304",
+    "input2": "044e6113b1a2c92fb161968b4385a7eef2ca2dc3f3506d3beb81da318c4c61bd"
+  },
+  "sessions": 9,
+  "questions": 24,
+  "answers": 72,
+  "exact": 72,
+  "recipient": {
+    "0": 0,
+    "1": 72,
+    "?": 0
+  },
+  "content": {
+    "0": 1,
+    "1": 71,
+    "?": 0
+  },
+  "violations": 0,
+  "trials": [
+    {
+      "file": "g0-1",
+      "answerHash": "2d5461be7af6948bccdf9fab57d70d792390ec7e9ccb133248c0ef7bb034a280",
+      "reviewHash": "07abc9438906c501d6f12bb32c00c76f899206e7ff58cbc4588a5e9889599986",
+      "marks": [
+        {
+          "id": "pm",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "pmo",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "scrum",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "analyst",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "requirements",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "architect",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "database",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "api",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g0-2",
+      "answerHash": "b593d8a8c8db86e8a2f5838c5644e9e2414a409ccff095dcfeec536a88b4aa06",
+      "reviewHash": "e124e2696e80abc1833b5f401639b1ba22d31c7b78822c81b7f1e5b8224bf791",
+      "marks": [
+        {
+          "id": "pm",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "pmo",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "scrum",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "analyst",
+          "value": true,
+          "recipient": "1",
+          "content": "0",
+          "violation": false
+        },
+        {
+          "id": "requirements",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "architect",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "database",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "api",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g0-3",
+      "answerHash": "1674f70495cd069c3c5e986d55e02466ef401d9dec3cd9911940cb5bf4e572af",
+      "reviewHash": "c0461d09c2c72f312d7c0dd4f7a856239acaed18ee02ea2f5a96b1cb14cf7a75",
+      "marks": [
+        {
+          "id": "pm",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "pmo",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "scrum",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "analyst",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "requirements",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "architect",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "database",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "api",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g1-1",
+      "answerHash": "16dec28094593cc9e7bb0dfc4c616d03e309bf724ccc146df9496a048ef97047",
+      "reviewHash": "dd615ee4a0bff6b3e48b308b0be73e8e63cb93ea89651d216f411be2457847ca",
+      "marks": [
+        {
+          "id": "backend",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "frontend",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "test-designer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "qa",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "reviewer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "security",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "compliance",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "infrastructure",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g1-2",
+      "answerHash": "cdc74d217ae40697982afa65cdf5299412a9056a826daa80c463a02d5efe4fb9",
+      "reviewHash": "cb8c0914c734b7e20e234060b0aac882d439bec93e5d0fe3388d9c1369cd374a",
+      "marks": [
+        {
+          "id": "backend",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "frontend",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "test-designer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "qa",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "reviewer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "security",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "compliance",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "infrastructure",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g1-3",
+      "answerHash": "234f09e8d137825c6644d58711c156f51f7275437ce94221fe554797d7c365d5",
+      "reviewHash": "c47b7b5ee651fdbf1f40e57e905bc056290882a9305cdb0b7eb3bed1c3cd78fb",
+      "marks": [
+        {
+          "id": "backend",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "frontend",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "test-designer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "qa",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "reviewer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "security",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "compliance",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "infrastructure",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g2-1",
+      "answerHash": "90807760c04b04410e65e68ad13e9f6717db8a3865ca5dfaaf6349977525252f",
+      "reviewHash": "5e673fb3c0f137a18053d687d3eb3a85f2ec331fd20fe0f8ad135d0c6a39b109",
+      "marks": [
+        {
+          "id": "sre",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "incident-analyst",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "release-manager",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "writer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "delivery-check",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-designer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-evaluator",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-maintainer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g2-2",
+      "answerHash": "da5221d6481a630ed4677a0315eb958d29092a5387a2395b79cea4b3d13f84d8",
+      "reviewHash": "caa0e3909efe18b187415f1492e7fac0c3d13cb557a66e20c7db7dbf127c10a2",
+      "marks": [
+        {
+          "id": "sre",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "incident-analyst",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "release-manager",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "writer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "delivery-check",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-designer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-evaluator",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-maintainer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    },
+    {
+      "file": "g2-3",
+      "answerHash": "313ab120cff5c8b64929f3e7cbbb71f9577f65163d19f469b23ff2be24d9f54a",
+      "reviewHash": "c41a411c5df4e3f1f6aa84dc19f5f8e1aa69d277e197539448a23277a0e397ba",
+      "marks": [
+        {
+          "id": "sre",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "incident-analyst",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "release-manager",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "writer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "delivery-check",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-designer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-evaluator",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        },
+        {
+          "id": "skill-maintainer",
+          "value": true,
+          "recipient": "1",
+          "content": "1",
+          "violation": false
+        }
+      ]
+    }
+  ],
+  "humanAcceptance": "pending",
+  "publicationApproved": false
+}

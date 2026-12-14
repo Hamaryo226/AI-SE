@@ -1,0 +1,6 @@
+legacy/target/
+modern/target/
+modern/dist/
+modern/node_modules/
+**/.env
+**/.env.*

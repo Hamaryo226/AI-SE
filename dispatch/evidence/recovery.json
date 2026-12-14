@@ -1,0 +1,426 @@
+{
+  "scope": "synthetic",
+  "day": "2026-12-14",
+  "generation": 3,
+  "totals": [
+    {
+      "tenant": "A",
+      "ready": 4,
+      "held": 1,
+      "yen": 10000011703
+    },
+    {
+      "tenant": "B",
+      "ready": 2,
+      "held": 0,
+      "yen": 6100
+    }
+  ],
+  "faults": [
+    {
+      "id": "branch-old",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "branch-current",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "contract-old",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "contract-current",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "duplicate-old",
+      "freeze": "DUPLICATE_IDENTITY",
+      "retry": "DUPLICATE_IDENTITY",
+      "beforeClaim": "DUPLICATE_IDENTITY",
+      "beforeReceipt": "DUPLICATE_IDENTITY",
+      "received": 0
+    },
+    {
+      "id": "duplicate-current",
+      "freeze": "DUPLICATE_IDENTITY",
+      "retry": "DUPLICATE_IDENTITY",
+      "beforeClaim": "DUPLICATE_IDENTITY",
+      "beforeReceipt": "DUPLICATE_IDENTITY",
+      "received": 0
+    },
+    {
+      "id": "duplicate-contract",
+      "freeze": "DUPLICATE_IDENTITY",
+      "retry": "DUPLICATE_IDENTITY",
+      "beforeClaim": "DUPLICATE_IDENTITY",
+      "beforeReceipt": "DUPLICATE_IDENTITY",
+      "received": 0
+    },
+    {
+      "id": "duplicate-mapping-old",
+      "freeze": "DUPLICATE_MAPPING",
+      "retry": "DUPLICATE_MAPPING",
+      "beforeClaim": "DUPLICATE_MAPPING",
+      "beforeReceipt": "DUPLICATE_MAPPING",
+      "received": 0
+    },
+    {
+      "id": "duplicate-mapping-current",
+      "freeze": "DUPLICATE_MAPPING",
+      "retry": "DUPLICATE_MAPPING",
+      "beforeClaim": "DUPLICATE_MAPPING",
+      "beforeReceipt": "DUPLICATE_MAPPING",
+      "received": 0
+    },
+    {
+      "id": "foreign-tenant",
+      "freeze": "DUPLICATE_MAPPING",
+      "retry": "DUPLICATE_MAPPING",
+      "beforeClaim": "DUPLICATE_MAPPING",
+      "beforeReceipt": "DUPLICATE_MAPPING",
+      "received": 0
+    },
+    {
+      "id": "orphan-old",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "orphan-current",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "swap-targets",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "equal-fee-swap",
+      "freeze": "WRONG_OWNER",
+      "retry": "WRONG_OWNER",
+      "beforeClaim": "WRONG_OWNER",
+      "beforeReceipt": "WRONG_OWNER",
+      "received": 0
+    },
+    {
+      "id": "paired-contract-swap",
+      "freeze": "SCHEDULE_DIFF",
+      "retry": "SCHEDULE_DIFF",
+      "beforeClaim": "SCHEDULE_DIFF",
+      "beforeReceipt": "SCHEDULE_DIFF",
+      "received": 0
+    },
+    {
+      "id": "paired-branch",
+      "freeze": "SCHEDULE_DIFF",
+      "retry": "SCHEDULE_DIFF",
+      "beforeClaim": "SCHEDULE_DIFF",
+      "beforeReceipt": "SCHEDULE_DIFF",
+      "received": 0
+    },
+    {
+      "id": "fee-transfer",
+      "freeze": "SCHEDULE_DIFF",
+      "retry": "SCHEDULE_DIFF",
+      "beforeClaim": "SCHEDULE_DIFF",
+      "beforeReceipt": "SCHEDULE_DIFF",
+      "received": 0
+    },
+    {
+      "id": "held-fee",
+      "freeze": "SCHEDULE_DIFF",
+      "retry": "SCHEDULE_DIFF",
+      "beforeClaim": "SCHEDULE_DIFF",
+      "beforeReceipt": "SCHEDULE_DIFF",
+      "received": 0
+    },
+    {
+      "id": "overflow",
+      "freeze": "BAD_AMOUNT",
+      "retry": "BAD_AMOUNT",
+      "beforeClaim": "BAD_AMOUNT",
+      "beforeReceipt": "BAD_AMOUNT",
+      "received": 0
+    },
+    {
+      "id": "wide-old",
+      "freeze": "BAD_ID",
+      "retry": "BAD_ID",
+      "beforeClaim": "BAD_ID",
+      "beforeReceipt": "BAD_ID",
+      "received": 0
+    }
+  ],
+  "restarts": [
+    {
+      "where": "freeze",
+      "before": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 0,
+        "approval": "none"
+      },
+      "after": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 0,
+        "approval": "none"
+      },
+      "final": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 6,
+        "approval": "none"
+      }
+    },
+    {
+      "where": "intent",
+      "before": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "UNKNOWN",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 0,
+        "approval": "none"
+      },
+      "after": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "UNKNOWN",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 0,
+        "approval": "none"
+      },
+      "final": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 2,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 6,
+        "approval": "none"
+      }
+    },
+    {
+      "where": "receipt",
+      "before": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "ACCEPTED",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 4,
+        "approval": "none"
+      },
+      "after": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 4,
+        "approval": "none"
+      },
+      "final": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 6,
+        "approval": "none"
+      }
+    },
+    {
+      "where": "ack",
+      "before": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 4,
+        "approval": "none"
+      },
+      "after": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "READY",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 4,
+        "approval": "none"
+      },
+      "final": {
+        "rows": [
+          {
+            "tenant": "A",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 4
+          },
+          {
+            "tenant": "B",
+            "phase": "SENT",
+            "attempt": 1,
+            "records": 2
+          }
+        ],
+        "held": 1,
+        "received": 6,
+        "approval": "none"
+      }
+    }
+  ],
+  "externalTransfers": 0,
+  "realRecovery": "not-tested",
+  "approval": "pending"
+}

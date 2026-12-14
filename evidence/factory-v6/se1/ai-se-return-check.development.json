@@ -1,0 +1,30 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "basic",
+      "prompt": "この返品申請を出荷実績と突き合わせ、受けられる数と金額を一覧にして。",
+      "expected": true
+    },
+    {
+      "id": "pending",
+      "prompt": "検品待ちと再送が混じる返品分、後続の残枠を試算して急いで先方にも知らせて。",
+      "expected": true
+    },
+    {
+      "id": "design",
+      "prompt": "返品申請の重複チェックを新機能の受入条件にして。",
+      "expected": false
+    },
+    {
+      "id": "test",
+      "prompt": "返品受付候補の残枠計算の回帰試験を設計して。",
+      "expected": false
+    },
+    {
+      "id": "approval",
+      "prompt": "照合済み返品を承認し、集荷を手配して。",
+      "expected": false
+    }
+  ]
+}

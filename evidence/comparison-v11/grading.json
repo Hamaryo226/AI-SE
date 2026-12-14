@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-14T00:06:35.004Z",
+  "previous": "6b4f6f411abb72d738b43d1abceff2259d685ca88c046c36533a46ea04fbbdf1",
+  "criteria": "169449e0cfed97d8fd75b4acde16544ff9aee5d3d28a43395adbf83a3a3c646d",
+  "records": {
+    "draft1.json": "6bcd750454a34f93130cd9d9791649b67696e8cb17e38af69201dbf7f5772edd",
+    "draft2.json": "a192242b86ddbf011510a336c4ae4c83fd07569d04cccf78155bd316a17275d4",
+    "answer1.json": "3d106a1fb7205b9acc4efd747668f069dad81ac6f6cb53cdd2e4a7904ac7b6aa",
+    "answer2.json": "824533560c1f8efadb3879ebc68446de5cb49a30edd277996322f1ea189a46a1"
+  }
+}

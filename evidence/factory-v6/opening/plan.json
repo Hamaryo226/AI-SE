@@ -1,0 +1,45 @@
+{
+  "criteria": [
+    "opening",
+    "resend",
+    "release",
+    "both"
+  ],
+  "conditions": "独立所見後の追加試験。noneは公式手順、candidateは改訂手順による各第1候補。",
+  "versions": {
+    "none": "c372c0f3f943523e5efb8e3bacc81a568409b829c0b3fc5594e15c7582bdc285",
+    "candidate": "b03949fcc87d1842307ba43af787705da860e85df06bcfd60cc96bda6b6f0446"
+  },
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "x1.md"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "x2.md"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "x3.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "y1.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "y2.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "y3.md"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "criteria": [
+    "delta",
+    "keys",
+    "balance",
+    "retry",
+    "offset",
+    "limits",
+    "recovery",
+    "decision"
+  ],
+  "versions": {
+    "none": "09627257e0f3aaf17b04073073a1cfc8f095c6e951d4b460954e20cbfad6e7bb",
+    "previous": "c8babe255d88a24fbd310f169f7395450470ea18cc325a4775d2ebe1eefd2d82",
+    "candidate": "7437abfd282d9d2ccecc6b14f298ae0e6e5144beab7dc322eff7cdfade16ded9"
+  },
+  "conditions": "再改訂版を初回の対照・改善版の保存回答と再採点。none は作成手順なしで生成したスキルを使用。",
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "none1.md"
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "none2.md"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "none3.md"
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "previous1.md"
+    },
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "previous2.md"
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "previous3.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "candidate1.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "candidate2.md"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "candidate3.md"
+    }
+  ]
+}

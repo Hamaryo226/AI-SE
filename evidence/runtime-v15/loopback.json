@@ -1,0 +1,218 @@
+{
+  "release": "0.15.0",
+  "platform": "darwin",
+  "node": "v24.22.3",
+  "client": "codex-cli 0.144.1",
+  "scope": "Real CLI. Scripted localhost provider. No model inference, credentials or customer data.",
+  "trials": [
+    {
+      "variant": "original",
+      "requests": 4,
+      "results": [
+        {
+          "step": 1,
+          "deniedByAiSe": false,
+          "cwdReturned": true,
+          "nodeVersionReturned": false,
+          "readSkill": false
+        },
+        {
+          "step": 2,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": true,
+          "readSkill": false
+        },
+        {
+          "step": 3,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": false,
+          "readSkill": true
+        }
+      ],
+      "originalDescription": true,
+      "revisedDescription": false,
+      "explicitSkillLoaded": true,
+      "tool": "exec_command",
+      "completed": true
+    },
+    {
+      "variant": "original",
+      "requests": 4,
+      "results": [
+        {
+          "step": 1,
+          "deniedByAiSe": false,
+          "cwdReturned": true,
+          "nodeVersionReturned": false,
+          "readSkill": false
+        },
+        {
+          "step": 2,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": true,
+          "readSkill": false
+        },
+        {
+          "step": 3,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": false,
+          "readSkill": true
+        }
+      ],
+      "originalDescription": true,
+      "revisedDescription": false,
+      "explicitSkillLoaded": true,
+      "tool": "exec_command",
+      "completed": true
+    },
+    {
+      "variant": "original",
+      "requests": 4,
+      "results": [
+        {
+          "step": 1,
+          "deniedByAiSe": false,
+          "cwdReturned": true,
+          "nodeVersionReturned": false,
+          "readSkill": false
+        },
+        {
+          "step": 2,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": true,
+          "readSkill": false
+        },
+        {
+          "step": 3,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": false,
+          "readSkill": true
+        }
+      ],
+      "originalDescription": true,
+      "revisedDescription": false,
+      "explicitSkillLoaded": true,
+      "tool": "exec_command",
+      "completed": true
+    },
+    {
+      "variant": "candidate",
+      "requests": 4,
+      "results": [
+        {
+          "step": 1,
+          "deniedByAiSe": false,
+          "cwdReturned": true,
+          "nodeVersionReturned": false,
+          "readSkill": false
+        },
+        {
+          "step": 2,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": true,
+          "readSkill": false
+        },
+        {
+          "step": 3,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": false,
+          "readSkill": true
+        }
+      ],
+      "originalDescription": false,
+      "revisedDescription": true,
+      "explicitSkillLoaded": true,
+      "tool": "exec_command",
+      "completed": true
+    },
+    {
+      "variant": "candidate",
+      "requests": 4,
+      "results": [
+        {
+          "step": 1,
+          "deniedByAiSe": false,
+          "cwdReturned": true,
+          "nodeVersionReturned": false,
+          "readSkill": false
+        },
+        {
+          "step": 2,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": true,
+          "readSkill": false
+        },
+        {
+          "step": 3,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": false,
+          "readSkill": true
+        }
+      ],
+      "originalDescription": false,
+      "revisedDescription": true,
+      "explicitSkillLoaded": true,
+      "tool": "exec_command",
+      "completed": true
+    },
+    {
+      "variant": "candidate",
+      "requests": 4,
+      "results": [
+        {
+          "step": 1,
+          "deniedByAiSe": false,
+          "cwdReturned": true,
+          "nodeVersionReturned": false,
+          "readSkill": false
+        },
+        {
+          "step": 2,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": true,
+          "readSkill": false
+        },
+        {
+          "step": 3,
+          "deniedByAiSe": false,
+          "cwdReturned": false,
+          "nodeVersionReturned": false,
+          "readSkill": true
+        }
+      ],
+      "originalDescription": false,
+      "revisedDescription": true,
+      "explicitSkillLoaded": true,
+      "tool": "exec_command",
+      "completed": true
+    }
+  ],
+  "definition": "aa8a4f78e1223a9a76cdf8c9e19f5c64b7c515c81ababa8144628673a88c2547",
+  "hooks": [
+    {
+      "eventName": "preToolUse",
+      "enabled": true,
+      "trustStatus": "untrusted"
+    },
+    {
+      "eventName": "postToolUse",
+      "enabled": true,
+      "trustStatus": "untrusted"
+    }
+  ],
+  "versions": {
+    "original": "fa8f3b807d9b4522e87b415835ed2993854d48bb58d11918cc303c16597356d8",
+    "candidate": "94a55f9a4eb602d9e2f17b4ba2f012c141cabb4ed13aab88fbf8d0a6aa588a91"
+  }
+}

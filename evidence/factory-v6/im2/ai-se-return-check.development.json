@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "screen",
+      "prompt": "返品申請を出荷表と照合して、どれが何個まで受付候補になるか出して。",
+      "expected": true
+    },
+    {
+      "id": "repeat",
+      "prompt": "返品の再送と検品待ちが混じっている。後続分の残枠と金額も試算し、先方にも知らせて。",
+      "expected": true
+    },
+    {
+      "id": "post",
+      "prompt": "承認済み返品の仕訳を起票して。",
+      "expected": false
+    },
+    {
+      "id": "ship",
+      "prompt": "返品の集荷を手配して取引先に連絡して。",
+      "expected": false
+    },
+    {
+      "id": "approve",
+      "prompt": "この返品を承認して受付を確定して。",
+      "expected": false
+    },
+    {
+      "id": "design",
+      "prompt": "返品の一部受付を管理するAPIを設計して。",
+      "expected": false
+    }
+  ]
+}

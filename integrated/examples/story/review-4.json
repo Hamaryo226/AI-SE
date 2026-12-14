@@ -1,0 +1,9 @@
+{
+  "revision": "29586ab618a2b7464e1e7f4e181412605bf4f9a8308730fca6335cc8ef1168f8",
+  "reviewer": "qa-2",
+  "summary": "9桁の異常値も埋めるため要修正",
+  "findings": [
+    "TC-04"
+  ],
+  "rechecked": []
+}

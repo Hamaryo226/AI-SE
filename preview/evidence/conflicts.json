@@ -1,0 +1,453 @@
+{
+  "criterion": "A06.4",
+  "scope": "synthetic-xlsx-local",
+  "total": 18,
+  "applied": 8,
+  "held": 10,
+  "sourceOverwrites": 0,
+  "outputsWhileHeld": 0,
+  "cases": [
+    {
+      "id": "unchanged",
+      "authority": "excel",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "structured": "dc27cc6a9ef732779164dd66a10441a23cedb1f897a63b2af6c5b6521f648a64"
+      },
+      "changed": {
+        "excel": [],
+        "structured": []
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "d4908a16129e51d44b10b3f627803444e5de7614b980f07f7c17646442dba896"
+    },
+    {
+      "id": "excelOnly",
+      "authority": "excel",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "7f89eb4229d76a33fa7f515a2abecefdd290fc4df18695c67b7cea7d48933dc3"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": []
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "3dee3e993e5ffc54fc9e66d09b93ec2fcf4e7007e735d57a3e6cebd61ce4f012"
+    },
+    {
+      "id": "structuredOnly",
+      "authority": "excel",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "structured": "4902eaa880e01e78e51684b646b9bf291c81a45d54b0682287f88d8f0228e6ad"
+      },
+      "changed": {
+        "excel": [],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": [
+          "C8"
+        ]
+      }
+    },
+    {
+      "id": "agreement",
+      "authority": "excel",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "bea42ab7876965d927d1868da29711b6b11a9296eb826766c4cb9ab7b54199de"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "3dee3e993e5ffc54fc9e66d09b93ec2fcf4e7007e735d57a3e6cebd61ce4f012"
+    },
+    {
+      "id": "collision",
+      "authority": "excel",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "df03c92e15913635c8b8c82f3592bba51ee2ee86f76dd18bd9473dbab7f4a7f9"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [
+          "C8"
+        ],
+        "nonAuthority": []
+      }
+    },
+    {
+      "id": "separate",
+      "authority": "excel",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "becce9a634fa34718c0651996d3570e729894711abb312cc90c4f4c6999eb291"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "D16"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": [
+          "D16"
+        ]
+      }
+    },
+    {
+      "id": "mixed",
+      "authority": "excel",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "1fd72dceffb885086c532e9b4ac371c12b7b30654c8cea45d63add41d8ec0cb7",
+        "structured": "357712fd2979b2c4aea4f13c5291d7ffaa9412b44907a15bc1893c1d9a586074"
+      },
+      "changed": {
+        "excel": [
+          "C8",
+          "D16",
+          "D17",
+          "D25"
+        ],
+        "structured": [
+          "C8",
+          "D16",
+          "B25",
+          "D25"
+        ]
+      },
+      "conflicts": {
+        "both": [
+          "C8",
+          "D16"
+        ],
+        "nonAuthority": [
+          "B25"
+        ]
+      }
+    },
+    {
+      "id": "recheck",
+      "authority": "excel",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "236ecfc8aa2b7e65a3a57a1679041f6977f4aa85eb440e9370fb4ca672491ffb",
+        "structured": "2bf934347e91f12c68159042e3b8c85b38e045e86ef6527bde2db98b65b8480e"
+      },
+      "changed": {
+        "excel": [
+          "C8",
+          "D16",
+          "D17",
+          "B25",
+          "D25"
+        ],
+        "structured": [
+          "C8",
+          "D16",
+          "B25",
+          "D25"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "613703f1c2b17fc6ab85d18a72d27d05043040ca670ee215136a38123026aafb"
+    },
+    {
+      "id": "recurrence",
+      "authority": "excel",
+      "status": "hold",
+      "sha256": {
+        "base": "236ecfc8aa2b7e65a3a57a1679041f6977f4aa85eb440e9370fb4ca672491ffb",
+        "excel": "9b615641a23ba3f21c0eea1cad792c827a2e0c890e488eaa6262eb8fb69e33a0",
+        "structured": "9e52b0e3805b0393abc1ac34389478b461ad30d06374e4a6a809488498a663ab"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [
+          "C8"
+        ],
+        "nonAuthority": []
+      }
+    },
+    {
+      "id": "unchanged",
+      "authority": "structured",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "structured": "dc27cc6a9ef732779164dd66a10441a23cedb1f897a63b2af6c5b6521f648a64"
+      },
+      "changed": {
+        "excel": [],
+        "structured": []
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3"
+    },
+    {
+      "id": "excelOnly",
+      "authority": "structured",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "7f89eb4229d76a33fa7f515a2abecefdd290fc4df18695c67b7cea7d48933dc3"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": []
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": [
+          "C8"
+        ]
+      }
+    },
+    {
+      "id": "structuredOnly",
+      "authority": "structured",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "structured": "4902eaa880e01e78e51684b646b9bf291c81a45d54b0682287f88d8f0228e6ad"
+      },
+      "changed": {
+        "excel": [],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "1f8e09761ff6c8edc0a1fbea207e32b3670bd164db6878862901cd0aab29f7f7"
+    },
+    {
+      "id": "agreement",
+      "authority": "structured",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "bea42ab7876965d927d1868da29711b6b11a9296eb826766c4cb9ab7b54199de"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335"
+    },
+    {
+      "id": "collision",
+      "authority": "structured",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "df03c92e15913635c8b8c82f3592bba51ee2ee86f76dd18bd9473dbab7f4a7f9"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [
+          "C8"
+        ],
+        "nonAuthority": []
+      }
+    },
+    {
+      "id": "separate",
+      "authority": "structured",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "c3fc2386ed105f818fbfe1be9edc32834e285e96d48f5082b1aeb724e5a21335",
+        "structured": "becce9a634fa34718c0651996d3570e729894711abb312cc90c4f4c6999eb291"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "D16"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": [
+          "C8"
+        ]
+      }
+    },
+    {
+      "id": "mixed",
+      "authority": "structured",
+      "status": "hold",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "1fd72dceffb885086c532e9b4ac371c12b7b30654c8cea45d63add41d8ec0cb7",
+        "structured": "357712fd2979b2c4aea4f13c5291d7ffaa9412b44907a15bc1893c1d9a586074"
+      },
+      "changed": {
+        "excel": [
+          "C8",
+          "D16",
+          "D17",
+          "D25"
+        ],
+        "structured": [
+          "C8",
+          "D16",
+          "B25",
+          "D25"
+        ]
+      },
+      "conflicts": {
+        "both": [
+          "C8",
+          "D16"
+        ],
+        "nonAuthority": [
+          "D17"
+        ]
+      }
+    },
+    {
+      "id": "recheck",
+      "authority": "structured",
+      "status": "ready",
+      "sha256": {
+        "base": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+        "excel": "6a3fd45083c6e5054d6d04e9aefb22597880d90a4da4b7883f9f894847b6f9e3",
+        "structured": "cf7d2eacb705cb5281743b0907e8487eab3daeaefae92ba0a936e54b66774eb8"
+      },
+      "changed": {
+        "excel": [
+          "C8",
+          "D16",
+          "D17",
+          "D25"
+        ],
+        "structured": [
+          "C8",
+          "D16",
+          "D17",
+          "B25",
+          "D25"
+        ]
+      },
+      "conflicts": {
+        "both": [],
+        "nonAuthority": []
+      },
+      "savedSHA256": "236ecfc8aa2b7e65a3a57a1679041f6977f4aa85eb440e9370fb4ca672491ffb"
+    },
+    {
+      "id": "recurrence",
+      "authority": "structured",
+      "status": "hold",
+      "sha256": {
+        "base": "236ecfc8aa2b7e65a3a57a1679041f6977f4aa85eb440e9370fb4ca672491ffb",
+        "excel": "9b615641a23ba3f21c0eea1cad792c827a2e0c890e488eaa6262eb8fb69e33a0",
+        "structured": "9e52b0e3805b0393abc1ac34389478b461ad30d06374e4a6a809488498a663ab"
+      },
+      "changed": {
+        "excel": [
+          "C8"
+        ],
+        "structured": [
+          "C8"
+        ]
+      },
+      "conflicts": {
+        "both": [
+          "C8"
+        ],
+        "nonAuthority": []
+      }
+    }
+  ],
+  "office": "not-assessed",
+  "humanAcceptance": "pending"
+}

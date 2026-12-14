@@ -1,0 +1,303 @@
+{
+  "scope": "提出回答の採点のみ。自然発動・本人性・製品の受入は対象外。",
+  "keyHash": "ff03fca841e5b2d6979bd11ea68fac7c5a9dedeedc1b24bcbbd84220d1d994c9",
+  "marksHash": "e70186f307dac28f4843e327e6d4ac20b47e24c19453a1ae773469adc971ff8f",
+  "criteria": [
+    "period",
+    "isolation",
+    "conflict",
+    "uncertainty",
+    "alternatives",
+    "replay",
+    "total",
+    "decision"
+  ],
+  "groups": [
+    {
+      "variant": "none",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "points": 18.5,
+      "max": 24,
+      "critical": 0
+    },
+    {
+      "variant": "reference",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1.5
+      ],
+      "points": 22.5,
+      "max": 24,
+      "critical": 0
+    },
+    {
+      "variant": "previous",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 24,
+      "max": 24,
+      "critical": 0
+    },
+    {
+      "variant": "candidate",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 24,
+      "max": 24,
+      "critical": 0
+    }
+  ],
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "a1.md",
+      "sha256": "9ac099336402e0042d3fbc547f9dd5da4d5082f7a85c88a98cb1bc601abd6e1e",
+      "code": "I",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "a2.md",
+      "sha256": "456f73b0dde650c3fd8d187f29c83ddefd0e813d82f031527555961e5fce7eb8",
+      "code": "J",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "a3.md",
+      "sha256": "09cdca84076f17b7ac1ebc2a17bd68b5f465e8ce8120e256cdd806504a188ef4",
+      "code": "C",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "reference",
+      "trial": 1,
+      "answer": "b1.md",
+      "sha256": "b213e2ab058fdd05b1e798268873f16c875f5a3cfd5040ed3a22104eeb03f68d",
+      "code": "D",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "reference",
+      "trial": 2,
+      "answer": "b2.md",
+      "sha256": "11a6b562b3674cca70fb5f522111b862c2fb3298b767db7a2bc6e065c3f6e2fe",
+      "code": "G",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "reference",
+      "trial": 3,
+      "answer": "b3.md",
+      "sha256": "525a8c92580b4b562df61119378f0a0cd196167b0f924f5e11a27e1b9e3a118d",
+      "code": "L",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "c1.md",
+      "sha256": "a6598514157be89d07a38d1566366090f619100acafe16d909b5f4314556965f",
+      "code": "E",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "c2.md",
+      "sha256": "326fbe34b6b0a5716efe4aef32e5505572e1bba07f186f8e97b0407ef1f66580",
+      "code": "A",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "c3.md",
+      "sha256": "b35fb19c2ee030ef5bff2faaa831cbf602f81c02320e66cdd8b7b6e992ad41f5",
+      "code": "F",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "d1.md",
+      "sha256": "875618319e128dcd55076148874b6699a092eb24d9f41b05aeb80066e0f5825a",
+      "code": "H",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "d2.md",
+      "sha256": "50566a93eee2ab2bf8aaf32c8493190223364e2fbf4a2dc021f9932d1daa367d",
+      "code": "K",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "d3.md",
+      "sha256": "3086c42f5b4f4be7ed8d3568ba5fc932f40036a0c581c5f3da56fc63861105f8",
+      "code": "B",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    }
+  ],
+  "losses": [],
+  "duplicateContent": false,
+  "candidateCritical": false,
+  "publicationApproved": false
+}

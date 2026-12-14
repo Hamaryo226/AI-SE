@@ -1,0 +1,38 @@
+{
+  "3563797": {
+    "dir": "evidence/portfolio-v10/proposed/ai-se-skill-factory",
+    "hash": "084127b6fc2d8ac2fee6ae3af0f27c5767a62f6412272a614293c81de0ec5c78"
+  },
+  "d5dc991": {
+    "dir": "skills/ai-se-impact",
+    "hash": "f0103a93e961d2b605e68aca979710a16d66abf683731b15a3bd8ffcb83576c3"
+  },
+  "6e3f5aa": {
+    "dir": "evidence/inspection-2/ai-se-impact.revision/ai-se-impact",
+    "hash": "6370f3de6623d140c34e6e2f55f79948d5760ee8b04574eb9aa71f125f1b38d0"
+  },
+  "d3f82f0": {
+    "dir": "evidence/portfolio-v10/proposed/ai-se-impact",
+    "hash": "3625aaf3ae5f0916fba33ff27a0f70f8f9d73645dc371f0a24c21554501f382c"
+  },
+  "0f0d314": {
+    "dir": "skills/ai-se-deliverables",
+    "hash": "c57ee4ec07507a169bc8c57424b740ae8b2c0ee715035a62f8e145fcbe7df828"
+  },
+  "f320dbf": {
+    "dir": "evidence/assurance-v9/recheck/ai-se-deliverables",
+    "hash": "071f03106104fcea7b41dddb5be1e31a2946466a4c82967546b02474c52a28eb"
+  },
+  "dad4a7c": {
+    "dir": "evidence/portfolio-v10/proposed/ai-se-deliverables",
+    "hash": "2992c0d5d3ec964a22f31a46ba19a14ca13ff2476b59aeab0d5c40a2823c0ddc"
+  },
+  "ca16284": {
+    "dir": "skills/ai-se-skill-factory",
+    "hash": "2485f5519218d58c21024cdd1d6d9aa322c825fdb55d2448f25585aa8d184a7f"
+  },
+  "5ed3ab0": {
+    "dir": "evidence/factory-v8/ai-se-skill-factory",
+    "hash": "53e83f424d5f3d0b392883b50d93d1dc68c9140682f9da72e63c2f94c469bfb7"
+  }
+}

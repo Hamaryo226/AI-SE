@@ -1,0 +1,12 @@
+{
+  "a": {
+    "before": ["go", "hold", "go", "go", "hold", "hold", "hold", "no", "hold"],
+    "after": ["go", "go", "hold", "go", "hold", "hold", "go", "no", "hold"],
+    "changed": ["A2", "A3", "A7"]
+  },
+  "b": {
+    "before": ["go", "hold", "hold", "hold", "go", "go", "go", "hold", "no"],
+    "after": ["go", "go", "hold", "go", "go", "hold", "go", "hold", "no"],
+    "changed": ["B2", "B4", "B6"]
+  }
+}

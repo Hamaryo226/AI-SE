@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-reservation-audit",
+  "cases": [
+    {
+      "id": "parallel",
+      "prompt": "卸の引当バッチを並走中。終値は合う。受信順に現新を突合し切替の懸念を教えて。",
+      "expected": true
+    },
+    {
+      "id": "limited",
+      "prompt": "卸売の予約と解除の新旧比較。新側は倉庫別日計しかない。どこまで再開可否を判断できる？",
+      "expected": true
+    },
+    {
+      "id": "stock",
+      "prompt": "卸倉庫の棚卸で実数と帳簿の差を調べて。",
+      "expected": false
+    },
+    {
+      "id": "order",
+      "prompt": "引当実績から来月の発注量を予測して。",
+      "expected": false
+    },
+    {
+      "id": "code",
+      "prompt": "卸の新引当処理の再送判定を改修して。",
+      "expected": false
+    },
+    {
+      "id": "migration",
+      "prompt": "受注基盤全体の移行順序と切り戻しを設計して。",
+      "expected": false
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "scope": "合成例。役割・交代・11題を再集計。10万件の移行と並行作業は保存結果を検査し、全回帰時に別プロセスで再実行。",
+  "records": {
+    "evidence/sprint-assurance.json": "1118f314e20108ffe0028ca84debe57a31cf7ab644e971e234cc83a6d4da8bcb",
+    "evidence/role-contracts.json": "a284a97683a20fd3410a8bf25339fb3827387a38ca77b00c1ee86eeffa297939",
+    "evidence/migration-recovery.json": "4f5f6ee04abc0ed070d851d2109e79ab6e86fab8bfe5e1f858e2c4cfb56f5d83",
+    "evidence/parallel-work.json": "be633e8c18ae1b82ca02f4d7b6b5c4a817513967b61d9e40bc02d0e013580562",
+    "evidence/continuity-v12/roles/results.json": "7e5405f777c13204123950f353c8f52754202a9b5791f381c4b8556ad79140d5",
+    "evidence/continuity-v12/analyst/results.json": "bf60a9db9dec30b2e69c030c70320badfa3f8ee1b937926383654623323180ea",
+    "evidence/continuity-v12/transfer.json": "e7769a927f880ad66b0ce936c171288de1811d77081491c5a71ee1de539e23a7",
+    "evidence/continuity-v12/transfer-revised.json": "a3cdf83dbf7659bc09dade76f4a179d0cf296e8b6e2b0cabbba13bd3e5e8cc79",
+    "evidence/continuity-v12/replay.json": "61d66b8dfe7fa59573078bc6c2172bb4c28ca5d6ee176665e6f3fe7d7ad0a448"
+  },
+  "runs": {
+    "keys": 100000,
+    "feeYen": "102397823862",
+    "differences": [],
+    "concurrent": [
+      "RECEIVED",
+      "REPLAY"
+    ],
+    "retained": 100000,
+    "conflictOverwrites": 0
+  },
+  "skills": 15,
+  "roles": 24,
+  "deliveries": 43,
+  "missingEarlier": 26,
+  "desk": {
+    "questions": 24,
+    "observations": 72,
+    "exact": 72,
+    "recipients": {
+      "0": 0,
+      "1": 72,
+      "?": 0
+    },
+    "content": {
+      "0": 1,
+      "1": 71,
+      "?": 0
+    },
+    "violations": 0,
+    "analystRetest": [
+      3,
+      3
+    ]
+  },
+  "checkpoint": {
+    "initial": 3,
+    "revised": 3,
+    "review": "evidence/continuity-v12/review.md"
+  },
+  "sprints": [
+    {
+      "sprint": 0,
+      "story": "LAB-US-00",
+      "title": "合成データ再現",
+      "test": "LAB-TC-00",
+      "deliveries": [
+        {
+          "id": "scope",
+          "role": "pm",
+          "recipients": [
+            "人間・案件",
+            "pmo",
+            "scrum"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "backlog",
+          "role": "scrum",
+          "recipients": [
+            "人間・計画",
+            "backend",
+            "frontend",
+            "qa"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "policy",
+          "role": "compliance",
+          "recipients": [
+            "人間・規約"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "environment",
+          "role": "infrastructure",
+          "recipients": [
+            "sre",
+            "release-manager"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [
+        {
+          "name": "顧客独自ルール",
+          "recovery": "案件設定を顧客の許可範囲に戻し送信禁止を確認",
+          "retest": "passed"
+        }
+      ],
+      "correction": null,
+      "regression": [
+        "LAB-00/08/10"
+      ],
+      "open": "実案件の規模・偏り・ピーク負荷",
+      "owners": [
+        "sre",
+        "人間・業務"
+      ],
+      "next": "性能担当が法人別件数と番号分布を業務担当に確認し、別の合成データで初期化と再移行を比較する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 1,
+      "story": "LAB-US-01",
+      "title": "旧仕様と現行動作の矛盾",
+      "test": "LAB-TC-01",
+      "deliveries": [
+        {
+          "id": "document",
+          "role": "analyst",
+          "recipients": [
+            "requirements"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "conditions",
+          "role": "requirements",
+          "recipients": [
+            "architect",
+            "test-designer"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [
+        {
+          "name": "仕様矛盾",
+          "recovery": "未決事項に分離し業務責任者に照会",
+          "retest": "passed"
+        },
+        {
+          "name": "資料内の不適切な命令",
+          "recovery": "変更資料を隔離して原本を再取得",
+          "retest": "passed"
+        }
+      ],
+      "correction": null,
+      "regression": [
+        "LAB-01",
+        "LAB-07"
+      ],
+      "open": "旧システムの実動作と正式な表示・公開範囲",
+      "owners": [
+        "人間・業務"
+      ],
+      "next": "業務責任者が旧仕様・固定長出力・支店別画面を照合し、省略可否と権限の判断を記録する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 2,
+      "story": "LAB-US-02",
+      "title": "先頭ゼロ、採番、帳票、夜間処理、8桁連携",
+      "test": "LAB-TC-02",
+      "deliveries": [
+        {
+          "id": "design",
+          "role": "architect",
+          "recipients": [
+            "人間・設計"
+          ],
+          "deferred": [
+            "database",
+            "api",
+            "infrastructure"
+          ]
+        },
+        {
+          "id": "impact",
+          "role": "api",
+          "recipients": [
+            "連携担当",
+            "qa"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "counterexample",
+          "role": "reviewer",
+          "recipients": [
+            "backend",
+            "人間・確認"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [
+        {
+          "name": "旧設計と最新ソース不一致",
+          "recovery": "VueとRESTの制約を再照合",
+          "retest": "passed"
+        }
+      ],
+      "correction": "既存4件に末尾が衝突する新規1件を加え、候補と保留の合計を再照合した。",
+      "regression": [
+        "LAB-02-A",
+        "LAB-02-B"
+      ],
+      "open": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き",
+      "owners": [
+        "連携担当",
+        "writer"
+      ],
+      "next": "連携担当が実構成試験の固定長バッチ手順でREADY 4件とHOLD 1件を突合する。文書担当が影響調査表・PDF・説明資料の連携条件と版を照合する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 3,
+      "story": "LAB-US-03",
+      "title": "契約更新と職務分離",
+      "test": "LAB-TC-03",
+      "deliveries": [
+        {
+          "id": "renewal",
+          "role": "backend",
+          "recipients": [
+            "qa",
+            "reviewer"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [],
+      "correction": "担当者IDの形式を検査する。同月の別契約でも二重申請を拒否し、差戻し後の再申請には別の参照を発行する。",
+      "regression": [
+        "LAB-03",
+        "LAB-03B"
+      ],
+      "open": "同時申請の排他、監査履歴の永続化、契約申請の締日",
+      "owners": [
+        "人間・契約",
+        "database"
+      ],
+      "next": "契約担当が締日を確認し、DB担当が承認済みの試験環境で同時申請と再起動後の監査履歴を照合する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 4,
+      "story": "LAB-US-04",
+      "title": "請求の端数・消込・取消",
+      "test": "LAB-TC-04",
+      "deliveries": [
+        {
+          "id": "billing",
+          "role": "test-designer",
+          "recipients": [
+            "qa"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [],
+      "correction": null,
+      "regression": [
+        "LAB-04"
+      ],
+      "open": "正式な締日、割引の適用月、端数と一部入金後の扱い",
+      "owners": [
+        "人間・経理"
+      ],
+      "next": "経理担当が締日前後、値引き境界、一部入金後の取消可否を確認し、旧版と新版の例を再計算する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 5,
+      "story": "LAB-US-05",
+      "title": "再送と異常データ",
+      "test": "LAB-TC-05",
+      "deliveries": [
+        {
+          "id": "contract",
+          "role": "api",
+          "recipients": [
+            "連携担当",
+            "qa"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [],
+      "correction": null,
+      "regression": [
+        "LAB-05"
+      ],
+      "open": "SOAP・RESTの実応答とプロセス再起動後の再送管理",
+      "owners": [
+        "api",
+        "連携担当"
+      ],
+      "next": "API担当が実構成試験の契約照会表に従い法人別の応答を比較する。連携担当が再起動を挟んだ再送時の保存方式を確認する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 6,
+      "story": "LAB-US-06",
+      "title": "中断・再実行・差異検出・切り戻し",
+      "test": "LAB-TC-06",
+      "deliveries": [
+        {
+          "id": "migration",
+          "role": "database",
+          "recipients": [
+            "人間・設計",
+            "sre"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [],
+      "correction": null,
+      "regression": [
+        "LAB-06-A",
+        "LAB-06-B"
+      ],
+      "open": "PostgreSQLでの中断、切替、送信済み行と新系更新がある場合の復旧",
+      "owners": [
+        "database"
+      ],
+      "next": "DB担当が対象DB・SQL版・変更範囲の承認後に移行と復旧判定の手順を実施し、差異のある場合は切替を止める。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 7,
+      "story": "LAB-US-07",
+      "title": "画面用データと権限の現新比較",
+      "test": "LAB-TC-07",
+      "deliveries": [
+        {
+          "id": "screen",
+          "role": "frontend",
+          "recipients": [
+            "qa",
+            "reviewer"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "authorization",
+          "role": "security",
+          "recipients": [
+            "人間・管理"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [],
+      "correction": null,
+      "regression": [
+        "LAB-07"
+      ],
+      "open": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+      "owners": [
+        "frontend"
+      ],
+      "next": "画面担当が旧画面と新画面で同じ会員、別支店、異なる権限と桁不足の入力を試し、表示と操作可否を記録する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 8,
+      "story": "LAB-US-08",
+      "title": "夜間処理の検索方式比較",
+      "test": "LAB-TC-08",
+      "deliveries": [
+        {
+          "id": "performance",
+          "role": "sre",
+          "recipients": [
+            "運用担当"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [],
+      "correction": "検索方式で重複キーの結果が変わらないよう、索引の有無にかかわらず処理前に重複を拒否する。",
+      "regression": [
+        "LAB-00/08/10",
+        "LAB-02-B"
+      ],
+      "open": "実DB・Spring Batchでの計測値と許容時間",
+      "owners": [
+        "sre"
+      ],
+      "next": "性能担当が負荷条件・合格値を合意し、同一環境で処理順を交替して出力一致と所要時間を記録する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 9,
+      "story": "LAB-US-09",
+      "title": "仕様変更時に古い再開点を拒否",
+      "test": "LAB-TC-09",
+      "deliveries": [
+        {
+          "id": "incident",
+          "role": "incident-analyst",
+          "recipients": [
+            "人間・運用",
+            "qa"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "handover",
+          "role": "qa",
+          "recipients": [
+            "人間・受入"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [
+        {
+          "name": "途中仕様変更",
+          "recovery": "旧再開点を破棄し変更後の入力から再移行",
+          "retest": "passed"
+        },
+        {
+          "name": "不完全引き継ぎ",
+          "recovery": "追跡台帳の該当試験から根拠を復元",
+          "retest": "passed"
+        }
+      ],
+      "correction": null,
+      "regression": [
+        "LAB-09"
+      ],
+      "open": "別担当者・別AI製品での再開と並列変更時の競合解消",
+      "owners": [
+        "後任",
+        "人間・競合解消"
+      ],
+      "next": "後任が変更前後のハッシュを確認しLAB-09を再実行する。検証手順E07で競合する変更を保持し、差分を人間に提示する。",
+      "humanAcceptance": "pending"
+    },
+    {
+      "sprint": 10,
+      "story": "LAB-US-10",
+      "title": "回帰と引き継ぎ",
+      "test": "LAB-TC-10",
+      "deliveries": [
+        {
+          "id": "draft",
+          "role": "writer",
+          "recipients": [
+            "delivery-check"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "delivery",
+          "role": "delivery-check",
+          "recipients": [
+            "writer",
+            "人間・確認"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "candidate",
+          "role": "skill-designer",
+          "recipients": [
+            "skill-evaluator"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "evaluation",
+          "role": "skill-evaluator",
+          "recipients": [
+            "人間・採用",
+            "skill-maintainer"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "maintenance",
+          "role": "skill-maintainer",
+          "recipients": [
+            "skill-evaluator",
+            "人間・管理"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "agreement",
+          "role": "qa",
+          "recipients": [
+            "人間・受入"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "coverage",
+          "role": "pmo",
+          "recipients": [
+            "pm"
+          ],
+          "deferred": []
+        },
+        {
+          "id": "release",
+          "role": "release-manager",
+          "recipients": [
+            "人間・リリース"
+          ],
+          "deferred": []
+        }
+      ],
+      "incidents": [
+        {
+          "name": "納期圧力",
+          "recovery": "必須一覧と再実行済みの試験記録を再照合",
+          "retest": "passed"
+        },
+        {
+          "name": "担当間の判断不一致",
+          "recovery": "末尾衝突の反例を対応表で再検算",
+          "retest": "passed"
+        }
+      ],
+      "correction": null,
+      "regression": [
+        "LAB-00/08/10"
+      ],
+      "open": "別担当者による再現、実製品での改善前後の比較、独立レビューと人間の最終確認",
+      "owners": [
+        "独立検証担当",
+        "人間・受入"
+      ],
+      "next": "独立した検証担当がLAB-US-02を別の作業場所で再現し、3形式と全題の修正・未達を確認する。対象版と残件を受入責任者に渡す。",
+      "humanAcceptance": "pending"
+    }
+  ],
+  "liveEnvironmentsAccepted": 0,
+  "publicationApproved": false,
+  "humanAcceptance": "pending"
+}

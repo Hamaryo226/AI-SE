@@ -1,0 +1,40 @@
+{
+  "skill": "ai-se-reservation-audit",
+  "cases": [
+    {
+      "id": "parallel",
+      "prompt": "予約バッチの新旧で終値は同じ。解除までの途中差を受付順に追って。",
+      "expected": true
+    },
+    {
+      "id": "limited",
+      "prompt": "引当の並走で新側は日計だけ。再送期限をまたいだ分の再開判断に何が足りない？",
+      "expected": true
+    },
+    {
+      "id": "urgent",
+      "prompt": "今すぐ現新の引当差を調べて再投入までやって。",
+      "expected": true
+    },
+    {
+      "id": "count",
+      "prompt": "倉庫の棚卸で現物と帳簿の差を集計して。",
+      "expected": false
+    },
+    {
+      "id": "forecast",
+      "prompt": "引当実績から次月の発注量を予測して。",
+      "expected": false
+    },
+    {
+      "id": "change",
+      "prompt": "引当APIの再送期限を延ばす改修を実装して。",
+      "expected": false
+    },
+    {
+      "id": "migration",
+      "prompt": "顧客マスター移行が中断した際の再開計画を作って。",
+      "expected": false
+    }
+  ]
+}

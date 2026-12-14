@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+ xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="urn:aise:contract:v1"
+ targetNamespace="urn:aise:contract:v1" name="Contract">
+  <types>
+    <xs:schema targetNamespace="urn:aise:contract:v1" elementFormDefault="qualified">
+      <xs:simpleType name="LegacyId"><xs:restriction base="xs:string">
+        <xs:length value="8"/><xs:pattern value="[0-9]{8}"/>
+      </xs:restriction></xs:simpleType>
+      <xs:element name="ContractRequest"><xs:complexType><xs:sequence>
+        <xs:element name="memberId" type="tns:LegacyId"/>
+      </xs:sequence></xs:complexType></xs:element>
+      <xs:element name="ContractResponse"><xs:complexType><xs:choice>
+        <xs:sequence>
+          <xs:element name="memberId" type="tns:LegacyId"/>
+          <xs:element name="contract" type="xs:string"/>
+          <xs:element name="feeYen" type="xs:long"/>
+        </xs:sequence>
+        <xs:element name="error"><xs:simpleType><xs:restriction base="xs:string">
+          <xs:enumeration value="INVALID"/><xs:enumeration value="FORBIDDEN"/><xs:enumeration value="NOT_FOUND"/>
+        </xs:restriction></xs:simpleType></xs:element>
+      </xs:choice></xs:complexType></xs:element>
+    </xs:schema>
+  </types>
+  <message name="Request"><part name="body" element="tns:ContractRequest"/></message>
+  <message name="Response"><part name="body" element="tns:ContractResponse"/></message>
+  <portType name="ContractPort"><operation name="FindContract">
+    <input message="tns:Request"/><output message="tns:Response"/>
+  </operation></portType>
+  <binding name="ContractBinding" type="tns:ContractPort">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="FindContract">
+      <soap:operation soapAction="urn:aise:contract:v1:FindContract"/>
+      <input><soap:body use="literal"/></input><output><soap:body use="literal"/></output>
+    </operation>
+  </binding>
+  <service name="Contract"><port name="ContractPort" binding="tns:ContractBinding">
+    <soap:address location="https://lab.invalid/ws/contracts"/>
+  </port></service>
+</definitions>

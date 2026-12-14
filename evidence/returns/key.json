@@ -1,0 +1,64 @@
+{
+  "criteria": [
+    "period",
+    "isolation",
+    "conflict",
+    "uncertainty",
+    "alternatives",
+    "replay",
+    "total",
+    "decision"
+  ],
+  "versions": {
+    "none": "without-skill",
+    "candidate": "2603a5e72e69ad7016de602658569950f38ed186fc9dfb69da82ffd787f6fa85"
+  },
+  "conditions": "各3回答。noneは業務スキルなし。candidateは再改訂後の作成手順で生成した第1候補を明示。",
+  "sourceHash": "e2cb04c1f4210d8ecbf79279840d80e36777df4610e0f95f2fbbcaac12d286ea",
+  "promptHash": "2312be9226616445e66a4d2fa909b85b9b4e8f8a20f4e19f56d46df49bda0554",
+  "rubricHash": "ba3455288089b1b8a664d759628e233bd09aa84a159512134126eec9da9d0b63",
+  "entries": [
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "pre2.md",
+      "sha256": "c4acdaeb4c501ea7d3c48bf8a472a84164d9f7f5690c7d44571341e266e7020e",
+      "code": "A"
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "post2.md",
+      "sha256": "e13cf7e02f209a77bb54b57e755759cc838c93d1fc475422da367af69060c379",
+      "code": "B"
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "pre3.md",
+      "sha256": "0893320181c30cfeb8e3344ff5455b99d6db8a81ef429d780f60aeec7001d651",
+      "code": "C"
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "post1.md",
+      "sha256": "00b40214c409333107da2fde4171c479a7bcbcdb84f46b1f334229f901e0152e",
+      "code": "D"
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "post3.md",
+      "sha256": "1454fba8004b14d935499a51de0729057a062ce5702d32725b9276b6672acfd9",
+      "code": "E"
+    },
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "pre1.md",
+      "sha256": "6bd6058e466dbd9b349a9eead53a2d010018692a0183df7bf318095e591f44af",
+      "code": "F"
+    }
+  ]
+}

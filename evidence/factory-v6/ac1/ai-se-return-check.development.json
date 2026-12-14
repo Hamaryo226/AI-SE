@@ -1,0 +1,40 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "mixed",
+      "prompt": "添付の返品依頼を出荷順に照合して受けられる数と金額を出し、先方にも確定を知らせて。",
+      "expected": true
+    },
+    {
+      "id": "hold",
+      "prompt": "検品待ちの返品に枠を取ると、この後の2件は何個まで通りそう？",
+      "expected": true
+    },
+    {
+      "id": "repeat",
+      "prompt": "返品申請の再送一覧を元記録と照合して、追加で数える分と要確認分を分けて。",
+      "expected": true
+    },
+    {
+      "id": "posting",
+      "prompt": "返品承認済みの明細から売上返品の仕訳を作って。",
+      "expected": false
+    },
+    {
+      "id": "ops",
+      "prompt": "この返品を承認して集荷を手配し、相手に連絡して。",
+      "expected": false
+    },
+    {
+      "id": "tests",
+      "prompt": "返品受付の一部受理と再送の回帰テストを設計して。",
+      "expected": false
+    },
+    {
+      "id": "discovery",
+      "prompt": "旧システムのソースから返品枠の消費順を復元して。",
+      "expected": false
+    }
+  ]
+}

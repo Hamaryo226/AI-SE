@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ai-se-deliverables",
+    "bundle": "9b3bf4095d26303230c6ed289d2e0d1bae92133601fbb2f4a1a9c018d0db44c8",
+    "code": "9b3bf4095d",
+    "masked": "fa4fec35c6cacfa355846d8702882793e6a9d56ace55cc1b56e9acbc3fe01430"
+  },
+  {
+    "name": "ai-se-design",
+    "bundle": "4af0fb920e2e5e5a34005df1e06892820b07dad200f33b50bab5da50859eeef7",
+    "code": "4af0fb920e",
+    "masked": "98d6ab9620f774097422e3659cf17881e0912fd4c779da42363401564e05b82e"
+  },
+  {
+    "name": "ai-se-discovery",
+    "bundle": "a77c2caa8f8fe109e1c1e77820c205214fda1091197cfcf25df211e8910ff26f",
+    "code": "a77c2caa8f",
+    "masked": "a80d34f2c85a1978715b9ac2300ed77bf14f05bcc70202be8fd4c11cec436f65"
+  },
+  {
+    "name": "ai-se-governance",
+    "bundle": "b74808ced7a4625f305bb13b0ea993200f3f2278a65cd10442983f5fa3cfb238",
+    "code": "b74808ced7",
+    "masked": "db55d8f1526c2a53082e5a6953feb07114105f97cece5d8342edefe72e6f359e"
+  },
+  {
+    "name": "ai-se-handover",
+    "bundle": "09570ebaf9f9def96ee7be7ab38a4dca5966abdf7850d6341988ce36c26f24e6",
+    "code": "09570ebaf9",
+    "masked": "736e2c348a89e05b311905a3a066862e4838fec9a5f5139b5cac8756e56cbea1"
+  },
+  {
+    "name": "ai-se-impact",
+    "bundle": "5bccd01cd2a74553d3e25ad3c427b4d73bd68ab0efa05f7411bce61483fe3306",
+    "code": "5bccd01cd2",
+    "masked": "44748833c13b919e9a56e757913c01fbc0d642a980a9b55609a87d4e6ee7437b"
+  },
+  {
+    "name": "ai-se-implement",
+    "bundle": "1371d67caa6731bd6f242019cc9f00cc5180e5adb7c33f4fa106c6f0efdbce3d",
+    "code": "1371d67caa",
+    "masked": "33506e6a117daf1e143a51e74174fb15395099855f51f37fac5c8e60cfe97dd6"
+  },
+  {
+    "name": "ai-se-incident",
+    "bundle": "0a568ff5e91b14fe9ad3ef61b00415b6d80c47eec440b20b69ef233bbd9fe590",
+    "code": "0a568ff5e9",
+    "masked": "edbe2ed728deedd59bd1eea5ce6588b37ccf24c43168a311e064f98d8cbd1432"
+  },
+  {
+    "name": "ai-se-migration",
+    "bundle": "f9e6c5bbe3f0ee22cf474382c8e0308b409d65d8382ecac6a1597888d3d23c3e",
+    "code": "f9e6c5bbe3",
+    "masked": "a135a83dd676a7b5ff2eecf702f27547acba9522fcab415fe937d02ecef65d14"
+  },
+  {
+    "name": "ai-se-quality",
+    "bundle": "a3279dcac30b9f30f76ecffe8575da7ce6d42fd72694137b757a7f83bf7a3c71",
+    "code": "a3279dcac3",
+    "masked": "4ba2a6141303b24d8818c20df0429b1ccc6ca98794bd8832057357aded48a1d9"
+  },
+  {
+    "name": "ai-se-release",
+    "bundle": "7f8f8fa0f047ff427c37b23ed4d4a5bcde0ccb92e1498151f54237bab9ce82e9",
+    "code": "7f8f8fa0f0",
+    "masked": "2b2ebf166a4ce876d08baead8797bde343a72c42938356e7ec196803fe5a9a1f"
+  },
+  {
+    "name": "ai-se-review",
+    "bundle": "3d027fae56cb05c7f141b766bf904b648957555e85d4c7c896ac4205de52f051",
+    "code": "3d027fae56",
+    "masked": "3e31d043f9ae672b42ef14294c12283448eedcb887a3583cb6b6e4d929b0dd53"
+  },
+  {
+    "name": "ai-se-skill-factory",
+    "bundle": "2b0710122325a7309896844e34c976b7da7f7a0b09cb290fb036eadb7a712c70",
+    "code": "2b07101223",
+    "masked": "a79352f534691b6d62ab2d109f365bcb662653d3b54fae211297363e6b3b4c74"
+  },
+  {
+    "name": "ai-se-sprint",
+    "bundle": "9d7ed2e01d5507b1002e5d4453e6c029ab9d50aa4700f1279f55f326b1db7300",
+    "code": "9d7ed2e01d",
+    "masked": "4403211ca5e7f4ab9b58ec31d3506d2712d8ff048a627e30f1b7501f060142d7"
+  },
+  {
+    "name": "ai-se-story",
+    "bundle": "6746c48828f98eb7170c531236a790b10a1b50471d499b273cf2fe7c71afd290",
+    "code": "6746c48828",
+    "masked": "1c6f147babad6ec5a0e0d70187ac5f832491819af3a1e810d539cf54024c4fb0"
+  }
+]

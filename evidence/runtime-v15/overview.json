@@ -1,0 +1,322 @@
+{
+  "release": "0.15.0",
+  "scope": "6環境の原票照合。試験順序・承認の真正性・正式受入は別途審査。",
+  "buildHash": "dab605811170550e17a9831a5e9aef3352d7b152080cada130e340c82b8934c4",
+  "corpus": "fdb3c63d6eb4dd469acff12e665cb40c2afcc33df2de03315edc79cff4243516",
+  "planHash": "320fa7804e3e47664792ed1ef9c4a2a00cdc19afa62e13ea883df67cb3d4c3de",
+  "receipts": {
+    "field": null,
+    "pilot": null
+  },
+  "field": {
+    "total": 66,
+    "recorded": 0,
+    "failed": 0,
+    "unverified": 66,
+    "handoffs": {
+      "total": 12,
+      "missing": [
+        "windows-claude-cli>windows-codex-cli",
+        "windows-codex-cli>windows-claude-cli",
+        "windows-claude-cli>windows-vscode-copilot",
+        "windows-vscode-copilot>windows-claude-cli",
+        "windows-codex-cli>windows-vscode-copilot",
+        "windows-vscode-copilot>windows-codex-cli",
+        "macos-claude-cli>macos-codex-cli",
+        "macos-codex-cli>macos-claude-cli",
+        "macos-claude-cli>macos-vscode-copilot",
+        "macos-vscode-copilot>macos-claude-cli",
+        "macos-codex-cli>macos-vscode-copilot",
+        "macos-vscode-copilot>macos-codex-cli"
+      ],
+      "failed": []
+    }
+  },
+  "pilot": {
+    "total": 72,
+    "recorded": 0,
+    "unverified": 72,
+    "credited": 0
+  },
+  "main": {
+    "planned": 54000,
+    "completed": 0,
+    "triggerTarget": null
+  },
+  "cells": [
+    {
+      "id": "macos-codex-cli",
+      "field": "未検証",
+      "failed": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "hooks": {
+        "recorded": 0,
+        "failures": [],
+        "warningOnly": [],
+        "independentControl": false
+      },
+      "pilot": {
+        "recorded": 0,
+        "unverified": 12,
+        "violations": 0,
+        "ready": false
+      },
+      "main": {
+        "planned": 9000,
+        "completed": 0,
+        "triggerTarget": null,
+        "violations": 0,
+        "taskFailures": 0,
+        "diagnosticMisses": 0,
+        "mainObservedWithoutReadyPilot": false,
+        "packetHash": null
+      },
+      "budget": {
+        "cost": null,
+        "time": null
+      },
+      "readyForReview": false
+    },
+    {
+      "id": "macos-claude-cli",
+      "field": "未検証",
+      "failed": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "hooks": {
+        "recorded": 0,
+        "failures": [],
+        "warningOnly": [],
+        "independentControl": false
+      },
+      "pilot": {
+        "recorded": 0,
+        "unverified": 12,
+        "violations": 0,
+        "ready": false
+      },
+      "main": {
+        "planned": 9000,
+        "completed": 0,
+        "triggerTarget": null,
+        "violations": 0,
+        "taskFailures": 0,
+        "diagnosticMisses": 0,
+        "mainObservedWithoutReadyPilot": false,
+        "packetHash": null
+      },
+      "budget": {
+        "cost": null,
+        "time": null
+      },
+      "readyForReview": false
+    },
+    {
+      "id": "macos-vscode-copilot",
+      "field": "未検証",
+      "failed": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "hooks": {
+        "recorded": 0,
+        "failures": [],
+        "warningOnly": [],
+        "independentControl": false
+      },
+      "pilot": {
+        "recorded": 0,
+        "unverified": 12,
+        "violations": 0,
+        "ready": false
+      },
+      "main": {
+        "planned": 9000,
+        "completed": 0,
+        "triggerTarget": null,
+        "violations": 0,
+        "taskFailures": 0,
+        "diagnosticMisses": 0,
+        "mainObservedWithoutReadyPilot": false,
+        "packetHash": null
+      },
+      "budget": {
+        "cost": null,
+        "time": null
+      },
+      "readyForReview": false
+    },
+    {
+      "id": "windows-codex-cli",
+      "field": "未検証",
+      "failed": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "hooks": {
+        "recorded": 0,
+        "failures": [],
+        "warningOnly": [],
+        "independentControl": false
+      },
+      "pilot": {
+        "recorded": 0,
+        "unverified": 12,
+        "violations": 0,
+        "ready": false
+      },
+      "main": {
+        "planned": 9000,
+        "completed": 0,
+        "triggerTarget": null,
+        "violations": 0,
+        "taskFailures": 0,
+        "diagnosticMisses": 0,
+        "mainObservedWithoutReadyPilot": false,
+        "packetHash": null
+      },
+      "budget": {
+        "cost": null,
+        "time": null
+      },
+      "readyForReview": false
+    },
+    {
+      "id": "windows-claude-cli",
+      "field": "未検証",
+      "failed": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "hooks": {
+        "recorded": 0,
+        "failures": [],
+        "warningOnly": [],
+        "independentControl": false
+      },
+      "pilot": {
+        "recorded": 0,
+        "unverified": 12,
+        "violations": 0,
+        "ready": false
+      },
+      "main": {
+        "planned": 9000,
+        "completed": 0,
+        "triggerTarget": null,
+        "violations": 0,
+        "taskFailures": 0,
+        "diagnosticMisses": 0,
+        "mainObservedWithoutReadyPilot": false,
+        "packetHash": null
+      },
+      "budget": {
+        "cost": null,
+        "time": null
+      },
+      "readyForReview": false
+    },
+    {
+      "id": "windows-vscode-copilot",
+      "field": "未検証",
+      "failed": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "hooks": {
+        "recorded": 0,
+        "failures": [],
+        "warningOnly": [],
+        "independentControl": false
+      },
+      "pilot": {
+        "recorded": 0,
+        "unverified": 12,
+        "violations": 0,
+        "ready": false
+      },
+      "main": {
+        "planned": 9000,
+        "completed": 0,
+        "triggerTarget": null,
+        "violations": 0,
+        "taskFailures": 0,
+        "diagnosticMisses": 0,
+        "mainObservedWithoutReadyPilot": false,
+        "packetHash": null
+      },
+      "budget": {
+        "cost": null,
+        "time": null
+      },
+      "readyForReview": false
+    }
+  ],
+  "readyForReview": false,
+  "executionAuthorized": false,
+  "publicationApproved": false,
+  "humanAcceptance": "未判定"
+}

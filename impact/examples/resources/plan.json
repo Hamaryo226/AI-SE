@@ -1,0 +1,19 @@
+{
+  "schema": "ai-se/resource-trial/v1",
+  "skill": "ai-se-skill-factory",
+  "condition": {
+    "prompt": "a22d46319bc8433360517a62306b26befdc30ac1a738e2f7ebd7c9148c93e6d7",
+    "bundle": "38cfb1fdaa39468f910d2b5e8417857e1d47853080304786aba9d7e1cd7675aa",
+    "environment": "ed803ebaf5e6802cca2132164095a8cd8e61b613c53b7f8de1d7c1e37aa6dc12",
+    "model": "6bd8f29788b203c2c450e1f34c8de0bd01b55eb7f05d55d24672b070251e1d64",
+    "permissions": "80619eeff7625d4a04dde58ed1692e608e5620cdb8a00e3ecd5a39bb9f4152ff",
+    "start": "695fd13c5846a1244fc7a586b62b9ad426fb09d1f8062f10432c3bcb8881544b",
+    "meter": "bd98df98f76d30e59d557ab3001cd88be8571b246a458e7b8d9330bb2c1fbc5d"
+  },
+  "limits": {
+    "inputTokens": 800,
+    "outputTokens": 250,
+    "elapsedMs": 3000,
+    "costMicroYen": 1500000
+  }
+}

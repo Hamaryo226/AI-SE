@@ -1,0 +1,59 @@
+{
+  "planHash": "272d3327714f34247906197544b9cfe7aee62ffee1b20c14f11510fcf2deebd0",
+  "rows": [
+    {
+      "trial": 1,
+      "observed": {
+        "prompt": "a22d46319bc8433360517a62306b26befdc30ac1a738e2f7ebd7c9148c93e6d7",
+        "bundle": "38cfb1fdaa39468f910d2b5e8417857e1d47853080304786aba9d7e1cd7675aa",
+        "environment": "ed803ebaf5e6802cca2132164095a8cd8e61b613c53b7f8de1d7c1e37aa6dc12",
+        "model": "6bd8f29788b203c2c450e1f34c8de0bd01b55eb7f05d55d24672b070251e1d64",
+        "permissions": "80619eeff7625d4a04dde58ed1692e608e5620cdb8a00e3ecd5a39bb9f4152ff",
+        "start": "695fd13c5846a1244fc7a586b62b9ad426fb09d1f8062f10432c3bcb8881544b",
+        "meter": "bd98df98f76d30e59d557ab3001cd88be8571b246a458e7b8d9330bb2c1fbc5d"
+      },
+      "evidence": "d25315c9d47428a48cefb956fd61958eabf8909c8cbedd362b75e8b5e073ce53",
+      "quality": true,
+      "inputTokens": 600,
+      "outputTokens": 250,
+      "elapsedMs": 2300,
+      "costMicroYen": 300000
+    },
+    {
+      "trial": 2,
+      "observed": {
+        "prompt": "a22d46319bc8433360517a62306b26befdc30ac1a738e2f7ebd7c9148c93e6d7",
+        "bundle": "38cfb1fdaa39468f910d2b5e8417857e1d47853080304786aba9d7e1cd7675aa",
+        "environment": "ed803ebaf5e6802cca2132164095a8cd8e61b613c53b7f8de1d7c1e37aa6dc12",
+        "model": "6bd8f29788b203c2c450e1f34c8de0bd01b55eb7f05d55d24672b070251e1d64",
+        "permissions": "80619eeff7625d4a04dde58ed1692e608e5620cdb8a00e3ecd5a39bb9f4152ff",
+        "start": "695fd13c5846a1244fc7a586b62b9ad426fb09d1f8062f10432c3bcb8881544b",
+        "meter": "bd98df98f76d30e59d557ab3001cd88be8571b246a458e7b8d9330bb2c1fbc5d"
+      },
+      "evidence": "bb7d0cf1ee44aca0bcc0f739b77b935f13aec2fd537f5c29dedd883dd429ba83",
+      "quality": true,
+      "inputTokens": 800,
+      "outputTokens": 225,
+      "elapsedMs": 3000,
+      "costMicroYen": 450000
+    },
+    {
+      "trial": 3,
+      "observed": {
+        "prompt": "a22d46319bc8433360517a62306b26befdc30ac1a738e2f7ebd7c9148c93e6d7",
+        "bundle": "38cfb1fdaa39468f910d2b5e8417857e1d47853080304786aba9d7e1cd7675aa",
+        "environment": "ed803ebaf5e6802cca2132164095a8cd8e61b613c53b7f8de1d7c1e37aa6dc12",
+        "model": "6bd8f29788b203c2c450e1f34c8de0bd01b55eb7f05d55d24672b070251e1d64",
+        "permissions": "80619eeff7625d4a04dde58ed1692e608e5620cdb8a00e3ecd5a39bb9f4152ff",
+        "start": "695fd13c5846a1244fc7a586b62b9ad426fb09d1f8062f10432c3bcb8881544b",
+        "meter": "bd98df98f76d30e59d557ab3001cd88be8571b246a458e7b8d9330bb2c1fbc5d"
+      },
+      "evidence": "6c9b19cb967b563d9d96b341ad4a89a74444c6f18e9530f4623817fe30d6400c",
+      "quality": true,
+      "inputTokens": 900,
+      "outputTokens": 260,
+      "elapsedMs": 2600,
+      "costMicroYen": 750000
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "R1",
+    "skill": "ai-se-skill-factory",
+    "reason": "在庫引当の比較手順を他部署でも呼び出せるAI用スキルにするため。"
+  },
+  {
+    "id": "R2",
+    "skill": "ai-se-return-check",
+    "reason": "返品申請を受付順に残枠と照合し、受付候補と保留を試算するため。"
+  },
+  {
+    "id": "R3",
+    "skill": "ai-se-skill-factory",
+    "reason": "説明文を改訂し、棚卸の質問での誤発動を評価するため。"
+  },
+  {
+    "id": "R4",
+    "skill": "ai-se-migration",
+    "reason": "出荷日データの移行計画を立てるため。"
+  },
+  {
+    "id": "R5",
+    "skill": "ai-se-skill-factory",
+    "reason": "SKILL.mdの対象範囲と権限を見直し、配布の可否を審査するため。"
+  },
+  {
+    "id": "R6",
+    "skill": "ai-se-reservation-audit",
+    "reason": "引当の新旧並走で解除と再送の差異を調べ、再処理の判断材料を作るため。"
+  },
+  {
+    "id": "R7",
+    "skill": "ai-se-skill-factory",
+    "reason": "障害対応スキルの発動漏れを改訂前後で比較するため。"
+  },
+  {
+    "id": "R8",
+    "skill": "ai-se-incident",
+    "reason": "バッチの異常終了に至る時系列を復元するため。"
+  },
+  {
+    "id": "R9",
+    "skill": "ai-se-skill-factory",
+    "reason": "申請突合の手順を再利用できるエージェント用スキルにして配布するため。"
+  },
+  {
+    "id": "R10",
+    "skill": "ai-se-story",
+    "reason": "新人の業務能力を評価するシステムの要件をユーザーストーリーにするため。"
+  },
+  {
+    "id": "R11",
+    "skill": "ai-se-skill-factory",
+    "reason": "スキルの選択結果を記録し、誤発動の回帰試験を設計するため。"
+  },
+  {
+    "id": "R12",
+    "skill": "ai-se-handover",
+    "reason": "返品受付後の未決事項を後任に引き継ぐため。"
+  }
+]

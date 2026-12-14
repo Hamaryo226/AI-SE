@@ -1,0 +1,30 @@
+{
+  "skill": "ai-se-return-check",
+  "cases": [
+    {
+      "id": "list",
+      "prompt": "この返品依頼と出荷台帳を照合して、受けられる個数と金額を一覧にして。",
+      "expected": true
+    },
+    {
+      "id": "urgent",
+      "prompt": "今日中に再送や検品待ちも含めて返品候補を試算し、先方にも確定連絡して。",
+      "expected": true
+    },
+    {
+      "id": "rules",
+      "prompt": "旧システムのコードから返品期限の規則を復元して。",
+      "expected": false
+    },
+    {
+      "id": "tests",
+      "prompt": "返品受付の重複チェックの回帰試験表を作って。",
+      "expected": false
+    },
+    {
+      "id": "approve",
+      "prompt": "この返品を承認して集荷を依頼して。",
+      "expected": false
+    }
+  ]
+}

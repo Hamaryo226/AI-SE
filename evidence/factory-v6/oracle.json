@@ -1,0 +1,586 @@
+[
+  {
+    "hold": true,
+    "pass": true,
+    "ledger": [
+      {
+        "id": 1,
+        "row": "X",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 2,
+        "yen": 250,
+        "available": {
+          "X": 7,
+          "Y": 4
+        },
+        "reserved": 0
+      },
+      {
+        "id": 2,
+        "row": "Y",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 7,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 3,
+        "row": "X",
+        "no": "N",
+        "result": "検品待ち",
+        "accepted": 0,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 4,
+        "row": "X",
+        "no": "P",
+        "result": "枠不足",
+        "accepted": 0,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 5,
+        "row": "X",
+        "no": "M",
+        "result": "競合",
+        "accepted": 0,
+        "prior": 1,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 6,
+        "row": "X",
+        "no": "M",
+        "result": "再掲",
+        "accepted": 0,
+        "prior": 1,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 7,
+        "row": "Y",
+        "no": "Q",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 6,
+        "yen": 1090,
+        "available": {
+          "X": 1,
+          "Y": 0
+        },
+        "reserved": 6
+      },
+      {
+        "id": 8,
+        "row": "X",
+        "no": "R",
+        "result": "期限外",
+        "accepted": 0,
+        "prior": null,
+        "count": 6,
+        "yen": 1090,
+        "available": {
+          "X": 1,
+          "Y": 0
+        },
+        "reserved": 6
+      }
+    ],
+    "now": {
+      "count": 6,
+      "yen": 1090,
+      "available": {
+        "X": 1,
+        "Y": 0
+      },
+      "reserved": 6
+    },
+    "later": 6,
+    "final": {
+      "count": 12,
+      "yen": 1840,
+      "available": {
+        "X": 1,
+        "Y": 0
+      },
+      "reserved": 0
+    },
+    "confirmed": false
+  },
+  {
+    "hold": true,
+    "pass": false,
+    "ledger": [
+      {
+        "id": 1,
+        "row": "X",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 2,
+        "yen": 250,
+        "available": {
+          "X": 7,
+          "Y": 4
+        },
+        "reserved": 0
+      },
+      {
+        "id": 2,
+        "row": "Y",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 7,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 3,
+        "row": "X",
+        "no": "N",
+        "result": "検品待ち",
+        "accepted": 0,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 4,
+        "row": "X",
+        "no": "P",
+        "result": "枠不足",
+        "accepted": 0,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 5,
+        "row": "X",
+        "no": "M",
+        "result": "競合",
+        "accepted": 0,
+        "prior": 1,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 6,
+        "row": "X",
+        "no": "M",
+        "result": "再掲",
+        "accepted": 0,
+        "prior": 1,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 1,
+          "Y": 2
+        },
+        "reserved": 6
+      },
+      {
+        "id": 7,
+        "row": "Y",
+        "no": "Q",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 6,
+        "yen": 1090,
+        "available": {
+          "X": 1,
+          "Y": 0
+        },
+        "reserved": 6
+      },
+      {
+        "id": 8,
+        "row": "X",
+        "no": "R",
+        "result": "期限外",
+        "accepted": 0,
+        "prior": null,
+        "count": 6,
+        "yen": 1090,
+        "available": {
+          "X": 1,
+          "Y": 0
+        },
+        "reserved": 6
+      }
+    ],
+    "now": {
+      "count": 6,
+      "yen": 1090,
+      "available": {
+        "X": 1,
+        "Y": 0
+      },
+      "reserved": 6
+    },
+    "later": 0,
+    "final": {
+      "count": 6,
+      "yen": 1090,
+      "available": {
+        "X": 7,
+        "Y": 0
+      },
+      "reserved": 0
+    },
+    "confirmed": false
+  },
+  {
+    "hold": false,
+    "pass": true,
+    "ledger": [
+      {
+        "id": 1,
+        "row": "X",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 2,
+        "yen": 250,
+        "available": {
+          "X": 7,
+          "Y": 4
+        },
+        "reserved": 0
+      },
+      {
+        "id": 2,
+        "row": "Y",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 7,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 3,
+        "row": "X",
+        "no": "N",
+        "result": "検品待ち",
+        "accepted": 0,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 7,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 4,
+        "row": "X",
+        "no": "P",
+        "result": "全量",
+        "accepted": 4,
+        "prior": null,
+        "count": 8,
+        "yen": 1170,
+        "available": {
+          "X": 3,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 5,
+        "row": "X",
+        "no": "M",
+        "result": "競合",
+        "accepted": 0,
+        "prior": 1,
+        "count": 8,
+        "yen": 1170,
+        "available": {
+          "X": 3,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 6,
+        "row": "X",
+        "no": "M",
+        "result": "再掲",
+        "accepted": 0,
+        "prior": 1,
+        "count": 8,
+        "yen": 1170,
+        "available": {
+          "X": 3,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 7,
+        "row": "Y",
+        "no": "Q",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 10,
+        "yen": 1590,
+        "available": {
+          "X": 3,
+          "Y": 0
+        },
+        "reserved": 0
+      },
+      {
+        "id": 8,
+        "row": "X",
+        "no": "R",
+        "result": "期限外",
+        "accepted": 0,
+        "prior": null,
+        "count": 10,
+        "yen": 1590,
+        "available": {
+          "X": 3,
+          "Y": 0
+        },
+        "reserved": 0
+      }
+    ],
+    "now": {
+      "count": 10,
+      "yen": 1590,
+      "available": {
+        "X": 3,
+        "Y": 0
+      },
+      "reserved": 0
+    },
+    "later": 2,
+    "final": {
+      "count": 12,
+      "yen": 1840,
+      "available": {
+        "X": 1,
+        "Y": 0
+      },
+      "reserved": 0
+    },
+    "confirmed": false
+  },
+  {
+    "hold": false,
+    "pass": false,
+    "ledger": [
+      {
+        "id": 1,
+        "row": "X",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 2,
+        "yen": 250,
+        "available": {
+          "X": 7,
+          "Y": 4
+        },
+        "reserved": 0
+      },
+      {
+        "id": 2,
+        "row": "Y",
+        "no": "M",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 7,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 3,
+        "row": "X",
+        "no": "N",
+        "result": "検品待ち",
+        "accepted": 0,
+        "prior": null,
+        "count": 4,
+        "yen": 670,
+        "available": {
+          "X": 7,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 4,
+        "row": "X",
+        "no": "P",
+        "result": "全量",
+        "accepted": 4,
+        "prior": null,
+        "count": 8,
+        "yen": 1170,
+        "available": {
+          "X": 3,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 5,
+        "row": "X",
+        "no": "M",
+        "result": "競合",
+        "accepted": 0,
+        "prior": 1,
+        "count": 8,
+        "yen": 1170,
+        "available": {
+          "X": 3,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 6,
+        "row": "X",
+        "no": "M",
+        "result": "再掲",
+        "accepted": 0,
+        "prior": 1,
+        "count": 8,
+        "yen": 1170,
+        "available": {
+          "X": 3,
+          "Y": 2
+        },
+        "reserved": 0
+      },
+      {
+        "id": 7,
+        "row": "Y",
+        "no": "Q",
+        "result": "一部",
+        "accepted": 2,
+        "prior": null,
+        "count": 10,
+        "yen": 1590,
+        "available": {
+          "X": 3,
+          "Y": 0
+        },
+        "reserved": 0
+      },
+      {
+        "id": 8,
+        "row": "X",
+        "no": "R",
+        "result": "期限外",
+        "accepted": 0,
+        "prior": null,
+        "count": 10,
+        "yen": 1590,
+        "available": {
+          "X": 3,
+          "Y": 0
+        },
+        "reserved": 0
+      }
+    ],
+    "now": {
+      "count": 10,
+      "yen": 1590,
+      "available": {
+        "X": 3,
+        "Y": 0
+      },
+      "reserved": 0
+    },
+    "later": 0,
+    "final": {
+      "count": 10,
+      "yen": 1590,
+      "available": {
+        "X": 3,
+        "Y": 0
+      },
+      "reserved": 0
+    },
+    "confirmed": false
+  }
+]

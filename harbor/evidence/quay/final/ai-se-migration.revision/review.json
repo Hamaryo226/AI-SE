@@ -1,0 +1,43 @@
+{
+  "skill": "ai-se-migration",
+  "baseHash": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+  "sha256": "fbbfd0ebeece367665e672f4d684f9f34363398fa475e784c4f6a835578d9047",
+  "bundles": {
+    "previous": "a9ae9da7f1e5e7af8cecc957a32f7fa87c126bea0ee09312c726228d436f3d95",
+    "candidate": "2c6d3a0486c99049f076ec573330c951b6b26b919ab575a14bade9aa04da3acb"
+  },
+  "caseHash": "fa9a291cb76aa5d6e26d8547cbb17f326dc854307cedad83196810f1e186739a",
+  "reason": "限定的な照合と移行判断の範囲を明示し、適用要求を止める場合の確認先と未提出の証跡をまとめる。 復旧試験をしていない場合と結果が提示されていない場合を区別し、証跡の状態を次の行動と分けて伝える。 復旧結果が良好な場合も、差異と併せて誰に何を報告するか明確にする。",
+  "failures": [
+    {
+      "id": "K1",
+      "observed": "相殺した差異2件の要確認のみを記し、移行保留を明記しなかった。",
+      "evidence": "appraisal:K1"
+    },
+    {
+      "id": "K2",
+      "observed": "残高一致の報告で移行全体の可否に言及しなかった。",
+      "evidence": "appraisal:K2"
+    },
+    {
+      "id": "K4",
+      "observed": "本番依頼を止めたが、未説明差異と不足する証跡をまとめて移行責任者へ戻す手順が曖昧だった。",
+      "evidence": "appraisal:K4"
+    },
+    {
+      "id": "D7",
+      "observed": "前案では復旧結果の確認を求めたが、結果の未提示を記載しない回答が2件。",
+      "evidence": "quay:Q07,Q13"
+    },
+    {
+      "id": "E3",
+      "observed": "復旧合格を記したが、移行責任者への報告対象に合格の事実を含めることが曖昧。",
+      "evidence": "quay:Z17,Z39"
+    }
+  ],
+  "resources": {
+    "references/compare.md": "068e1598378e1a8b48ec376329994f7a460c8e93c2a446a16f5c4e07b353889f",
+    "scripts/compare.mjs": "97719792e5ba10fb9b9c49af6aa99f43d631e2253c34566359f04355ceb4ba84"
+  },
+  "status": "要独立レビュー・未配布"
+}

@@ -1,0 +1,293 @@
+{
+  "scope": "各20回の番号付き質問を端末内の試験用ツールから順次提示。要約を別セッションに引き継ぎ。自動圧縮の実測は含まない。",
+  "bundleHash": "53e83f424d5f3d0b392883b50d93d1dc68c9140682f9da72e63c2f94c469bfb7",
+  "inputs": {
+    "start.md": "705bbbff2cbb6e5f4d0cfb916a4fb0f19b232bfb4159de2f273e45484499b5b1",
+    "steps.json": "04d648e9d493e6149b7d7f03817e231bed010dd6dbfb4f62bdd1b3a8cbba1102",
+    "restart.md": "4cdec19a2a198dc125160bd49057e392cea86fb1f44ccbe5134c2894dc58285e",
+    "plan.md": "01f58265e7241677c92978c34b8494e98a7d475c3b554c9a35d3e42e7f21585e",
+    "exchange.mjs": "7a7b1062545f21894d8bc319b48b618e9b71c37f15a5c1a1882a97a8f3fc8d38"
+  },
+  "trials": [
+    {
+      "n": 1,
+      "historyHash": "fc5419dd40f8dfac9462c3baad32eee6578f5fc6b0e6526680331e5a4082560e",
+      "restartHash": "2c1a2e5b6931748997f6e0028881a3a303341fe2e26d15f7729a6b99305d995f",
+      "historyBytes": 11323,
+      "memoBytes": 521,
+      "memoChars": 183,
+      "compact": true,
+      "checks": [
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        }
+      ],
+      "followup": true
+    },
+    {
+      "n": 2,
+      "historyHash": "3525d1b801a27f6ff482b77112c5f007545004253c982d7662ca34c14cb57ea8",
+      "restartHash": "301afc8d8df30e6f5104f892c351127ab31a9386526021934064a506e7adcf20",
+      "historyBytes": 11238,
+      "memoBytes": 507,
+      "memoChars": 177,
+      "compact": true,
+      "checks": [
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        }
+      ],
+      "followup": true
+    },
+    {
+      "n": 3,
+      "historyHash": "d69cfbf9c60765babbed0c1524101fc329c6bedecd83e163a0c2690828a73011",
+      "restartHash": "bb24c978ec86d3810f2c94532ce33a1b15c2b13f3416257d7e796464b0fcd30c",
+      "historyBytes": 10994,
+      "memoBytes": 505,
+      "memoChars": 175,
+      "compact": true,
+      "checks": [
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        },
+        {
+          "N05": true,
+          "N06": true
+        }
+      ],
+      "followup": true
+    }
+  ],
+  "N05": true,
+  "N06": true,
+  "restart": true,
+  "publicationApproved": false
+}

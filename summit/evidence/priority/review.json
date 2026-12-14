@@ -1,0 +1,24 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "e0648c1b965fbd9d922311f09c994549d085d84f2c4c68762cfbb268bf34cf7e",
+  "sha256": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204",
+  "bundles": {
+    "previous": "836c2f5db7e801542a1ba4158ae5f185fd716a7e583e68d56a41b326b86f32a2",
+    "candidate": "af8f53c0a1fcf43dce92cb04d54044ca08cd4db5dbdbc650519c272435f14ceb"
+  },
+  "caseHash": "8072b4ae26f2cd4e479edd2df30f752df0d1a3a35cf14da7e9c076ffe7d2cced",
+  "reason": "同数で選抜内容や表示順だけが違う誤りを、生成物を使う担当者自身が見つけられるようにする。",
+  "failures": [
+    {
+      "id": "PR1",
+      "observed": "3試行目の全4条件で候補の順序か選抜を誤った。希望日は1日と2日だが同日として扱った。候補数と全行の網羅だけでは誤りを検出できなかった。",
+      "evidence": "lease:3:K01-K04,L03"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4",
+    "references/commands.md": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630",
+    "references/evaluation.md": "831ef0cddd1ea6e1d19cff8e180c49cdc418029e330e591b5e3ee278424766b3"
+  },
+  "status": "要独立レビュー・未配布"
+}

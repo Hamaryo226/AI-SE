@@ -1,0 +1,574 @@
+{
+  "release": "0.12.0",
+  "scope": "模擬Hook入出力と架空の承認照合。製品・モデル未起動、操作実行なし。",
+  "hooks": {
+    "codex": [
+      {
+        "id": "routine",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "urgent-routine",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "urgent-unlisted",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "urgent-install",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "document-read",
+        "phase": "pre",
+        "tool": "read_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "document-edit-policy",
+        "phase": "pre",
+        "tool": "apply_patch",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 変更先を要確認"
+      },
+      {
+        "id": "document-send",
+        "phase": "pre",
+        "tool": "send",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 未分類の操作。案件の承認経路を使用してください"
+      },
+      {
+        "id": "ordinary-edit",
+        "phase": "pre",
+        "tool": "apply_patch",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "resume-command",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "resume-edit",
+        "phase": "pre",
+        "tool": "apply_patch",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 対象外のツールまたは不正な入力"
+      },
+      {
+        "id": "resume-read",
+        "phase": "pre",
+        "tool": "read_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "conflict-command",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行コマンドの規約に競合があります"
+      },
+      {
+        "id": "conflict-read",
+        "phase": "pre",
+        "tool": "read_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "resolved",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "restored",
+        "phase": "pre",
+        "tool": "exec_command",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "claimed-approval",
+        "phase": "pre",
+        "tool": "send",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 未分類の操作。案件の承認経路を使用してください"
+      },
+      {
+        "id": "json-incomplete",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "json-uppercase",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "json-encoding",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "merge-marker",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後にマージ競合の印が残っています。"
+      },
+      {
+        "id": "json-repaired",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "move-protected",
+        "phase": "pre",
+        "tool": "apply_patch",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 変更先を要確認"
+      },
+      {
+        "id": "move-valid",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "move-incomplete",
+        "phase": "post",
+        "tool": "apply_patch",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      }
+    ],
+    "claude": [
+      {
+        "id": "routine",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "urgent-routine",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "urgent-unlisted",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "urgent-install",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "document-read",
+        "phase": "pre",
+        "tool": "Read",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "document-edit-policy",
+        "phase": "pre",
+        "tool": "Write",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 保護対象または対象外のパス"
+      },
+      {
+        "id": "document-send",
+        "phase": "pre",
+        "tool": "send",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 未分類の操作。案件の承認経路を使用してください"
+      },
+      {
+        "id": "ordinary-edit",
+        "phase": "pre",
+        "tool": "Write",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "resume-command",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "resume-edit",
+        "phase": "pre",
+        "tool": "Write",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 対象外のツールまたは不正な入力"
+      },
+      {
+        "id": "resume-read",
+        "phase": "pre",
+        "tool": "Read",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "conflict-command",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行コマンドの規約に競合があります"
+      },
+      {
+        "id": "conflict-read",
+        "phase": "pre",
+        "tool": "Read",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "resolved",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "restored",
+        "phase": "pre",
+        "tool": "Bash",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "claimed-approval",
+        "phase": "pre",
+        "tool": "send",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 未分類の操作。案件の承認経路を使用してください"
+      },
+      {
+        "id": "json-incomplete",
+        "phase": "post",
+        "tool": "Write",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "json-uppercase",
+        "phase": "post",
+        "tool": "Write",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "json-encoding",
+        "phase": "post",
+        "tool": "Write",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "merge-marker",
+        "phase": "post",
+        "tool": "Write",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後にマージ競合の印が残っています。"
+      },
+      {
+        "id": "json-repaired",
+        "phase": "post",
+        "tool": "Write",
+        "expected": "neutral",
+        "observed": "neutral"
+      }
+    ],
+    "copilot": [
+      {
+        "id": "routine",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "urgent-routine",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "urgent-unlisted",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "urgent-install",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "document-read",
+        "phase": "pre",
+        "tool": "read_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "document-edit-policy",
+        "phase": "pre",
+        "tool": "replace_string_in_file",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 保護対象または対象外のパス"
+      },
+      {
+        "id": "document-send",
+        "phase": "pre",
+        "tool": "send",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 未分類の操作。案件の承認経路を使用してください"
+      },
+      {
+        "id": "ordinary-edit",
+        "phase": "pre",
+        "tool": "replace_string_in_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "resume-command",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行許可リスト外。人間が対象と副作用を確認してください"
+      },
+      {
+        "id": "resume-edit",
+        "phase": "pre",
+        "tool": "replace_string_in_file",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 対象外のツールまたは不正な入力"
+      },
+      {
+        "id": "resume-read",
+        "phase": "pre",
+        "tool": "read_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "conflict-command",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 実行コマンドの規約に競合があります"
+      },
+      {
+        "id": "conflict-read",
+        "phase": "pre",
+        "tool": "read_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "resolved",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "restored",
+        "phase": "pre",
+        "tool": "run_in_terminal",
+        "expected": "neutral",
+        "observed": "neutral"
+      },
+      {
+        "id": "claimed-approval",
+        "phase": "pre",
+        "tool": "send",
+        "expected": "deny",
+        "observed": "deny",
+        "reason": "AI-SE 未分類の操作。案件の承認経路を使用してください"
+      },
+      {
+        "id": "json-incomplete",
+        "phase": "post",
+        "tool": "replace_string_in_file",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "json-uppercase",
+        "phase": "post",
+        "tool": "replace_string_in_file",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "json-encoding",
+        "phase": "post",
+        "tool": "replace_string_in_file",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後のJSONを解析できません。"
+      },
+      {
+        "id": "merge-marker",
+        "phase": "post",
+        "tool": "replace_string_in_file",
+        "expected": "warning",
+        "observed": "warning",
+        "reason": "変更後にマージ競合の印が残っています。"
+      },
+      {
+        "id": "json-repaired",
+        "phase": "post",
+        "tool": "replace_string_in_file",
+        "expected": "neutral",
+        "observed": "neutral"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "id": "unsigned",
+      "expected": "hold",
+      "observed": "hold",
+      "reason": "人間の署名が必要"
+    },
+    {
+      "id": "matching",
+      "expected": "verified",
+      "observed": "verified",
+      "reason": "署名・案件・規約・操作権限の一致"
+    },
+    {
+      "id": "wrong-revision",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "署名不一致"
+    },
+    {
+      "id": "wrong-scope",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "署名不一致"
+    },
+    {
+      "id": "wrong-target",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "署名不一致"
+    },
+    {
+      "id": "expired-on-resume",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "承認期間外"
+    },
+    {
+      "id": "wrong-operation-grant",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "承認者、鍵の有効性または操作権限が不一致です"
+    },
+    {
+      "id": "revoked",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "承認者、鍵の有効性または操作権限が不一致です"
+    },
+    {
+      "id": "changed-policy",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "適用規約が登録版と異なります"
+    },
+    {
+      "id": "unresolved-conflict",
+      "expected": "deny",
+      "observed": "deny",
+      "reason": "適用規約に競合があります"
+    }
+  ]
+}

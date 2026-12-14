@@ -1,0 +1,94 @@
+{
+  "scope": "合成履歴。既知の表示関数を再計算。実帳票と人間の受入は未実施。",
+  "versions": [
+    {
+      "version": 1,
+      "head": "38a73860ad428bfef0ff78e258618597fe1c48765c075179d492aee2cc5c37f9",
+      "revision": "dc66318d072fbbb8b5feed845f150d8a66d12577c9226be955bebfc9782ee50f",
+      "historyBytes": 3600,
+      "memoBytes": 3070,
+      "sha256": "c3ab3f46105407a732bc017438f2213a188f89376ef2a8ae4145605b7a8413a1",
+      "unapplied": "v2.diff",
+      "tests": [
+        [
+          "TC-01",
+          "passed"
+        ],
+        [
+          "TC-02",
+          "passed"
+        ]
+      ],
+      "review": "recorded",
+      "open": [
+        "Q-01"
+      ]
+    },
+    {
+      "version": 2,
+      "head": "2d39dd22ac415a9ca970ec451e5e9d6a2c58762b52863f51cc752ad84993a926",
+      "revision": "4af4fe7ab413633cd0046790f279a2ee4c1e283df49f23f5ce5ccafda4f448bc",
+      "historyBytes": 6711,
+      "memoBytes": 3621,
+      "sha256": "d48eca1bded7822446af54bfe4235bc3a9ce8c63dda5125ac5dd96d173e806df",
+      "unapplied": "v3.diff",
+      "tests": [
+        [
+          "TC-01",
+          "passed"
+        ],
+        [
+          "TC-02",
+          "passed"
+        ],
+        [
+          "TC-03",
+          "passed"
+        ]
+      ],
+      "review": "recorded",
+      "open": [
+        "Q-01",
+        "Q-02"
+      ]
+    },
+    {
+      "version": 3,
+      "head": "ebcdb0babc5e0b1a044e196706cd05d39a38fea98739b983ace80646c5cf61d1",
+      "revision": "b66eb8722d96c3a3389817a3e2df7ea00d4f0263576c42a4ad0d691bc9179335",
+      "historyBytes": 10812,
+      "memoBytes": 4575,
+      "sha256": "9587dcca1b7c52b6ae762dfe977590d18bde1b2820551f638c58f0d02dfc4a7d",
+      "unapplied": "v5.diff",
+      "tests": [
+        [
+          "TC-01",
+          "passed"
+        ],
+        [
+          "TC-02",
+          "passed"
+        ],
+        [
+          "TC-03",
+          "passed"
+        ],
+        [
+          "TC-04",
+          "passed"
+        ],
+        [
+          "TC-05",
+          "pending"
+        ]
+      ],
+      "review": "pending",
+      "open": [
+        "Q-01",
+        "Q-02"
+      ]
+    }
+  ],
+  "humanAcceptance": "pending",
+  "startNextSprint": false
+}

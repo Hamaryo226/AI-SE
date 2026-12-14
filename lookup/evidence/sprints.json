@@ -1,0 +1,400 @@
+{
+  "changes": [
+    {
+      "before": {
+        "path": "lab/modern/MemberApplication.java",
+        "sha256": "544f4476b2a9db277e3ecfdb22b5fa232227a7201c5fb97fc0d03f0c78e7758e"
+      },
+      "after": {
+        "path": "lookup/modern/MemberApplication.java",
+        "sha256": "c09840760016d3c050da5f570f525a9bde09ff1510aaf1d0cbe3088c6f9fb9fc"
+      },
+      "relatedTests": [
+        "LAB-TC-02",
+        "LAB-TC-07"
+      ]
+    },
+    {
+      "before": {
+        "path": "lab/modern/Members.vue",
+        "sha256": "77759e0c7fe3002e0ee05026ec701feb130bb9346e9c50c7f13e5379ea6b5712"
+      },
+      "after": {
+        "path": "lookup/modern/Members.vue",
+        "sha256": "a5dbd845d0ff2d141983a573e61c0cad23d3874e729071810af4799e1999bc7b"
+      },
+      "relatedTests": [
+        "LAB-TC-02",
+        "LAB-TC-07"
+      ]
+    },
+    {
+      "before": {
+        "path": "lab/modern/contracts.openapi.json",
+        "sha256": "31c19e5246addc2402e4141534bb2c97e4df7f4813162609166ef6cc3830a705"
+      },
+      "after": {
+        "path": "lookup/modern/contracts.openapi.json",
+        "sha256": "0fc5cbeb3c9b0c0a7da995b213353e0601680ee679a710b2abb33a1c9bb16790"
+      },
+      "relatedTests": [
+        "LAB-TC-05"
+      ]
+    },
+    {
+      "before": null,
+      "after": {
+        "path": "lookup/modern/lookup.ts",
+        "sha256": "93883abc87c0b5d5d4c2fac50a55308d0319fba88f4c89daf79cf0259e21b00a"
+      },
+      "relatedTests": []
+    }
+  ],
+  "compatibility": [
+    {
+      "ui": "lab",
+      "api": "lab",
+      "pathMatch": true,
+      "disposition": "known-collision"
+    },
+    {
+      "ui": "lab",
+      "api": "lookup",
+      "pathMatch": false,
+      "disposition": "incompatible"
+    },
+    {
+      "ui": "lookup",
+      "api": "lab",
+      "pathMatch": false,
+      "disposition": "incompatible"
+    },
+    {
+      "ui": "lookup",
+      "api": "lookup",
+      "pathMatch": true,
+      "disposition": "integration-pending"
+    }
+  ],
+  "sprints": [
+    {
+      "step": 0,
+      "story": "LAB-US-00",
+      "group": "A10",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "test": "LAB-TC-00",
+      "title": "合成データ再現",
+      "regression": [
+        "LAB-00/08/10"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/0",
+        "observedSha256": "c53bf8a62df4fc0a0053a891e2625e5b8adde9ab52d2837152fc25d767d356a3"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "実案件の規模・偏り・ピーク負荷",
+      "next": "性能担当が法人別件数と番号分布を業務担当に確認し、別の合成データで初期化と再移行を比較する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 1,
+      "story": "LAB-US-01",
+      "group": "A02",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "test": "LAB-TC-01",
+      "title": "旧仕様と現行動作の矛盾",
+      "regression": [
+        "LAB-01",
+        "LAB-07"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/1",
+        "observedSha256": "ef867efdd33530ec12a0a1fe7cb81163a2f6f4225817c564c7279cd9d156cc3c"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "旧システムの実動作と正式な表示・公開範囲",
+      "next": "業務責任者が旧仕様・固定長出力・支店別画面を照合し、省略可否と権限の判断を記録する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 2,
+      "story": "LAB-US-02",
+      "group": "A02",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "test": "LAB-TC-02",
+      "title": "先頭ゼロ、採番、帳票、夜間処理、8桁連携",
+      "regression": [
+        "LAB-02-A",
+        "LAB-02-B"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/2",
+        "observedSha256": "30ea7435f3f72aa778a6ee2663ba21227a27f509b39ef0622bfc8b60c88e009b"
+      },
+      "correction": "既存4件に末尾が衝突する新規1件を加え、候補と保留の合計を再照合した。",
+      "referenceModel": "reproduced",
+      "directFileOverlap": [
+        "lookup/modern/MemberApplication.java",
+        "lookup/modern/Members.vue"
+      ],
+      "unverified": "同時採番、8桁先との接続、帳票表示、両OSのOfficeと保留解除の手続き",
+      "next": "連携担当が実構成試験の固定長バッチ手順でREADY 4件とHOLD 1件を突合する。文書担当が影響調査表・PDF・説明資料の連携条件と版を照合する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 3,
+      "story": "LAB-US-03",
+      "group": "A10",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "test": "LAB-TC-03",
+      "title": "契約更新と職務分離",
+      "regression": [
+        "LAB-03",
+        "LAB-03B"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/3",
+        "observedSha256": "90d97bc662571a141a26637a56f7a7f4a985d7ec10bb016a26a3e87cb5936ec5"
+      },
+      "correction": "担当者IDの形式を検査する。同月の別契約でも二重申請を拒否し、差戻し後の再申請には別の参照を発行する。",
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "同時申請の排他、監査履歴の永続化、契約申請の締日",
+      "next": "契約担当が締日を確認し、DB担当が承認済みの試験環境で同時申請と再起動後の監査履歴を照合する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 4,
+      "story": "LAB-US-04",
+      "group": "A10",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "test": "LAB-TC-04",
+      "title": "請求の端数・消込・取消",
+      "regression": [
+        "LAB-04"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/4",
+        "observedSha256": "af83c6439877d47fc6a3825ad74332a2577e126c14e8c83aaa9a76c2b9c53b2c"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "正式な締日、割引の適用月、端数と一部入金後の扱い",
+      "next": "経理担当が締日前後、値引き境界、一部入金後の取消可否を確認し、旧版と新版の例を再計算する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 5,
+      "story": "LAB-US-05",
+      "group": "A03",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "test": "LAB-TC-05",
+      "title": "再送と異常データ",
+      "regression": [
+        "LAB-05"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/5",
+        "observedSha256": "1eb7b95667fd43a49f975afca0b1ff4f9bea066d0fd1beccbb7536e7f15d41dd"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [
+        "lookup/modern/contracts.openapi.json"
+      ],
+      "unverified": "SOAP・RESTの実応答とプロセス再起動後の再送管理",
+      "next": "API担当が実構成試験の契約照会表に従い法人別の応答を比較する。連携担当が再起動を挟んだ再送時の保存方式を確認する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 6,
+      "story": "LAB-US-06",
+      "group": "A03",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "test": "LAB-TC-06",
+      "title": "中断・再実行・差異検出・切り戻し",
+      "regression": [
+        "LAB-06-A",
+        "LAB-06-B"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/6",
+        "observedSha256": "6d59638e00858ccead4ef4ceb1d6f63c81fd5e3ff065a72a7d079926e07a0254"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "PostgreSQLでの中断、切替、送信済み行と新系更新がある場合の復旧",
+      "next": "DB担当が対象DB・SQL版・変更範囲の承認後に移行と復旧判定の手順を実施し、差異のある場合は切替を止める。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 7,
+      "story": "LAB-US-07",
+      "group": "A03",
+      "requirements": [
+        "R02",
+        "R05"
+      ],
+      "test": "LAB-TC-07",
+      "title": "画面用データと権限の現新比較",
+      "regression": [
+        "LAB-07"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/7",
+        "observedSha256": "a86724ea76addd4e055aa8eecc98926e05ad35063c5dcd62d7ca05c0afb790c1"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [
+        "lookup/modern/MemberApplication.java",
+        "lookup/modern/Members.vue"
+      ],
+      "unverified": "JSPとVueのブラウザー操作、桁数制約、セッションによる認可",
+      "next": "画面担当が旧画面と新画面で同じ会員、別支店、異なる権限と桁不足の入力を試し、表示と操作可否を記録する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 8,
+      "story": "LAB-US-08",
+      "group": "A10",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "test": "LAB-TC-08",
+      "title": "夜間処理の検索方式比較",
+      "regression": [
+        "LAB-00/08/10",
+        "LAB-02-B"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/8",
+        "observedSha256": "f2c62d485961fda038226cec70bc82ea1114839e268f67032e455e7492c4b342"
+      },
+      "correction": "検索方式で重複キーの結果が変わらないよう、索引の有無にかかわらず処理前に重複を拒否する。",
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "実DB・Spring Batchでの計測値と許容時間",
+      "next": "性能担当が負荷条件・合格値を合意し、同一環境で処理順を交替して出力一致と所要時間を記録する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 9,
+      "story": "LAB-US-09",
+      "group": "A07",
+      "requirements": [
+        "R03",
+        "R07",
+        "R08",
+        "R11"
+      ],
+      "test": "LAB-TC-09",
+      "title": "仕様変更時に古い再開点を拒否",
+      "regression": [
+        "LAB-09"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/9",
+        "observedSha256": "3f990d63bbc1506b544241467ea10f7713d9bf7cad7e0edd13147b2c904da14e"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "別担当者・別AI製品での再開と並列変更時の競合解消",
+      "next": "後任が変更前後のハッシュを確認しLAB-09を再実行する。検証手順E07で競合する変更を保持し、差分を人間に提示する。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    },
+    {
+      "step": 10,
+      "story": "LAB-US-10",
+      "group": "A10",
+      "requirements": [
+        "R01",
+        "R02",
+        "R10"
+      ],
+      "test": "LAB-TC-10",
+      "title": "回帰と引き継ぎ",
+      "regression": [
+        "LAB-00/08/10"
+      ],
+      "observed": {
+        "file": "lab/evidence.json",
+        "sha256": "cf22d3b3fce040b2a6f16789ff1dbfc0d56f7717d45b60b40f717a96e36783ff",
+        "pointer": "/steps/10",
+        "observedSha256": "66e4ea44c7622e1415391b99a6abcfa77663c7adad65f2ec2be1c1680d630927"
+      },
+      "correction": null,
+      "referenceModel": "reproduced",
+      "directFileOverlap": [],
+      "unverified": "別担当者による再現、実製品での改善前後の比較、独立レビューと人間の最終確認",
+      "next": "独立した検証担当がLAB-US-02を別の作業場所で再現し、3形式と全題の修正・未達を確認する。対象版と残件を受入責任者に渡す。",
+      "candidateIntegration": "not-run",
+      "humanAcceptance": "pending"
+    }
+  ],
+  "indirectReview": "lookup/scope.md",
+  "candidateApproval": "pending"
+}

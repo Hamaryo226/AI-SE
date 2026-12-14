@@ -1,0 +1,19 @@
+{
+  "original": "0f155077f8ca69c96cc191a38c242a4ad98cb4e7133875f33b6f8ed6ddaf5ed3",
+  "saved": "066f917ddd0c83415d8ec1f8430a9ed7f1f69c231cbda3d97bcad025d60f8d76",
+  "sheet": "xl/worksheets/sheet1.xml",
+  "changed": [
+    "D3",
+    "C8",
+    "D16",
+    "D17",
+    "B25",
+    "C25",
+    "D25"
+  ],
+  "drawings": [],
+  "vbaSHA256": null,
+  "deckSHA256": "6c8499ef8eac855c090106105c2211fc7ef46b2acfae3e4011f2f30a3d4c8e20",
+  "converter": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "pdfSHA256": "e58684b81134777aa8c61f1c5ab47da8a20c0311685903eaafcae1d50d120439"
+}

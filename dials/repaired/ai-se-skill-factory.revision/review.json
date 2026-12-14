@@ -1,0 +1,29 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "600497604a1a60ef0dba1a6b5dd59006afac02d926a9a84e4dbf96a9b0acd204",
+  "sha256": "bd1ce6d4c8e13242900f55134b84a4ea5c97c4769faac34e5d863aeebadde777",
+  "bundles": {
+    "previous": "af8f53c0a1fcf43dce92cb04d54044ca08cd4db5dbdbc650519c272435f14ceb",
+    "candidate": "7f94e5b614dfbe2a4ea98e1a7587bed08d2e990da0f521f02c7c960cfb10645f"
+  },
+  "caseHash": "202e0d785e5b4045ad32e0115af4e14a499acd5678a85cd3cb19dfa7b770e1a8",
+  "reason": "対照試験で誤りの有無と波及先を確認する。原本から再現できるよう第1稿の変更も含める。",
+  "failures": [
+    {
+      "id": "DC1",
+      "observed": "初回Bの対照A-Pは、全行を逆順にしても同一機番の先頭と末尾が同じ最大版であり、誤って末尾だけを採用しても正答と一致した。旧版を末尾に置くと差が現れた。",
+      "evidence": "dials:records:B:memo:A-P,review:counter"
+    },
+    {
+      "id": "DC4",
+      "observed": "第1稿Eの対照D3で、誤規則により変わる集計を不変と扱った。誤った採用行は識別できたが、総枚数、金額、別契約の機番別判定にも差が出た。",
+      "evidence": "dials:records:E:memo:D3,review:impact"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4",
+    "references/commands.md": "ee1a3c29ddbdbe1ffa6ff5df6a3e5eb399ac705a41af104f39881417448ce630",
+    "references/evaluation.md": "831ef0cddd1ea6e1d19cff8e180c49cdc418029e330e591b5e3ee278424766b3"
+  },
+  "status": "要独立レビュー・未配布"
+}

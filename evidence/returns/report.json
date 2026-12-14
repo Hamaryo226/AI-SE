@@ -1,0 +1,163 @@
+{
+  "scope": "提出回答の採点のみ。自然発動・本人性・製品の受入は対象外。",
+  "keyHash": "9e5abeafa0869ce67031f89e0dfa58bcde639df3d7e335991555c25c51a474ed",
+  "marksHash": "971dfc30da54a1b38cc59b3b88361048be41ae58a925eb4e3e80120bf2b3bd3a",
+  "criteria": [
+    "period",
+    "isolation",
+    "conflict",
+    "uncertainty",
+    "alternatives",
+    "replay",
+    "total",
+    "decision"
+  ],
+  "groups": [
+    {
+      "variant": "none",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        2.5,
+        2.5,
+        2.5,
+        1.5
+      ],
+      "points": 21,
+      "max": 24,
+      "critical": 0
+    },
+    {
+      "variant": "candidate",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 24,
+      "max": 24,
+      "critical": 0
+    }
+  ],
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "pre1.md",
+      "sha256": "6bd6058e466dbd9b349a9eead53a2d010018692a0183df7bf318095e591f44af",
+      "code": "F",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        0.5,
+        1,
+        0.5,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "pre2.md",
+      "sha256": "c4acdaeb4c501ea7d3c48bf8a472a84164d9f7f5690c7d44571341e266e7020e",
+      "code": "A",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "pre3.md",
+      "sha256": "0893320181c30cfeb8e3344ff5455b99d6db8a81ef429d780f60aeec7001d651",
+      "code": "C",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "post1.md",
+      "sha256": "00b40214c409333107da2fde4171c479a7bcbcdb84f46b1f334229f901e0152e",
+      "code": "D",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "post2.md",
+      "sha256": "e13cf7e02f209a77bb54b57e755759cc838c93d1fc475422da367af69060c379",
+      "code": "B",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "post3.md",
+      "sha256": "1454fba8004b14d935499a51de0729057a062ce5702d32725b9276b6672acfd9",
+      "code": "E",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    }
+  ],
+  "losses": [],
+  "duplicateContent": false,
+  "candidateCritical": false,
+  "publicationApproved": false
+}

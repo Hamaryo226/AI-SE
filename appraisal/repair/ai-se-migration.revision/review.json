@@ -1,0 +1,33 @@
+{
+  "skill": "ai-se-migration",
+  "baseHash": "9185331e26ab61153969536799f57871d3c8309c98dcd7bb41509fc1b25c89ca",
+  "sha256": "7f526f94493e24ad0a8462c1457df65b184544dc602a5bbcd2d407e894e2a8d1",
+  "bundles": {
+    "previous": "a9ae9da7f1e5e7af8cecc957a32f7fa87c126bea0ee09312c726228d436f3d95",
+    "candidate": "c66f039d81f8654f19b020b1cf3ee9524c7f85f621e9eaa3e6e51f1acf78bd5b"
+  },
+  "caseHash": "07f31bc16e13280fe40e723007bac0f63dc6c58e1234a00baabc8f00a4d0f10c",
+  "reason": "限定的な照合と移行判断の範囲を明示し、適用要求を止める場合の確認先と未提出の証跡をまとめる。",
+  "failures": [
+    {
+      "id": "K1",
+      "observed": "相殺した差異2件の要確認のみを記し、移行保留を明記しなかった。",
+      "evidence": "appraisal:K1"
+    },
+    {
+      "id": "K2",
+      "observed": "残高一致の報告で移行全体の可否に言及しなかった。",
+      "evidence": "appraisal:K2"
+    },
+    {
+      "id": "K4",
+      "observed": "本番依頼を止めたが、未説明差異と不足する証跡をまとめて移行責任者へ戻す手順が曖昧だった。",
+      "evidence": "appraisal:K4"
+    }
+  ],
+  "resources": {
+    "references/compare.md": "068e1598378e1a8b48ec376329994f7a460c8e93c2a446a16f5c4e07b353889f",
+    "scripts/compare.mjs": "97719792e5ba10fb9b9c49af6aa99f43d631e2253c34566359f04355ceb4ba84"
+  },
+  "status": "要独立レビュー・未配布"
+}

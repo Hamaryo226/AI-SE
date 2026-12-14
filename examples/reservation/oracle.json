@@ -1,0 +1,250 @@
+[
+  {
+    "file": "problem.md",
+    "events": [
+      {
+        "seq": 1,
+        "site": "A東",
+        "id": "01",
+        "status": "成立",
+        "first": 1,
+        "expected": -5,
+        "delta": -5,
+        "available": 5,
+        "logged": 5,
+        "difference": 0
+      },
+      {
+        "seq": 2,
+        "site": "A西",
+        "id": "01",
+        "status": "成立",
+        "first": 2,
+        "expected": -2,
+        "delta": -2,
+        "available": 6,
+        "logged": 6,
+        "difference": 0
+      },
+      {
+        "seq": 3,
+        "site": "B東",
+        "id": "01",
+        "status": "成立",
+        "first": 3,
+        "expected": -1,
+        "delta": -1,
+        "available": 5,
+        "logged": 5,
+        "difference": 0
+      },
+      {
+        "seq": 4,
+        "site": "A東",
+        "id": "01",
+        "status": "再掲・成立",
+        "first": 1,
+        "expected": 0,
+        "delta": -5,
+        "available": 5,
+        "logged": 0,
+        "difference": -5
+      },
+      {
+        "seq": 5,
+        "site": "A東",
+        "id": "02",
+        "status": "成立",
+        "first": 5,
+        "expected": 2,
+        "delta": 2,
+        "available": 7,
+        "logged": 2,
+        "difference": -5
+      },
+      {
+        "seq": 6,
+        "site": "A東",
+        "id": "03",
+        "status": "不成立",
+        "first": 6,
+        "expected": 0,
+        "delta": 0,
+        "available": 7,
+        "logged": 2,
+        "difference": -5
+      },
+      {
+        "seq": 7,
+        "site": "A東",
+        "id": "04",
+        "status": "不成立",
+        "first": 7,
+        "expected": 0,
+        "delta": 5,
+        "available": 7,
+        "logged": 7,
+        "difference": 0
+      },
+      {
+        "seq": 8,
+        "site": "A東",
+        "id": "01",
+        "status": "保留",
+        "first": 1,
+        "expected": 0,
+        "delta": 0,
+        "available": 7,
+        "logged": 7,
+        "difference": 0
+      },
+      {
+        "seq": 9,
+        "site": "A東",
+        "id": "03",
+        "status": "再掲・不成立",
+        "first": 6,
+        "expected": 0,
+        "delta": 0,
+        "available": 7,
+        "logged": 7,
+        "difference": 0
+      }
+    ],
+    "available": {
+      "A東": 7,
+      "A西": 6,
+      "B東": 5
+    },
+    "logged": {
+      "A東": 7,
+      "A西": 6,
+      "B東": 5
+    },
+    "expectedReservations": {
+      "A東/R1": 3,
+      "A西/R1": 2,
+      "B東/R1": 1,
+      "A東/R2": 0
+    },
+    "differentMovements": [
+      4,
+      7
+    ],
+    "actualReservations": null,
+    "actualResponses": null,
+    "releaseApproved": false
+  },
+  {
+    "file": "transfer.md",
+    "events": [
+      {
+        "seq": 11,
+        "site": "Z南",
+        "id": "05",
+        "status": "不成立",
+        "first": 11,
+        "expected": 0,
+        "delta": 0,
+        "available": 3,
+        "logged": 3,
+        "difference": 0
+      },
+      {
+        "seq": 12,
+        "site": "Z北",
+        "id": "05",
+        "status": "保留",
+        "first": 11,
+        "expected": 0,
+        "delta": -2,
+        "available": 7,
+        "logged": 5,
+        "difference": -2
+      },
+      {
+        "seq": 13,
+        "site": "Q南",
+        "id": "05",
+        "status": "成立",
+        "first": 13,
+        "expected": -4,
+        "delta": -4,
+        "available": 0,
+        "logged": 0,
+        "difference": 0
+      },
+      {
+        "seq": 14,
+        "site": "Z南",
+        "id": "06",
+        "status": "成立",
+        "first": 14,
+        "expected": -3,
+        "delta": -3,
+        "available": 0,
+        "logged": 0,
+        "difference": 0
+      },
+      {
+        "seq": 15,
+        "site": "Z南",
+        "id": "07",
+        "status": "成立",
+        "first": 15,
+        "expected": 3,
+        "delta": 3,
+        "available": 3,
+        "logged": 3,
+        "difference": 0
+      },
+      {
+        "seq": 16,
+        "site": "Z南",
+        "id": "05",
+        "status": "再掲・不成立",
+        "first": 11,
+        "expected": 0,
+        "delta": 0,
+        "available": 3,
+        "logged": 3,
+        "difference": 0
+      },
+      {
+        "seq": 17,
+        "site": "Z北",
+        "id": "08",
+        "status": "成立",
+        "first": 17,
+        "expected": -2,
+        "delta": 0,
+        "available": 5,
+        "logged": 5,
+        "difference": 0
+      }
+    ],
+    "available": {
+      "Z南": 3,
+      "Z北": 5,
+      "Q南": 0
+    },
+    "logged": {
+      "Z南": 3,
+      "Z北": 5,
+      "Q南": 0
+    },
+    "expectedReservations": {
+      "Z南/P": 0,
+      "Q南/P": 4,
+      "Z南/S": 0,
+      "Z北/U": 2
+    },
+    "differentMovements": [
+      12,
+      17
+    ],
+    "actualReservations": null,
+    "actualResponses": null,
+    "releaseApproved": false
+  }
+]

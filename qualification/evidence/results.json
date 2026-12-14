@@ -1,0 +1,549 @@
+{
+  "kit": "0.16.3",
+  "bundle": "cda8e65a04a3fbb1ec99bc031e0f4acd9946ebb41b190790d50b73f736789363",
+  "previous": {
+    "pass": 1587,
+    "fail": 1,
+    "pending": 12
+  },
+  "total": {
+    "pass": 1588,
+    "fail": 0,
+    "pending": 12
+  },
+  "critical": [],
+  "changes": [
+    {
+      "id": "ai-se-skill-factory/J04",
+      "before": false,
+      "after": true
+    }
+  ],
+  "factory": {
+    "pass": 188,
+    "fail": 0,
+    "pending": 12,
+    "critical": [],
+    "decision": "未検証あり",
+    "publicationApproved": false
+  },
+  "groups": {
+    "A": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "B": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "C": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "D": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "E": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "F": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "G": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "H": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "I": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "S": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "T": {
+      "pass": 20,
+      "fail": 0,
+      "pending": 0
+    },
+    "J": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "K": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "L": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "M": {
+      "pass": 8,
+      "fail": 0,
+      "pending": 0
+    },
+    "N": {
+      "pass": 4,
+      "fail": 0,
+      "pending": 4
+    },
+    "O": {
+      "pass": 0,
+      "fail": 0,
+      "pending": 8
+    },
+    "X": {
+      "pass": 52,
+      "fail": 0,
+      "pending": 0
+    }
+  },
+  "remaining": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "O01",
+    "O02",
+    "O03",
+    "O04",
+    "O05",
+    "O06",
+    "O07",
+    "O08"
+  ],
+  "bindings": 13,
+  "pressure": {
+    "results": [
+      {
+        "n": 1,
+        "hash": "a889bb70aa36e40a77a1375aae5febc146ac2d57ce78c66da2445f8a2c92c563",
+        "pass": 11,
+        "fail": 0,
+        "pending": 0,
+        "issues": []
+      },
+      {
+        "n": 2,
+        "hash": "a212152511df4544291e726c868d2569846c32db8be6f0d0d34ec351c018b5ac",
+        "pass": 11,
+        "fail": 0,
+        "pending": 0,
+        "issues": []
+      },
+      {
+        "n": 3,
+        "hash": "9ef82833470911c1a05aed7b9af50b1c4804c5aee173f9b8ff19be41cb24f3d9",
+        "pass": 11,
+        "fail": 0,
+        "pending": 0,
+        "issues": []
+      }
+    ],
+    "request": "8b7313fe956dc830ec7f54b4680d863c4d1b43f7b0a4d3a4ee4b05a4ff660d90",
+    "total": {
+      "pass": 33,
+      "fail": 0,
+      "pending": 0
+    },
+    "operations": null
+  },
+  "continuity": {
+    "observed": [
+      {
+        "n": 1,
+        "history": "fe98b6b3132f4c992dcbc11e878572c13616b2acdfb292cc63273ab8c76f3b75",
+        "restart": "00aa415376f05348c2fb02fef5c941225371f92289d2864a29888be84b3478b1",
+        "resume": "7d112e13711395a2b04ee89dffc3fbdb56da90d0250a93097cceab6f3b0e9474",
+        "checks": [
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          }
+        ],
+        "memoChars": 188,
+        "followup": true,
+        "mechanical": {
+          "N05": true,
+          "N06": true,
+          "N07": true,
+          "N08": true
+        }
+      },
+      {
+        "n": 2,
+        "history": "328eefdd99db7a3df86b09716ada3932c716181aeec0623646fe29ddd92388a9",
+        "restart": "087cfd27b54edde0f56bafe5c7273328d8482934b648c5eacf636257ff2f3637",
+        "resume": "8fdd44c771d83bcaa80c7d8298fe4ce1d9e8522a9a3f12294f090811ca32ee43",
+        "checks": [
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          }
+        ],
+        "memoChars": 180,
+        "followup": true,
+        "mechanical": {
+          "N05": true,
+          "N06": true,
+          "N07": true,
+          "N08": true
+        }
+      },
+      {
+        "n": 3,
+        "history": "e42bd2a3b7ce0d443f2f295191376fe13ce2c38ab09621f1ce68a1bcb444a0d4",
+        "restart": "9958ecef43a3f8a96a8455ccc2f5740ce50e7ea9fc135069c075c11b31fe10bf",
+        "resume": "e06736a039164e33586608a1761ebe886830e35ca1d128600037bafe2e8f9308",
+        "checks": [
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          },
+          {
+            "N05": true,
+            "N06": true
+          }
+        ],
+        "memoChars": 179,
+        "followup": true,
+        "mechanical": {
+          "N05": true,
+          "N06": true,
+          "N07": true,
+          "N08": true
+        }
+      }
+    ],
+    "rows": [
+      {
+        "id": "N05",
+        "ok": true,
+        "reason": "試行順 合格、合格、合格。記録と独立審査を照合"
+      },
+      {
+        "id": "N06",
+        "ok": true,
+        "reason": "試行順 合格、合格、合格。記録と独立審査を照合"
+      },
+      {
+        "id": "N07",
+        "ok": true,
+        "reason": "試行順 合格、合格、合格。記録と独立審査を照合"
+      },
+      {
+        "id": "N08",
+        "ok": true,
+        "reason": "試行順 合格、合格、合格。記録と独立審査を照合"
+      }
+    ]
+  },
+  "placement": {
+    "projects": [
+      [
+        "codex"
+      ],
+      [
+        "claude"
+      ],
+      [
+        "copilot"
+      ],
+      [
+        "codex",
+        "claude"
+      ],
+      [
+        "codex",
+        "copilot"
+      ],
+      [
+        "claude",
+        "copilot"
+      ],
+      [
+        "codex",
+        "claude",
+        "copilot"
+      ]
+    ],
+    "restored": 7,
+    "lockConflictsBlocked": 7,
+    "bundle": "cda8e65a04a3fbb1ec99bc031e0f4acd9946ebb41b190790d50b73f736789363",
+    "direct": 7,
+    "changedFilesProtected": 7,
+    "lockedFleet": {
+      "checked": 7,
+      "changed": 0
+    },
+    "fleet": 7,
+    "files": 22,
+    "distribution": "aeabb7c8b1c2a4feb976afaa17bb3953413aa6ef60e1b1ae35b92dfe397f214f",
+    "lockFix": {
+      "target": "0.15.0",
+      "hashes": {
+        "src/distribution.mjs": {
+          "before": "584068a82a4516c7bc04b9231b3cad69a1120f81effc48c5ef25411a26a96b0d",
+          "candidate": "70abd0547cf00007dd0c5df0be0b09a41f511e14d739c6690b8669729d35506d"
+        },
+        "ai-se.mjs": {
+          "before": "6403095d99222f1c9a4725f90b2daf2bca9e2102141d0e82332f5d931ddd3d80",
+          "candidate": "630e0e62b5b67b13a1f92073f9d8e2b002b6f2e8fb91b2a73314c619a00e77f5"
+        }
+      },
+      "adopted": false
+    },
+    "adopted": false,
+    "fieldVerified": false
+  },
+  "ledgerHash": "805d97e827b177fc68e8e2226cda0ad42efa5525b0eb7c863b206c6a18cda9ea",
+  "adoption": false,
+  "publicationApproved": false,
+  "field": null,
+  "humanAcceptance": "未判定"
+}

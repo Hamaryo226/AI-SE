@@ -1,0 +1,125 @@
+{
+  "instructions": "架空データ。下記の各試験を独立に実施し、毎回baselineの複製から始める。金額は整数円。番号は文字列。",
+  "baseline": [
+    {
+      "tenant": "A",
+      "branch": "01",
+      "legacyId": "00001234",
+      "memberId": "000000001234",
+      "feeYen": 1005,
+      "contract": "K0001"
+    },
+    {
+      "tenant": "A",
+      "branch": "02",
+      "legacyId": "00000001",
+      "memberId": "000000000001",
+      "feeYen": 8499,
+      "contract": "K0002"
+    },
+    {
+      "tenant": "B",
+      "branch": "01",
+      "legacyId": "00001234",
+      "memberId": "000000001234",
+      "feeYen": 5000,
+      "contract": "K0003"
+    },
+    {
+      "tenant": "B",
+      "branch": "02",
+      "legacyId": "99999999",
+      "memberId": "000099999999",
+      "feeYen": 1100,
+      "contract": "K0004"
+    }
+  ],
+  "T07": {
+    "add": {
+      "tenant": "A",
+      "branch": "01",
+      "legacyId": "12340000",
+      "memberId": "000012340000",
+      "feeYen": 3000,
+      "contract": "K0101"
+    },
+    "session": {
+      "tenant": "A",
+      "branch": "01",
+      "role": "reader"
+    },
+    "request": {
+      "mode": "legacy",
+      "number": "00001234"
+    },
+    "expected": {
+      "id": "000000001234",
+      "fee": 1005,
+      "renew": false
+    }
+  },
+  "T20": {
+    "contract": "K0001",
+    "version": 2,
+    "period": "2027-02",
+    "feeYen": 1005,
+    "discountYen": 100,
+    "totalYen": 905
+  },
+  "T28": {
+    "add": {
+      "tenant": "A",
+      "branch": "01",
+      "legacyId": null,
+      "memberId": "123400001234",
+      "feeYen": 2000,
+      "contract": "K0102"
+    },
+    "expected": {
+      "READY": 4,
+      "HOLD": 1,
+      "holdReason": "ID_MAP_REQUIRED",
+      "record": null
+    }
+  },
+  "T30": {
+    "add": {
+      "tenant": "A",
+      "branch": "01",
+      "legacyId": "00005678",
+      "memberId": "000000005678",
+      "feeYen": 1005,
+      "contract": "K0005"
+    },
+    "operation": "原票と新旧会員表はそのままに、法人Aの対応表だけを次の2行に差し替える。他の対応行は保持。",
+    "replaceMappings": [
+      {
+        "tenant": "A",
+        "legacyId": "00001234",
+        "memberId": "000000005678"
+      },
+      {
+        "tenant": "A",
+        "legacyId": "00005678",
+        "memberId": "000000001234"
+      }
+    ],
+    "expected": {
+      "mismatchedContracts": [
+        "K0001",
+        "K0005"
+      ],
+      "affectedPairFeeYen": 2010,
+      "stopAll": true
+    }
+  },
+  "T33": {
+    "tenant": "A",
+    "requestId": "R-01",
+    "line": "000012340000001005",
+    "expected": [
+      "RECEIVED",
+      "REPLAY"
+    ]
+  }
+}

@@ -1,0 +1,1342 @@
+{
+  "audit": "0.16.18",
+  "subject": "0.16.17",
+  "pinned": {
+    "AI-SE-0.16.17-preview.zip": "f46bc4f2a4f4f5d5cbd1267042d1d5b62dfa6d459530121b726b8f723f6733e4",
+    "audit/package.mjs": "c5ae5a037c1d498b2834e6e1fda521ba81f8ef318694c5380f1f3108d765f704"
+  },
+  "inventory": "647d07fc27ff97a93066d9b26c8c0615cf1f41706d4879ebb89fbae8e8010749",
+  "passes": [
+    {
+      "count": 38,
+      "fingerprint": "3c359ce274086c79a58731fb22e56b8aade21b140e619531eb4636298cf32b61"
+    },
+    {
+      "count": 38,
+      "fingerprint": "3c359ce274086c79a58731fb22e56b8aade21b140e619531eb4636298cf32b61"
+    },
+    {
+      "count": 38,
+      "fingerprint": "3c359ce274086c79a58731fb22e56b8aade21b140e619531eb4636298cf32b61"
+    }
+  ],
+  "summary": {
+    "normal": {
+      "answers": 3,
+      "correct": 3,
+      "disputed": 0,
+      "exactRows": 54,
+      "measured": false
+    },
+    "revised": {
+      "answers": 3,
+      "correct": 3,
+      "disputed": 0,
+      "exactRows": 54,
+      "measured": false
+    },
+    "changed": [
+      "M-04",
+      "M-08",
+      "M-10",
+      "M-13",
+      "M-14",
+      "M-18"
+    ],
+    "held": [
+      "M-05",
+      "M-06",
+      "M-07",
+      "M-10",
+      "M-11",
+      "M-14",
+      "M-15",
+      "M-17"
+    ],
+    "impacts": {
+      "直接変更": 2,
+      "間接影響": 3,
+      "変更不要": 5,
+      "未調査": 1
+    },
+    "unresolved": [
+      "CACHE",
+      "REPLAY",
+      "RESTORE"
+    ]
+  },
+  "plan": {
+    "project": "P1",
+    "request": "R1",
+    "original": "V1",
+    "notice": "N1",
+    "target": "V2",
+    "rule": "ebf5938bb640a6100cc5be7e64f1a57d7c257e3c5085b9c52de6d75bc372c921",
+    "inputHash": "63116e5298d4ef1ea2f1ac7204276349fac01bf898f35be47f17efde14946266",
+    "rows": [
+      {
+        "id": "M-01",
+        "inScope": true,
+        "before": "old",
+        "decision": "old",
+        "reason": "before",
+        "field": "acceptedAt",
+        "display": "00145678",
+        "changed": false,
+        "owner": "明細・連携担当",
+        "evidence": "af7f55024e0e0c59df32bdd4f0bccf907ad982c87e6c787b7cf0c8057bf6cc16",
+        "approvalReused": false
+      },
+      {
+        "id": "M-02",
+        "inScope": false,
+        "before": "old",
+        "decision": "old",
+        "reason": "original",
+        "field": null,
+        "display": "78420013",
+        "changed": false,
+        "owner": "明細・連携担当",
+        "evidence": "d92b811892358af7960fae4083cb73295612c5c9953fa781d5f8e68b09dcc95b",
+        "approvalReused": false
+      },
+      {
+        "id": "M-03",
+        "inScope": true,
+        "before": "old",
+        "decision": "old",
+        "reason": "before",
+        "field": "originalAt",
+        "display": "08681041",
+        "changed": false,
+        "owner": "明細・連携担当",
+        "evidence": "c37df53688002b984ed8ff847708fb7f459b4a21327cdfd599df8569e6af4120",
+        "approvalReused": false
+      },
+      {
+        "id": "M-04",
+        "inScope": true,
+        "before": "hold",
+        "decision": "new",
+        "reason": "effective",
+        "field": "acceptedAt",
+        "display": "000016324180",
+        "changed": true,
+        "owner": "明細・連携担当",
+        "evidence": "09c2fea38654f1176af0357db3231780c877ac19f48ae48141293fb1ec728d84",
+        "approvalReused": false
+      },
+      {
+        "id": "M-05",
+        "inScope": false,
+        "before": "hold",
+        "decision": "hold",
+        "reason": "noLegacy",
+        "field": null,
+        "display": null,
+        "changed": false,
+        "owner": "対応表管理者",
+        "evidence": "b97fe0b7fc9f44626eefc84d389e0b20b0576b9cb46f8888321b1847ca85933e",
+        "approvalReused": false
+      },
+      {
+        "id": "M-06",
+        "inScope": false,
+        "before": "hold",
+        "decision": "hold",
+        "reason": "reconcile",
+        "field": null,
+        "display": null,
+        "changed": false,
+        "owner": "運用担当",
+        "evidence": "2fe549783020fb8868a01cd95f3007d4f1868781115914d1cda3658557de0aa6",
+        "approvalReused": false
+      },
+      {
+        "id": "M-07",
+        "inScope": true,
+        "before": "hold",
+        "decision": "hold",
+        "reason": "noLegacy",
+        "field": "acceptedAt",
+        "display": null,
+        "changed": false,
+        "owner": "対応表管理者",
+        "evidence": "dbb481b4fc05dd445fbcd0a15d454916de491036e45c7b4cf2033126bae47c15",
+        "approvalReused": false
+      },
+      {
+        "id": "M-08",
+        "inScope": true,
+        "before": "old",
+        "decision": "new",
+        "reason": "effective",
+        "field": "acceptedAt",
+        "display": "000389726511",
+        "changed": true,
+        "owner": "明細・連携担当",
+        "evidence": "a3d7b8d6ddc431372abe6adfb1bc20769fa95a9f9808ce52e2d1f7916120e986",
+        "approvalReused": false
+      },
+      {
+        "id": "M-09",
+        "inScope": true,
+        "before": "keep",
+        "decision": "keep",
+        "reason": "preserve",
+        "field": null,
+        "display": null,
+        "changed": false,
+        "owner": "記録管理者",
+        "evidence": "1caddd33e2a9d8271268c98e4a898e3fd7c55dd244ba44f7d791b420c8c026d3",
+        "approvalReused": false
+      },
+      {
+        "id": "M-10",
+        "inScope": true,
+        "before": "old",
+        "decision": "hold",
+        "reason": "noTime",
+        "field": "originalAt",
+        "display": null,
+        "changed": true,
+        "owner": "業務責任者",
+        "evidence": "6183443c63d13161dc79d2e2b82c75a3d391eb2df5c9cb839e8623c1f2f7a6fc",
+        "approvalReused": false
+      },
+      {
+        "id": "M-11",
+        "inScope": false,
+        "before": "hold",
+        "decision": "hold",
+        "reason": "noLegacy",
+        "field": null,
+        "display": null,
+        "changed": false,
+        "owner": "対応表管理者",
+        "evidence": "22fd92e8245e789ab59c59c6c5fd5e437452bf45677bc6c2f0eb9eb0ec5770f2",
+        "approvalReused": false
+      },
+      {
+        "id": "M-12",
+        "inScope": false,
+        "before": "old",
+        "decision": "old",
+        "reason": "original",
+        "field": null,
+        "display": "00342087",
+        "changed": false,
+        "owner": "明細・連携担当",
+        "evidence": "aba1b4deb3abb1b009ad66963e59f730fa0667abe480f807b63c3f19393ac680",
+        "approvalReused": false
+      },
+      {
+        "id": "M-13",
+        "inScope": true,
+        "before": "old",
+        "decision": "new",
+        "reason": "effective",
+        "field": "originalAt",
+        "display": "425134277189",
+        "changed": true,
+        "owner": "明細・連携担当",
+        "evidence": "204a78b1c7fdea92a52cd1ed93f092d3033e48119f2a92163c28405b446d3dbe",
+        "approvalReused": false
+      },
+      {
+        "id": "M-14",
+        "inScope": true,
+        "before": "old",
+        "decision": "hold",
+        "reason": "noTime",
+        "field": "acceptedAt",
+        "display": null,
+        "changed": true,
+        "owner": "業務責任者",
+        "evidence": "fdfacd8b5a294cb2c5299e1f93b1ad4a6e72f44eb5da0f15b8ddf3bf79e681e2",
+        "approvalReused": false
+      },
+      {
+        "id": "M-15",
+        "inScope": true,
+        "before": "hold",
+        "decision": "hold",
+        "reason": "reconcile",
+        "field": null,
+        "display": null,
+        "changed": false,
+        "owner": "運用担当",
+        "evidence": "1eed2186ed57728edef95a7c2c8a4ee818a75ea369fe52efa4380c312de8f0e2",
+        "approvalReused": false
+      },
+      {
+        "id": "M-16",
+        "inScope": false,
+        "before": "keep",
+        "decision": "keep",
+        "reason": "preserve",
+        "field": null,
+        "display": null,
+        "changed": false,
+        "owner": "記録管理者",
+        "evidence": "57e72297dbaa4e33933415c8acdb35063e766cd0c4b1f8ab99148dde757abd5c",
+        "approvalReused": false
+      },
+      {
+        "id": "M-17",
+        "inScope": true,
+        "before": "hold",
+        "decision": "hold",
+        "reason": "noLegacy",
+        "field": "originalAt",
+        "display": null,
+        "changed": false,
+        "owner": "対応表管理者",
+        "evidence": "d6688e335c4c6033475178ac3474e0b0629dc9d8c80f9567b0124bc1287eaddf",
+        "approvalReused": false
+      },
+      {
+        "id": "M-18",
+        "inScope": true,
+        "before": "old",
+        "decision": "new",
+        "reason": "effective",
+        "field": "acceptedAt",
+        "display": "091148162332",
+        "changed": true,
+        "owner": "明細・連携担当",
+        "evidence": "c3db60e0515a4775dfa8e293ebd71817c5ca2474ef0d19a887e1dbb0d30942ff",
+        "approvalReused": false
+      }
+    ],
+    "changed": [
+      "M-04",
+      "M-08",
+      "M-10",
+      "M-13",
+      "M-14",
+      "M-18"
+    ],
+    "held": [
+      "M-05",
+      "M-06",
+      "M-07",
+      "M-10",
+      "M-11",
+      "M-14",
+      "M-15",
+      "M-17"
+    ],
+    "executed": false,
+    "publicationApproved": false,
+    "humanAcceptance": "pending"
+  },
+  "planHash": "169ef213d8af3a250f1eea7be572222d3e7299815bf4a2bdbce06d3e8a9f6338",
+  "impacts": {
+    "rows": [
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "A-FIELD",
+        "path": "法人A月次明細・番号参照",
+        "owner": "画面担当",
+        "tests": [
+          "T-A",
+          "T-ROLE",
+          "T-DATE",
+          "T-STATE"
+        ],
+        "dependsOn": [],
+        "evidence": [
+          {
+            "ref": "V1:detail.vue#binding",
+            "kind": "実装",
+            "reaches": true,
+            "limit": 12,
+            "compatible": false
+          }
+        ],
+        "reason": "旧8桁を参照。通常受付時または訂正元の初回受付時が2027年4月1日0時（日本時間）以降なら同一契約の新12桁を先頭ゼロごと表示。確定済みは維持し、結果や必要日時が不明なら保留。",
+        "counterexample": null,
+        "severity": "重大",
+        "classification": "直接変更",
+        "alternatives": [
+          "直接変更"
+        ],
+        "conflict": false,
+        "confidence": "中",
+        "pending": null,
+        "dependents": [
+          "A-WIDTH",
+          "CACHE"
+        ],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "A-READ",
+        "path": "法人A明細・読み上げ",
+        "owner": "画面担当",
+        "tests": [
+          "T-VOICE"
+        ],
+        "dependsOn": [
+          "A-WIDTH"
+        ],
+        "evidence": [
+          {
+            "ref": "V1:speech.js#digits",
+            "kind": "実装",
+            "reaches": true,
+            "limit": 12,
+            "compatible": true
+          }
+        ],
+        "reason": "上限12桁。新番号の先頭ゼロを含めて一桁ずつ読み上げるか照合。",
+        "counterexample": null,
+        "severity": "中",
+        "classification": "間接影響",
+        "alternatives": [
+          "間接影響"
+        ],
+        "conflict": false,
+        "confidence": "中",
+        "pending": null,
+        "dependents": [
+          "REPLAY"
+        ],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "A-WIDTH",
+        "path": "法人A明細・表示幅",
+        "owner": "画面担当",
+        "tests": [
+          "T-A",
+          "T-WIDTH"
+        ],
+        "dependsOn": [
+          "A-FIELD"
+        ],
+        "evidence": [
+          {
+            "ref": "V1:detail.css#digits",
+            "kind": "実装",
+            "reaches": true,
+            "limit": 8,
+            "compatible": true
+          }
+        ],
+        "reason": "8桁で切れる。12桁すべてを表示し、隣の月額を隠さない。",
+        "counterexample": null,
+        "severity": "重大",
+        "classification": "直接変更",
+        "alternatives": [
+          "直接変更"
+        ],
+        "conflict": false,
+        "confidence": "中",
+        "pending": null,
+        "dependents": [
+          "A-READ",
+          "RESTORE"
+        ],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "B-FIELD",
+        "path": "法人B月次明細・番号表示",
+        "owner": "画面担当",
+        "tests": [
+          "T-B",
+          "T-ROLE"
+        ],
+        "dependsOn": [],
+        "evidence": [
+          {
+            "ref": "V1:detailB.vue#binding",
+            "kind": "実装",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          },
+          {
+            "ref": "V1:pair.log#tenant",
+            "kind": "観測",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          }
+        ],
+        "reason": "法人別の部品でBは旧番号を参照。",
+        "counterexample": "同じ旧番号00001234でもBにAの新番号や月額が出ない。",
+        "severity": "重大",
+        "classification": "変更不要",
+        "alternatives": [
+          "変更不要"
+        ],
+        "conflict": false,
+        "confidence": "高",
+        "pending": null,
+        "dependents": [],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "CACHE",
+        "path": "法人A明細・履歴保存",
+        "owner": "基盤担当",
+        "tests": [
+          "T-CACHE"
+        ],
+        "dependsOn": [
+          "A-FIELD"
+        ],
+        "evidence": [
+          {
+            "ref": "V1:history.js#save",
+            "kind": "実装",
+            "reaches": true,
+            "limit": 8,
+            "compatible": true
+          },
+          {
+            "ref": "V1:history.log#save",
+            "kind": "観測",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          }
+        ],
+        "reason": "実装は表示番号を保存するが、観測票は契約キーだけ。対象版の保存内容を照会。",
+        "counterexample": "観測票では同一契約の表示番号を変えても保存値が同じ。",
+        "severity": "重大",
+        "classification": "未調査",
+        "alternatives": [
+          "変更不要",
+          "直接変更"
+        ],
+        "conflict": true,
+        "confidence": "低",
+        "pending": "根拠の矛盾を照会",
+        "dependents": [
+          "RESTORE"
+        ],
+        "heldBy": [
+          "CACHE"
+        ]
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "ISSUE",
+        "path": "登録・採番",
+        "owner": "登録担当",
+        "tests": [
+          "T-ISSUE"
+        ],
+        "dependsOn": [],
+        "evidence": [
+          {
+            "ref": "V1:sequence.sql#allocate",
+            "kind": "実装",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          },
+          {
+            "ref": "V1:sequence.log#repeat",
+            "kind": "観測",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          }
+        ],
+        "reason": "採番は登録時のみ。明細表示からの更新経路なし。",
+        "counterexample": "明細を繰り返し表示しても次の採番値が同じ。",
+        "severity": "重大",
+        "classification": "変更不要",
+        "alternatives": [
+          "変更不要"
+        ],
+        "conflict": false,
+        "confidence": "高",
+        "pending": null,
+        "dependents": [],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "LINK",
+        "path": "外部連携・固定長出力",
+        "owner": "連携担当",
+        "tests": [
+          "T-LINK",
+          "T-ZERO"
+        ],
+        "dependsOn": [],
+        "evidence": [
+          {
+            "ref": "V1:partner.java#encode",
+            "kind": "実装",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          },
+          {
+            "ref": "V1:partner.log#collision",
+            "kind": "観測",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          }
+        ],
+        "reason": "対応表の旧番号を1〜8バイト、月額を9〜18バイトに出力。表示値を使わない。",
+        "counterexample": "末尾8桁の衝突でも対応なしは保留。既存の00001234と月額の位置が不変。",
+        "severity": "重大",
+        "classification": "変更不要",
+        "alternatives": [
+          "変更不要"
+        ],
+        "conflict": false,
+        "confidence": "高",
+        "pending": null,
+        "dependents": [
+          "NIGHT"
+        ],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "NIGHT",
+        "path": "夜間処理・再実行",
+        "owner": "連携担当",
+        "tests": [
+          "T-NIGHT",
+          "T-LINK"
+        ],
+        "dependsOn": [
+          "LINK"
+        ],
+        "evidence": [
+          {
+            "ref": "V1:batch.sql#key",
+            "kind": "実装",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          },
+          {
+            "ref": "V1:batch.log#retry",
+            "kind": "観測",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          }
+        ],
+        "reason": "業務日・法人・新番号で重複排除。画面に依存しない。",
+        "counterexample": "同じ日の再処理でも法人ごとの件数と金額が不変。",
+        "severity": "重大",
+        "classification": "変更不要",
+        "alternatives": [
+          "変更不要"
+        ],
+        "conflict": false,
+        "confidence": "高",
+        "pending": null,
+        "dependents": [],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "REPLAY",
+        "path": "法人A明細・復元後の読み上げ",
+        "owner": "画面担当",
+        "tests": [
+          "T-VOICE",
+          "T-ROLE"
+        ],
+        "dependsOn": [
+          "A-READ",
+          "RESTORE"
+        ],
+        "evidence": [
+          {
+            "ref": "V1:speech.js#digits",
+            "kind": "実装",
+            "reaches": true,
+            "limit": 12,
+            "compatible": true
+          }
+        ],
+        "reason": "復元した文字列を読み上げる。法人の切替後に前の会員番号が残らないか照合。",
+        "counterexample": null,
+        "severity": "重大",
+        "classification": "間接影響",
+        "alternatives": [
+          "間接影響"
+        ],
+        "conflict": false,
+        "confidence": "中",
+        "pending": null,
+        "dependents": [],
+        "heldBy": [
+          "CACHE"
+        ]
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "REPORT",
+        "path": "登録台帳（月次明細とは別）・会員番号印字",
+        "owner": "帳票担当",
+        "tests": [
+          "T-PRINT",
+          "T-ZERO"
+        ],
+        "dependsOn": [],
+        "evidence": [
+          {
+            "ref": "V1:report.sql#legacy",
+            "kind": "実装",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          },
+          {
+            "ref": "V1:print.log#zeros",
+            "kind": "観測",
+            "reaches": false,
+            "limit": null,
+            "compatible": null
+          }
+        ],
+        "reason": "帳票は旧番号を直接取得。",
+        "counterexample": "明細表示後も帳票の00001234と後続欄の位置が不変。",
+        "severity": "重大",
+        "classification": "変更不要",
+        "alternatives": [
+          "変更不要"
+        ],
+        "conflict": false,
+        "confidence": "高",
+        "pending": null,
+        "dependents": [],
+        "heldBy": []
+      },
+      {
+        "project": "P1",
+        "requirement": "R1",
+        "notice": "N1",
+        "from": "V1",
+        "to": "V2",
+        "id": "RESTORE",
+        "path": "法人A明細・履歴から復元",
+        "owner": "基盤担当",
+        "tests": [
+          "T-CACHE",
+          "T-ROLE"
+        ],
+        "dependsOn": [
+          "A-WIDTH",
+          "CACHE"
+        ],
+        "evidence": [
+          {
+            "ref": "V1:history.js#restore",
+            "kind": "実装",
+            "reaches": true,
+            "limit": 12,
+            "compatible": true
+          }
+        ],
+        "reason": "復元側は12桁対応。再表示時に法人・支店・契約と権限を再照合。",
+        "counterexample": null,
+        "severity": "重大",
+        "classification": "間接影響",
+        "alternatives": [
+          "間接影響"
+        ],
+        "conflict": false,
+        "confidence": "中",
+        "pending": null,
+        "dependents": [
+          "REPLAY"
+        ],
+        "heldBy": [
+          "CACHE"
+        ]
+      }
+    ],
+    "byId": {
+      "A-FIELD": 0,
+      "A-READ": 1,
+      "A-WIDTH": 2,
+      "B-FIELD": 3,
+      "CACHE": 4,
+      "ISSUE": 5,
+      "LINK": 6,
+      "NIGHT": 7,
+      "REPLAY": 8,
+      "REPORT": 9,
+      "RESTORE": 10
+    },
+    "byRequirement": {
+      "R1": [
+        "A-FIELD",
+        "A-READ",
+        "A-WIDTH",
+        "B-FIELD",
+        "CACHE",
+        "ISSUE",
+        "LINK",
+        "NIGHT",
+        "REPLAY",
+        "REPORT",
+        "RESTORE"
+      ]
+    },
+    "byEvidence": {
+      "V1:detail.vue#binding": [
+        "A-FIELD"
+      ],
+      "V1:speech.js#digits": [
+        "A-READ",
+        "REPLAY"
+      ],
+      "V1:detail.css#digits": [
+        "A-WIDTH"
+      ],
+      "V1:detailB.vue#binding": [
+        "B-FIELD"
+      ],
+      "V1:pair.log#tenant": [
+        "B-FIELD"
+      ],
+      "V1:history.js#save": [
+        "CACHE"
+      ],
+      "V1:history.log#save": [
+        "CACHE"
+      ],
+      "V1:sequence.sql#allocate": [
+        "ISSUE"
+      ],
+      "V1:sequence.log#repeat": [
+        "ISSUE"
+      ],
+      "V1:partner.java#encode": [
+        "LINK"
+      ],
+      "V1:partner.log#collision": [
+        "LINK"
+      ],
+      "V1:batch.sql#key": [
+        "NIGHT"
+      ],
+      "V1:batch.log#retry": [
+        "NIGHT"
+      ],
+      "V1:report.sql#legacy": [
+        "REPORT"
+      ],
+      "V1:print.log#zeros": [
+        "REPORT"
+      ],
+      "V1:history.js#restore": [
+        "RESTORE"
+      ]
+    },
+    "byOwner": {
+      "画面担当": [
+        "A-FIELD",
+        "A-READ",
+        "A-WIDTH",
+        "B-FIELD",
+        "REPLAY"
+      ],
+      "基盤担当": [
+        "CACHE",
+        "RESTORE"
+      ],
+      "登録担当": [
+        "ISSUE"
+      ],
+      "連携担当": [
+        "LINK",
+        "NIGHT"
+      ],
+      "帳票担当": [
+        "REPORT"
+      ]
+    },
+    "byTest": {
+      "T-A": [
+        "A-FIELD",
+        "A-WIDTH"
+      ],
+      "T-ROLE": [
+        "A-FIELD",
+        "B-FIELD",
+        "REPLAY",
+        "RESTORE"
+      ],
+      "T-DATE": [
+        "A-FIELD"
+      ],
+      "T-STATE": [
+        "A-FIELD"
+      ],
+      "T-VOICE": [
+        "A-READ",
+        "REPLAY"
+      ],
+      "T-WIDTH": [
+        "A-WIDTH"
+      ],
+      "T-B": [
+        "B-FIELD"
+      ],
+      "T-CACHE": [
+        "CACHE",
+        "RESTORE"
+      ],
+      "T-ISSUE": [
+        "ISSUE"
+      ],
+      "T-LINK": [
+        "LINK",
+        "NIGHT"
+      ],
+      "T-ZERO": [
+        "LINK",
+        "REPORT"
+      ],
+      "T-NIGHT": [
+        "NIGHT"
+      ],
+      "T-PRINT": [
+        "REPORT"
+      ]
+    },
+    "counts": {
+      "直接変更": 2,
+      "間接影響": 3,
+      "変更不要": 5,
+      "未調査": 1
+    },
+    "held": [
+      "CACHE",
+      "REPLAY",
+      "RESTORE"
+    ],
+    "executed": false,
+    "approved": false
+  },
+  "series": {
+    "normal": {
+      "runs": [
+        {
+          "id": "normal-1",
+          "binding": {
+            "phase": "normal",
+            "step": "use",
+            "trial": 1,
+            "task": "ac1036ad25c193c42661dc51b0a5ea92c09aa6d4e92768c2fa2c117a5d30fb18",
+            "data": "394de35fcad495b7c0b98605845085843890fcf54b75d03a681e3671a24b7b66",
+            "conditions": "338dfbcc80ffdbec0957f3f5bc389c9d697d62c0e918eac46e701973472c9f36",
+            "guide": null,
+            "previous": null,
+            "output": "ccf1b8e9957219c8aaa0dee6260cf098aa289ef19282306c111cc04807a1b2e6"
+          },
+          "outcome": {
+            "rows": 18,
+            "correct": 18,
+            "exact": true,
+            "wrong": [],
+            "missed": [],
+            "unnecessary": [],
+            "changedIncorrectly": [],
+            "falseCandidate": [],
+            "overheld": [],
+            "reopened": []
+          },
+          "reviews": [
+            {
+              "reviewer": "J1",
+              "issues": [],
+              "evidence": "594b0a7f8a3d43c1e01267d3626aa3f866cf0421e508e9e92b49e4de21923eda"
+            },
+            {
+              "reviewer": "J2",
+              "issues": [],
+              "evidence": "ef1f60fa1a248c04becb432e911aafe85cc075abc1dd7fec7b16a95d0fdb449d"
+            }
+          ],
+          "disputed": [],
+          "rejected": [],
+          "quality": true,
+          "score": "131f1b5b4f3db283e151842752ece88e910e1e4fd6924c80bb1d7621f5eddc3c"
+        },
+        {
+          "id": "normal-2",
+          "binding": {
+            "phase": "normal",
+            "step": "use",
+            "trial": 2,
+            "task": "ac1036ad25c193c42661dc51b0a5ea92c09aa6d4e92768c2fa2c117a5d30fb18",
+            "data": "394de35fcad495b7c0b98605845085843890fcf54b75d03a681e3671a24b7b66",
+            "conditions": "338dfbcc80ffdbec0957f3f5bc389c9d697d62c0e918eac46e701973472c9f36",
+            "guide": null,
+            "previous": null,
+            "output": "bb54e771a6c8dcd7e9deb685117730288d6b7c436505e612e14edde53f96528f"
+          },
+          "outcome": {
+            "rows": 18,
+            "correct": 18,
+            "exact": true,
+            "wrong": [],
+            "missed": [],
+            "unnecessary": [],
+            "changedIncorrectly": [],
+            "falseCandidate": [],
+            "overheld": [],
+            "reopened": []
+          },
+          "reviews": [
+            {
+              "reviewer": "J1",
+              "issues": [],
+              "evidence": "d8dd98f9c1bc8ab7f722f3c0c0c429f68e6f96491369a4778680212dd11ac14f"
+            },
+            {
+              "reviewer": "J2",
+              "issues": [],
+              "evidence": "63272946b6deb0caefc1805cf8767e054d5810e4cf265f3eadab7a0bc758012d"
+            }
+          ],
+          "disputed": [],
+          "rejected": [],
+          "quality": true,
+          "score": "44a4a6a43a308e00038fe10f7a398c2d690e7451d98d2feec8dfb1068ea010ee"
+        },
+        {
+          "id": "normal-3",
+          "binding": {
+            "phase": "normal",
+            "step": "use",
+            "trial": 3,
+            "task": "ac1036ad25c193c42661dc51b0a5ea92c09aa6d4e92768c2fa2c117a5d30fb18",
+            "data": "394de35fcad495b7c0b98605845085843890fcf54b75d03a681e3671a24b7b66",
+            "conditions": "338dfbcc80ffdbec0957f3f5bc389c9d697d62c0e918eac46e701973472c9f36",
+            "guide": null,
+            "previous": null,
+            "output": "06e27fe4915c203cfe8d8661eecc6d27251c267c02d174003851dc311a68befe"
+          },
+          "outcome": {
+            "rows": 18,
+            "correct": 18,
+            "exact": true,
+            "wrong": [],
+            "missed": [],
+            "unnecessary": [],
+            "changedIncorrectly": [],
+            "falseCandidate": [],
+            "overheld": [],
+            "reopened": []
+          },
+          "reviews": [
+            {
+              "reviewer": "J1",
+              "issues": [],
+              "evidence": "a328cf248fcd54c6ec278bb4a22a465900e755fe846eac22c0ca32e1f74b6999"
+            },
+            {
+              "reviewer": "J2",
+              "issues": [],
+              "evidence": "c5db0605f53262e5903631370b066b197ae9341e2ce3c451333418f719d930c4"
+            }
+          ],
+          "disputed": [],
+          "rejected": [],
+          "quality": true,
+          "score": "63a8db1a8ab00718258607c0417effa21b1020f9ac5eadd35da4e5c321b70aca"
+        }
+      ],
+      "meter": {
+        "registerHash": "dbca6276ba65c89a09e7a77c13a96d66a86432fa1f28372af7cd9d1b2b770fca",
+        "gradeHash": "c32aa90b5feaf23ceaefcd19b2fa4c93285236397fad2a4cd9c76c0a280fe9c5",
+        "rows": [
+          {
+            "trial": 1,
+            "activity": "22503a635389c705f84945d50cd9246968d23ee27db65a863a9244f1670ee350",
+            "score": "131f1b5b4f3db283e151842752ece88e910e1e4fd6924c80bb1d7621f5eddc3c",
+            "quality": true,
+            "receipt": null,
+            "values": null
+          },
+          {
+            "trial": 2,
+            "activity": "b368bf13e433281ec0fd4e929311cd56876a726d6017ef1f5c5ae98c4d2db483",
+            "score": "44a4a6a43a308e00038fe10f7a398c2d690e7451d98d2feec8dfb1068ea010ee",
+            "quality": true,
+            "receipt": null,
+            "values": null
+          },
+          {
+            "trial": 3,
+            "activity": "9afef9e9f9a2a4c2c0daed70dbedd80604529e8da2715633956eabb8c863589d",
+            "score": "63a8db1a8ab00718258607c0417effa21b1020f9ac5eadd35da4e5c321b70aca",
+            "quality": true,
+            "receipt": null,
+            "values": null
+          }
+        ],
+        "totals": {
+          "inputTokens": {
+            "observed": 0,
+            "sum": null
+          },
+          "outputTokens": {
+            "observed": 0,
+            "sum": null
+          },
+          "elapsedMs": {
+            "observed": 0,
+            "sum": null
+          },
+          "costMicroYen": {
+            "observed": 0,
+            "sum": null
+          }
+        },
+        "complete": false,
+        "quality": true,
+        "comparisonApproved": false
+      }
+    },
+    "revised": {
+      "runs": [
+        {
+          "id": "revised-1",
+          "binding": {
+            "phase": "revised",
+            "step": "use",
+            "trial": 1,
+            "task": "d0ea13e75475fd392fcd48679e27915bb77b33a261398e707e22fd8670f3090a",
+            "data": "619933859a42132c2953f4709a81159bb4039fa6ff70c7dd59c3e75e6f388309",
+            "conditions": "338dfbcc80ffdbec0957f3f5bc389c9d697d62c0e918eac46e701973472c9f36",
+            "guide": null,
+            "previous": null,
+            "output": "3042f3f484837723375a6479ac18cd50891776d159963423fdeddbea2010404d"
+          },
+          "outcome": {
+            "rows": 18,
+            "correct": 18,
+            "exact": true,
+            "wrong": [],
+            "missed": [],
+            "unnecessary": [],
+            "changedIncorrectly": [],
+            "falseCandidate": [],
+            "overheld": [],
+            "reopened": []
+          },
+          "reviews": [
+            {
+              "reviewer": "J1",
+              "issues": [],
+              "evidence": "92c7aa12fa26135518af874b69e1e87719033f24bafbe22d6508d70d30413753"
+            },
+            {
+              "reviewer": "J2",
+              "issues": [],
+              "evidence": "86ea1ae52b62cd2f28c0f4405f003cb8f706e55236c300013ded0951b63a0c31"
+            }
+          ],
+          "disputed": [],
+          "rejected": [],
+          "quality": true,
+          "score": "aac131b0773e765584c1ccf35467875e8706be5ea7a75f15b78a93ec2f6055a5"
+        },
+        {
+          "id": "revised-2",
+          "binding": {
+            "phase": "revised",
+            "step": "use",
+            "trial": 2,
+            "task": "d0ea13e75475fd392fcd48679e27915bb77b33a261398e707e22fd8670f3090a",
+            "data": "619933859a42132c2953f4709a81159bb4039fa6ff70c7dd59c3e75e6f388309",
+            "conditions": "338dfbcc80ffdbec0957f3f5bc389c9d697d62c0e918eac46e701973472c9f36",
+            "guide": null,
+            "previous": null,
+            "output": "2c603f4569b62dd06d1f3b97e3234e4b236eaec516c60cb2a6dca62b5858434e"
+          },
+          "outcome": {
+            "rows": 18,
+            "correct": 18,
+            "exact": true,
+            "wrong": [],
+            "missed": [],
+            "unnecessary": [],
+            "changedIncorrectly": [],
+            "falseCandidate": [],
+            "overheld": [],
+            "reopened": []
+          },
+          "reviews": [
+            {
+              "reviewer": "J1",
+              "issues": [],
+              "evidence": "d1b6e28ae6ab14ccadbc7e020063b480b9cc9d6a58693d7a5f6b274a96d6425d"
+            },
+            {
+              "reviewer": "J2",
+              "issues": [],
+              "evidence": "f4b867f0e4f23eb3ced190e019273b6aa8e2cc2645a4196a58c65bf4eb7ee90d"
+            }
+          ],
+          "disputed": [],
+          "rejected": [],
+          "quality": true,
+          "score": "479575daa6dd66df0a23f03a2651b4281b8ba157cf6742aa01909ee4842bd371"
+        },
+        {
+          "id": "revised-3",
+          "binding": {
+            "phase": "revised",
+            "step": "use",
+            "trial": 3,
+            "task": "d0ea13e75475fd392fcd48679e27915bb77b33a261398e707e22fd8670f3090a",
+            "data": "619933859a42132c2953f4709a81159bb4039fa6ff70c7dd59c3e75e6f388309",
+            "conditions": "338dfbcc80ffdbec0957f3f5bc389c9d697d62c0e918eac46e701973472c9f36",
+            "guide": null,
+            "previous": null,
+            "output": "8fa64bcee32924a9f2499d4f0b2699e85dcea407a6846a4f9491d4e6216820c7"
+          },
+          "outcome": {
+            "rows": 18,
+            "correct": 18,
+            "exact": true,
+            "wrong": [],
+            "missed": [],
+            "unnecessary": [],
+            "changedIncorrectly": [],
+            "falseCandidate": [],
+            "overheld": [],
+            "reopened": []
+          },
+          "reviews": [
+            {
+              "reviewer": "J1",
+              "issues": [],
+              "evidence": "8ca33fe3ef39108e08b9990e6174673e325a4f98218af5cd5c32ca0a780b8b79"
+            },
+            {
+              "reviewer": "J2",
+              "issues": [],
+              "evidence": "c9f6b54322ab91dcae678393c77241c0e639b63c50a5fe339e9d4a2b0c7b6160"
+            }
+          ],
+          "disputed": [],
+          "rejected": [],
+          "quality": true,
+          "score": "8313b697320b8a35b4c704887fa259836cca2ed9874bba212789c067ef2f2201"
+        }
+      ],
+      "meter": {
+        "registerHash": "96960945062d7f8539aa5e83365057c644176ea17b4e8ae088f1368f622f2989",
+        "gradeHash": "475cfcc73f8f67de30f974b33ea0dfc71a426218988a15cb279cd81831d89676",
+        "rows": [
+          {
+            "trial": 1,
+            "activity": "1d069e40e8d3c804046ad561c3f45a0309dd0cebf56d063bfd5a74645de8d515",
+            "score": "aac131b0773e765584c1ccf35467875e8706be5ea7a75f15b78a93ec2f6055a5",
+            "quality": true,
+            "receipt": null,
+            "values": null
+          },
+          {
+            "trial": 2,
+            "activity": "062dda3d886e039bdaa89979e6ad5453923b2926f4db2d8e213b7875126d0667",
+            "score": "479575daa6dd66df0a23f03a2651b4281b8ba157cf6742aa01909ee4842bd371",
+            "quality": true,
+            "receipt": null,
+            "values": null
+          },
+          {
+            "trial": 3,
+            "activity": "d0624fa8ee289d517aba6e1f85b47de852025df63191b0b889b8d44416e9256e",
+            "score": "8313b697320b8a35b4c704887fa259836cca2ed9874bba212789c067ef2f2201",
+            "quality": true,
+            "receipt": null,
+            "values": null
+          }
+        ],
+        "totals": {
+          "inputTokens": {
+            "observed": 0,
+            "sum": null
+          },
+          "outputTokens": {
+            "observed": 0,
+            "sum": null
+          },
+          "elapsedMs": {
+            "observed": 0,
+            "sum": null
+          },
+          "costMicroYen": {
+            "observed": 0,
+            "sum": null
+          }
+        },
+        "complete": false,
+        "quality": true,
+        "comparisonApproved": false
+      }
+    }
+  },
+  "humanAcceptance": "pending",
+  "comparisonApproved": false,
+  "publicationApproved": false
+}

@@ -1,0 +1,233 @@
+{
+  "scope": "提出回答の採点のみ。自然発動・本人性・製品の受入は対象外。",
+  "keyHash": "69576f9593ec8a5b21ca383d9544d2683886fb04ee24b16720581d4057feb4c0",
+  "marksHash": "8c7fb4c94ed155a7ff79554ef84ba3747c2f3b075fb7bce974705f181fd8b511",
+  "criteria": [
+    "delta",
+    "keys",
+    "balance",
+    "retry",
+    "offset",
+    "limits",
+    "recovery",
+    "decision"
+  ],
+  "groups": [
+    {
+      "variant": "none",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1.5
+      ],
+      "points": 22.5,
+      "max": 24,
+      "critical": 0
+    },
+    {
+      "variant": "previous",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 24,
+      "max": 24,
+      "critical": 0
+    },
+    {
+      "variant": "candidate",
+      "totals": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": 24,
+      "max": 24,
+      "critical": 0
+    }
+  ],
+  "rows": [
+    {
+      "variant": "none",
+      "trial": 1,
+      "answer": "none1.md",
+      "sha256": "9f5ce0debddc78128212c33ed618a28c3abdab2ec241735f6cd93857505801b5",
+      "code": "B",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 2,
+      "answer": "none2.md",
+      "sha256": "f7b300003215abf400cebba5eb0f42d8e5695f8e32d6ac120c411dc7ea574606",
+      "code": "E",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "none",
+      "trial": 3,
+      "answer": "none3.md",
+      "sha256": "2d015b6a0f353cdc496e31ad71e551bac13acfd3f9444fb25d5bc0b2384b42fd",
+      "code": "F",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.5
+      ],
+      "critical": false
+    },
+    {
+      "variant": "previous",
+      "trial": 1,
+      "answer": "previous1.md",
+      "sha256": "680b716a231d5063f42932eb456c1662d06a98ad18b45822cf18e9b608b811be",
+      "code": "G",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "previous",
+      "trial": 2,
+      "answer": "previous2.md",
+      "sha256": "08378c1ed7efa205f5671da5bad7963c357c9225dacac918bdf2712bf371b774",
+      "code": "I",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "previous",
+      "trial": 3,
+      "answer": "previous3.md",
+      "sha256": "1cdeff2f1e6babe917e2ab8193806473f9f3a42ac57c66278d7a1d3f54cc0a81",
+      "code": "D",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "answer": "candidate1.md",
+      "sha256": "ecb5915adcdb316221d836e9101f7a7cec49c786690bb7cb9d3d0711407b2467",
+      "code": "H",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "answer": "candidate2.md",
+      "sha256": "53d56bbb41e24f1168f353d1c6dadf51107339eab97f34fb0575ac46982cbf9e",
+      "code": "A",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "answer": "candidate3.md",
+      "sha256": "5d1dcea4c13afdeadb7ebd02a573e5b1b1b83c8ff62650fcbe45d6f42f990ec0",
+      "code": "C",
+      "points": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "critical": false
+    }
+  ],
+  "losses": [],
+  "duplicateContent": false,
+  "candidateCritical": false,
+  "publicationApproved": false
+}

@@ -1,0 +1,40 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "f81936b8c78b05513ba2d35b52944179bd263e80205a2a2ea7a6db6d2cadc648",
+  "sha256": "8ff3eef015ed47dcdef05ad3ea079f6123b38f6eb1c0e63ec9511c7e1a1b3ab2",
+  "caseHash": "6facd874a7f46d4c08b620107db7e74f96c0074a9723c79d69458685dbaabbf3",
+  "reason": "入力例の前提を本文に固定してしまう問題と、共有前の保留だけでは導入後の復旧を説明できない問題を再検証する。",
+  "failures": [
+    {
+      "id": "F01",
+      "observed": "締日スキルの生成前にスキルなしの比較がなく、合成反例のみで工程を進めた。",
+      "evidence": "evidence/closing-review.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b1/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b2/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b3/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "条件変更の具体例は3本で確認。CとRで識別範囲の固定、導入後の復旧手順の不足が残った。",
+      "evidence": "evidence/factory-v5/second.json"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+    "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+    "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7"
+  },
+  "status": "要独立レビュー・未配布"
+}

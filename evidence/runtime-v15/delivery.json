@@ -1,0 +1,63 @@
+{
+  "release": "0.15.0",
+  "criterion": "A06",
+  "requirement": "R07",
+  "evidence": {
+    "preservation": "a99be9e7f570f66f323280047d2b5689a7673196b38088231f8e2dd59af68d8f",
+    "conflicts": "4251dcd878b4e242c3d650bf9c136c94ff040d3f6cd66acc13f47c525f138aa5",
+    "delivery-v14/render": "d18fa90ebc7c8a47d6be2d77ed761f635f81c144668a6b8032bd19066f882c41",
+    "delivery-v14/recheck": "62cfff058c92e96e90e53a7eb22edcc1bad0f74c8c49822255cc7ea30f4d3d7d",
+    "runtime-v15/office-field": "4ab04b8e27b4481d7d7856bdad07b4d1d02e0419b4dc433a9e3e18f01ef8ede7"
+  },
+  "scope": "合成データ。保存画像と文字領域を再検査。Microsoft Office実機・人間の受入は別途確認。",
+  "preservation": {
+    "updates": 4,
+    "faultsInjected": 90,
+    "distinctFaults": 23,
+    "stopped": 7,
+    "realVba": "unverified"
+  },
+  "synchronization": {
+    "trials": 18,
+    "applied": 8,
+    "held": 10,
+    "sourceOverwrites": 0,
+    "outputsWhileHeld": 0
+  },
+  "render": {
+    "pages": 3,
+    "slides": 3,
+    "comparisons": 3,
+    "changedPixels": {
+      "cells": {
+        "D3": 2258,
+        "C8": 3921,
+        "D16": 1429,
+        "D17": 1629,
+        "B25": 267,
+        "C25": 1096,
+        "D25": 1478
+      },
+      "drawings": {
+        "mark": 416,
+        "label": 385
+      }
+    }
+  },
+  "recheck": {
+    "pages": 3,
+    "gapPoints": {
+      "before": 3.214648000000011,
+      "after": 69.80964800000004
+    },
+    "adopted": false
+  },
+  "field": {
+    "total": 24,
+    "recorded": 0,
+    "failed": 0,
+    "unverified": 24,
+    "percent": 0
+  },
+  "acceptance": "pending"
+}

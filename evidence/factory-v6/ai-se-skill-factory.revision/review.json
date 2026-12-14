@@ -1,0 +1,45 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "f81936b8c78b05513ba2d35b52944179bd263e80205a2a2ea7a6db6d2cadc648",
+  "sha256": "9cfe4c52bf041365174a90a798646467b74e0a333051ae9412aea9e8934d98b8",
+  "caseHash": "9e32b24b71d9ff579ca00d8484b10b3291fa1ad4aff7ed26ff9003cd35401da8",
+  "reason": "元の課題を検証する期待値の抜けを防ぐ。条件を変えた対照試験は原例の採点表を整えた後に追加する。",
+  "failures": [
+    {
+      "id": "F01",
+      "observed": "締日スキルの生成前にスキルなしの比較がなく、合成反例のみで工程を進めた。",
+      "evidence": "evidence/closing-review.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b1/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b2/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b3/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "条件変更の具体例は3本で確認。CとRで識別範囲の固定、導入後の復旧手順の不足が残った。",
+      "evidence": "evidence/factory-v5/second.json"
+    },
+    {
+      "id": "F09",
+      "observed": "初回比較のDは、条件を変えた追試がある一方、原問の保留時と解除後の集計・残数の期待値が不足。",
+      "evidence": "evidence/factory-v6/first/marks.json"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+    "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+    "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7"
+  },
+  "status": "要独立レビュー・未配布"
+}

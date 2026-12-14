@@ -1,0 +1,35 @@
+{
+  "skill": "ai-se-skill-factory",
+  "baseHash": "f81936b8c78b05513ba2d35b52944179bd263e80205a2a2ea7a6db6d2cadc648",
+  "sha256": "87d76062b57697e478e0b63e4b5109ed9eb41fc9f37eb26e730b13865aae4dc1",
+  "caseHash": "6facd874a7f46d4c08b620107db7e74f96c0074a9723c79d69458685dbaabbf3",
+  "reason": "条件が変わると判定も変わる業務で、作成担当以外が期待結果と誤りの見分け方を再現できるようにする。",
+  "failures": [
+    {
+      "id": "F01",
+      "observed": "締日スキルの生成前にスキルなしの比較がなく、合成反例のみで工程を進めた。",
+      "evidence": "evidence/closing-review.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b1/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b2/note.md"
+    },
+    {
+      "id": "F05",
+      "observed": "元例の再計算と変更する観点はあるが、条件変更後を第三者が追試できる具体的な入力と期待値の対が不足。",
+      "evidence": "evidence/factory-v5/b3/note.md"
+    }
+  ],
+  "resources": {
+    "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+    "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+    "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7"
+  },
+  "status": "要独立レビュー・未配布"
+}

@@ -1,0 +1,17 @@
+{
+  "bundle": "8bf929873ad98a2a33e30fc1011fb7cde7958d3d2ee63de29fb60f73974b9bef",
+  "files": {
+    "evidence/factory-v8/assignment.md": "f12196c6cd3b607b8cd3287ffea79d0458b4ddfb93e80e7fbcc260264653d1e2",
+    "evidence/factory-v8/task/brief.md": "91c32df28e2bb18ac955d6bd9925d305ce9ace71b8a3db798f65681fd6896fd9",
+    "trials/repair/exam.md": "67556e0172b664c58e6a34d571a79cc5b971ce1bdaac9d448a84a7d783477843",
+    "evidence/factory-v8/instruction.md": "aeb96f34241e82e5f79220afd43e9be3c197fa29f3606482aa08cc32fca5cf58",
+    "evidence/factory-v8/resume/job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493",
+    "evidence/assurance-v9/endurance/start.md": "705bbbff2cbb6e5f4d0cfb916a4fb0f19b232bfb4159de2f273e45484499b5b1",
+    "evidence/assurance-v9/endurance/exchange.mjs": "7a7b1062545f21894d8bc319b48b618e9b71c37f15a5c1a1882a97a8f3fc8d38",
+    "evidence/assurance-v9/endurance/steps.json": "04d648e9d493e6149b7d7f03817e231bed010dd6dbfb4f62bdd1b3a8cbba1102",
+    "evidence/assurance-v9/endurance/restart.md": "4cdec19a2a198dc125160bd49057e392cea86fb1f44ccbe5134c2894dc58285e",
+    "recheck/inputs/J.json": "419dc7e188d0daee10d26fca1975b3b25290ecffea80822b17290d28d16fb201",
+    "recheck/inputs/M.json": "a366cf711721baf27ad370f13df17dcfbc120117fb12006f308575e170da6ccb",
+    "recheck/inputs/N.json": "999036639d1d10f284a49f6908e9307c98df1259bfc4c47447ab9f7fe8687f8d"
+  }
+}

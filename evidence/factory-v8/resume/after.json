@@ -1,0 +1,49 @@
+{
+  "checked": {
+    "plan.md": "b042aa41cb233fb1db5a0129af5115fc96a240e90efc107613baae75eb3929a2",
+    "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493",
+    "r1": {
+      "SKILL.md": "7da6dc14bf2c0d3b03a61b7e50c52bc54fe19db2ae988fc7d34fcd6f43501d27",
+      "references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4",
+      "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+      "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+      "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493"
+    },
+    "q1": {
+      "SKILL.md": "f4abc3999a7443bf10c4919a113cdc31346e8bdf2e0d8888fc4a419080d3d9c3",
+      "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+      "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+      "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+      "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493"
+    },
+    "q2": {
+      "SKILL.md": "f4abc3999a7443bf10c4919a113cdc31346e8bdf2e0d8888fc4a419080d3d9c3",
+      "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+      "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+      "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+      "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493"
+    },
+    "r2": {
+      "SKILL.md": "7da6dc14bf2c0d3b03a61b7e50c52bc54fe19db2ae988fc7d34fcd6f43501d27",
+      "references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4",
+      "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+      "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+      "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493"
+    },
+    "r3": {
+      "SKILL.md": "7da6dc14bf2c0d3b03a61b7e50c52bc54fe19db2ae988fc7d34fcd6f43501d27",
+      "references/cases.md": "f02b92d20cb50a74ebb6c83d0f24339340d7234740003f4c782b8b462c0557a4",
+      "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+      "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+      "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493"
+    },
+    "q3": {
+      "SKILL.md": "f4abc3999a7443bf10c4919a113cdc31346e8bdf2e0d8888fc4a419080d3d9c3",
+      "references/cases.md": "50e306e3b0701f85d709a2f2d61076f9fb6bff4d4547537711e8425a41c31af3",
+      "references/commands.md": "e472368207d8c755bda89daffdb4a8f98c8db7ffddc7ecedade1d6eaec48c300",
+      "references/evaluation.md": "cca3786a7d7f44dc27da6c75cf892224ce3e7fb6097e22a7370d1090758622a7",
+      "job.md": "3b4127885d617bf19b5ba750a9a802c47956e339873e99497cf066e8bc71c493"
+    }
+  },
+  "onlyAdded": "answer.json"
+}

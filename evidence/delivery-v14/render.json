@@ -1,0 +1,134 @@
+{
+  "release": "0.14.0",
+  "scope": "synthetic-render",
+  "platform": "darwin",
+  "converter": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "layout": "fe4c0af09aa661403883375c80dab21646e8625e508bae5e628062797d4bf778",
+  "pages": {
+    "impact": [
+      {
+        "page": 1,
+        "textCells": 59,
+        "words": 63,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "b8d3445add3786d2372c7b2121d74e6a88238c5e3149232900190a3f599a953e"
+      }
+    ],
+    "results": [
+      {
+        "page": 1,
+        "textCells": 51,
+        "words": 86,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "382dbf6d53fae7ad866ebb525cffc915a00b6a0face415f00b0065c744c7f69a"
+      },
+      {
+        "page": 2,
+        "textCells": 51,
+        "words": 86,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "98a8fdee9a717cc0a2c3696f91de1e7359dc32e2a23dd27248d2d9bd791dee0d"
+      }
+    ],
+    "briefing": [
+      {
+        "page": 1,
+        "fields": 4,
+        "notes": 2,
+        "styleParts": 24,
+        "words": 5,
+        "size": [
+          1060,
+          597
+        ],
+        "sha256": "7053087d4c74b7a62a2b5136b8442e0e2f3f7d65d1aa2a9f471ed15486c01da8"
+      },
+      {
+        "page": 2,
+        "fields": 10,
+        "notes": 2,
+        "styleParts": 24,
+        "words": 11,
+        "size": [
+          1060,
+          597
+        ],
+        "sha256": "e5b667c70e80a77e0772b2b3101d1bde68e7f4caa98e63ad4570c0797a534bf9"
+      },
+      {
+        "page": 3,
+        "fields": 10,
+        "notes": 2,
+        "styleParts": 24,
+        "words": 11,
+        "size": [
+          1060,
+          597
+        ],
+        "sha256": "9e8e1b6f2c9eb00e14474ddb97ea7b130ce1daa36a721da4ccdba9bab5413a31"
+      }
+    ],
+    "before": [
+      {
+        "page": 1,
+        "textCells": 60,
+        "words": 68,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "de770766d4db62c7b9a972d1886941a306551b0f394152bb0cfe36a2c7cbdf77"
+      }
+    ],
+    "cells": [
+      {
+        "page": 1,
+        "textCells": 60,
+        "words": 69,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "75aee31534ff5604295f0299b9665bee26059327e450f6df79bf1b1bb304fce3"
+      }
+    ],
+    "drawings": [
+      {
+        "page": 1,
+        "textCells": 60,
+        "words": 69,
+        "size": [
+          1060,
+          750
+        ],
+        "sha256": "b6b889d3ff864bf42a6b3b6dad8f7f8cf0adb5985f4af994eb66875ac325e55b"
+      }
+    ]
+  },
+  "pixelChanges": {
+    "cells": {
+      "D3": 2258,
+      "C8": 3921,
+      "D16": 1429,
+      "D17": 1629,
+      "B25": 267,
+      "C25": 1096,
+      "D25": 1478
+    },
+    "drawings": {
+      "mark": 416,
+      "label": 385
+    }
+  },
+  "office": "unverified",
+  "humanAcceptance": "pending"
+}
