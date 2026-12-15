@@ -1,0 +1,629 @@
+{
+  "candidate": "G2-1",
+  "environment": [
+    "v24.22.3",
+    "darwin",
+    "arm64"
+  ],
+  "digest": "86aab5e8ec8d41a63bef45104538c70638e1a7ab9e5cae554f1001ae100fd19d",
+  "summary": {
+    "独立原票": 31,
+    "保存結果との一致": 31,
+    "決定性": 13,
+    "試験内指定": 425,
+    "未分類": 410,
+    "locations": 3069,
+    "onlyUnknown": 72
+  },
+  "accounting": {
+    "owner": "経理責任者",
+    "decision": "保留",
+    "approval": null,
+    "scope": "別要求ID・同額の再入力と正当な別入金の区別",
+    "demonstration": {
+      "first": {
+        "due": 505,
+        "version": 2
+      },
+      "next": {
+        "due": 105,
+        "version": 3
+      },
+      "after": {
+        "due": 105,
+        "state": "ISSUED",
+        "entries": [
+          {
+            "requestId": "P1",
+            "yen": 400
+          },
+          {
+            "requestId": "P2",
+            "yen": 400
+          }
+        ]
+      }
+    },
+    "unresolved": [
+      "入金証憑の一意キーと適用範囲",
+      "証憑欠落・衝突・取消再登録時の扱い",
+      "Q02 締日",
+      "Q03 割引と例外"
+    ],
+    "resume": "承認者・日付・決定根拠を記録後、同一証憑の別IDと同額別証憑を順次・並行で再試験"
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "requirement": "F01",
+      "design": "D01",
+      "topic": "登録",
+      "initial": "M、K0100なし、採番初期値",
+      "environment": "API",
+      "reset": "K0100なし・最終値復元",
+      "action": "法人Aの初期値でK0100、月額2,000円を登録",
+      "expected": "000100000000を発行し、旧番号の対応は作らない"
+    },
+    {
+      "id": "T02",
+      "requirement": "F01",
+      "design": "D01",
+      "topic": "競合",
+      "initial": "M、K0100とK0101なし、要求ID別",
+      "environment": "競合",
+      "reset": "両接続終了・ロック解放",
+      "action": "別の契約を2端末で同時登録",
+      "expected": "法人内で異なる番号を2件発行する"
+    },
+    {
+      "id": "T03",
+      "requirement": "F01",
+      "design": "D01",
+      "topic": "境界",
+      "initial": "M、A最終値999999999999",
+      "environment": "API",
+      "reset": "上限値を再設定",
+      "action": "最終番号が999999999999の状態で新規登録",
+      "expected": "採番上限で停止し、先頭に戻らない"
+    },
+    {
+      "id": "T04",
+      "requirement": "F01",
+      "design": "D01",
+      "topic": "異常",
+      "initial": "M、重複はK0001、金額試行は未登録K0100",
+      "environment": "API",
+      "reset": "3試行ごと会員4件・採番初期値",
+      "action": "K0001を再登録。別の試行で月額を負数と上限超過にする",
+      "expected": "どの試行も会員を追加しない"
+    },
+    {
+      "id": "T05",
+      "requirement": "F02",
+      "design": "D01",
+      "topic": "移行",
+      "initial": "L、A/B同番あり",
+      "environment": "移行",
+      "reset": "対応0件・移行先空",
+      "action": "法人AとBの旧00001234を移行",
+      "expected": "両法人に000000001234が各1件。逆引きも一致する"
+    },
+    {
+      "id": "T06",
+      "requirement": "F02",
+      "design": "D01",
+      "topic": "異常",
+      "initial": "L、4件の移行単位に同法人で旧または新だけ重複",
+      "environment": "移行",
+      "reset": "重複種別ごと作業表・新表空",
+      "action": "同一法人で旧番号重複と新番号重複を個別に投入",
+      "expected": "どちらも処理単位全体を取り消す"
+    },
+    {
+      "id": "T07",
+      "requirement": "F03",
+      "design": "D02",
+      "topic": "照会",
+      "initial": "M、T07.addを先頭追加",
+      "environment": "画面",
+      "reset": "検索結果消去・追加1件に戻す",
+      "action": "Aの01で旧00001234を照会。新000012340000も用意",
+      "expected": "新000000001234だけが表示される"
+    },
+    {
+      "id": "T08",
+      "requirement": "F03",
+      "design": "D02",
+      "topic": "入力",
+      "initial": "M、照会回数0、正規セッション",
+      "environment": "API",
+      "reset": "5入力別に照会計数0",
+      "action": "7桁、全角、数値型、空欄、余分な法人キーを順次送る",
+      "expected": "各400。照会処理を実行しない"
+    },
+    {
+      "id": "T09",
+      "requirement": "F03",
+      "design": "D02",
+      "topic": "競合",
+      "initial": "M、T07.add追加、先着要求の応答を遅延",
+      "environment": "画面",
+      "reset": "応答待ち・通番・表示消去",
+      "action": "2回目の検索成功後に1回目の応答を返す",
+      "expected": "2回目だけを表示。次の失敗時には結果を消す"
+    },
+    {
+      "id": "T10",
+      "requirement": "F03",
+      "design": "D02",
+      "topic": "不整合",
+      "initial": "M、A旧00001234の対応だけ欠落",
+      "environment": "画面",
+      "reset": "旧新各4・対応3件",
+      "action": "自支店の旧会員に対して対応行を欠落させる",
+      "expected": "409。代替の会員を表示しない"
+    },
+    {
+      "id": "T11",
+      "requirement": "F04",
+      "design": "D02",
+      "topic": "権限",
+      "initial": "M、A02担当、旧88888888未登録",
+      "environment": "API",
+      "reset": "支店と応答キャッシュを初期化",
+      "action": "Aの02からAの01の旧番号と未登録番号を照会",
+      "expected": "どちらも404で詳細は出ない"
+    },
+    {
+      "id": "T12",
+      "requirement": "F04",
+      "design": "D02",
+      "topic": "権限",
+      "initial": "M、失効セッションと有効readerを別に準備",
+      "environment": "API",
+      "reset": "セッション再発行・申請0件",
+      "action": "セッション失効後に照会し、readerで申請を直接要求",
+      "expected": "どちらも403。更新なし"
+    },
+    {
+      "id": "T13",
+      "requirement": "F05",
+      "design": "D02",
+      "topic": "契約",
+      "initial": "M、A01とB01のセッションを分離",
+      "environment": "API",
+      "reset": "法人別キャッシュ消去",
+      "action": "AとBの01で同じ新000000001234を指定",
+      "expected": "AはK0001と1,005円、BはK0003と5,000円"
+    },
+    {
+      "id": "T14",
+      "requirement": "F05",
+      "design": "D02",
+      "topic": "契約",
+      "initial": "M、有効な照会参照あり",
+      "environment": "API",
+      "reset": "新規参照を取得",
+      "action": "契約取得に旧8桁を直接指定",
+      "expected": "400。番号の自動変換なし"
+    },
+    {
+      "id": "T15",
+      "requirement": "F06",
+      "design": "D03",
+      "topic": "競合",
+      "initial": "M、同一会員同月、異なる要求ID",
+      "environment": "競合",
+      "reset": "審査中0件・接続解放",
+      "action": "同じ会員と月で異なる要求IDを同時に送る",
+      "expected": "201が1件、409が1件。審査中は1件"
+    },
+    {
+      "id": "T16",
+      "requirement": "F06",
+      "design": "D03",
+      "topic": "締日",
+      "initial": "M、K0001とB01のK0003、各店担当、1月31日23:59:59から",
+      "environment": "API",
+      "reset": "時計復元・両者未申請",
+      "action": "翌月分を前月末の最終秒と翌日0時に別々の会員で申請",
+      "expected": "前者は受理、後者は締切超過で拒否"
+    },
+    {
+      "id": "T17",
+      "requirement": "F07",
+      "design": "D03",
+      "topic": "職務分離",
+      "initial": "M、C申請済み、同じCに決裁権限を設定",
+      "environment": "API",
+      "reset": "審査中1件・拒否履歴なし",
+      "action": "申請者と同じ利用者IDで承認を試みる",
+      "expected": "403。審査中のまま、拒否履歴が残る"
+    },
+    {
+      "id": "T18",
+      "requirement": "F07",
+      "design": "D03",
+      "topic": "再申請",
+      "initial": "M、審査中1件、再申請なし",
+      "environment": "API",
+      "reset": "旧申請を審査中に戻す",
+      "action": "差戻し後に再申請し、元の申請を承認",
+      "expected": "元は409。新しい申請だけが審査中"
+    },
+    {
+      "id": "T19",
+      "requirement": "F07",
+      "design": "D03",
+      "topic": "競合",
+      "initial": "M、審査中版1、PとQが同版を読取済み、差戻理由あり",
+      "environment": "競合",
+      "reset": "2接続解放・決裁履歴0件",
+      "action": "別々の承認者が同じ版を承認、差戻し",
+      "expected": "先着だけが確定し、後着は409"
+    },
+    {
+      "id": "T20",
+      "requirement": "F08",
+      "design": "D04",
+      "topic": "請求",
+      "initial": "B、1月旧規則請求1005円を保持",
+      "environment": "API",
+      "reset": "旧請求1件・2月請求なし",
+      "action": "月額1,005円の旧請求を残し、別月に新規則を適用",
+      "expected": "旧1,005円を維持。新割引100円、請求905円"
+    },
+    {
+      "id": "T21",
+      "requirement": "F08",
+      "design": "D04",
+      "topic": "締日",
+      "initial": "B、別会員K0003も承認、経理通知箱空",
+      "environment": "API",
+      "reset": "25日に戻し模擬経理通知を消去",
+      "action": "承認済みの別会員で25日と26日に請求発行",
+      "expected": "25日は発行、26日は拒否して経理に通知"
+    },
+    {
+      "id": "T22",
+      "requirement": "F08",
+      "design": "D04",
+      "topic": "境界",
+      "initial": "B、月額0円、例外一覧空",
+      "environment": "API",
+      "reset": "例外0件・請求なし",
+      "action": "月額0円の承認済み契約で発行を試みる",
+      "expected": "例外一覧に記録し、請求を作らない"
+    },
+    {
+      "id": "T23",
+      "requirement": "F08",
+      "design": "D04",
+      "topic": "権限",
+      "initial": "M、当月審査中、2月1日、承認後の発行要求は別ID",
+      "environment": "API",
+      "reset": "審査中に戻し請求0件",
+      "action": "未承認で発行し、次に承認済みの同月で二重発行",
+      "expected": "未承認分0件、承認済み分1件"
+    },
+    {
+      "id": "T24",
+      "requirement": "F09",
+      "design": "D04",
+      "topic": "消込",
+      "initial": "I、要求ID別の400円と505円",
+      "environment": "API",
+      "reset": "残905円・入金0件",
+      "action": "905円に400円、続いて505円を登録",
+      "expected": "残505円から0円になり、完済と表示"
+    },
+    {
+      "id": "T25",
+      "requirement": "F09",
+      "design": "D04",
+      "topic": "異常",
+      "initial": "Iに400円入金済み、残505円",
+      "environment": "API",
+      "reset": "残505円・履歴1件を復元",
+      "action": "一部入金後に取消と残額超過を試みる",
+      "expected": "両方拒否。残額と入金履歴は変わらない"
+    },
+    {
+      "id": "T26",
+      "requirement": "F09",
+      "design": "D04",
+      "topic": "取消",
+      "initial": "I、取消理由あり",
+      "environment": "API",
+      "reset": "未取消・版1",
+      "action": "未入金の905円を取り消してから入金を試す",
+      "expected": "取消済み、残額0円、入金拒否。元の総額は保持"
+    },
+    {
+      "id": "T27",
+      "requirement": "F09",
+      "design": "D04",
+      "topic": "再実行",
+      "initial": "I、同じ経理担当・要求ID・内容400円",
+      "environment": "API",
+      "reset": "再送記録なし・残905円",
+      "action": "同一要求IDと同じ400円の入金を再実行",
+      "expected": "初回結果を返し、残額505円を保持"
+    },
+    {
+      "id": "T28",
+      "requirement": "F10",
+      "design": "D05",
+      "topic": "候補",
+      "initial": "D、T28.addだけ新規追加、旧番号なし",
+      "environment": "日次",
+      "reset": "新5件・対応4件、保留台帳空",
+      "action": "移行4件と新規123400001234を処理",
+      "expected": "候補4件、保留1件。新規の本文は空"
+    },
+    {
+      "id": "T29",
+      "requirement": "F10",
+      "design": "D05",
+      "topic": "形式",
+      "initial": "D、通常額と上限額の2原票を別に準備",
+      "environment": "日次",
+      "reset": "各額で新表と原票を復元",
+      "action": "K0001を出力し、最大月額9,999,999,999円でも確認",
+      "expected": "000012340000001005と、月額部が9の10桁の各18バイト"
+    },
+    {
+      "id": "T30",
+      "requirement": "F11",
+      "design": "D05",
+      "topic": "不整合",
+      "initial": "D、K0005追加、同額の対応だけ作成時または直前に交換",
+      "environment": "日次",
+      "reset": "時点ごと正常5件・開始0・受領0",
+      "action": "同支店で同額のK0001とK0005の対応先を交換",
+      "expected": "契約不一致2件。全法人の引渡しを停止"
+    },
+    {
+      "id": "T31",
+      "requirement": "F11",
+      "design": "D05",
+      "topic": "直前確認",
+      "initial": "D、正常凍結後、A/B経路だけ交換",
+      "environment": "日次",
+      "reset": "正常経路に戻し再凍結",
+      "action": "候補凍結後に法人別経路を入れ替える",
+      "expected": "本文が同じでも引渡しを停止。外部送信0件"
+    },
+    {
+      "id": "T32",
+      "requirement": "F11",
+      "design": "D05",
+      "topic": "欠落",
+      "initial": "D、原票4件維持、3表のK0001欠落",
+      "environment": "日次",
+      "reset": "4件から再度同じ1件を除く",
+      "action": "日別原票を残し旧・新・対応表から同じ1件を除く",
+      "expected": "独立原票との差異で全法人を停止"
+    },
+    {
+      "id": "T33",
+      "requirement": "F12",
+      "design": "D05",
+      "topic": "取込",
+      "initial": "D、A・R-01未受理、K0001本文",
+      "environment": "日次",
+      "reset": "受理・隔離台帳空",
+      "action": "法人A、受付R-01でK0001の18桁を2回入力",
+      "expected": "初回RECEIVED、再受信REPLAY。明細は1件"
+    },
+    {
+      "id": "T34",
+      "requirement": "F12",
+      "design": "D05",
+      "topic": "衝突",
+      "initial": "D、A・R-01で正規本文受理済み",
+      "environment": "日次",
+      "reset": "初回1件・隔離0件",
+      "action": "R-01を受理後、同じ受付で末尾を変える",
+      "expected": "競合として隔離し、初回明細を維持"
+    },
+    {
+      "id": "T35",
+      "requirement": "F12",
+      "design": "D05",
+      "topic": "異常",
+      "initial": "D、未対応88888888、受付未使用",
+      "environment": "日次",
+      "reset": "各入力前に台帳・受付ID初期化",
+      "action": "17桁、非数字、未対応の旧番号を別々に入力",
+      "expected": "全件拒否。受理台帳への追加なし"
+    },
+    {
+      "id": "T36",
+      "requirement": "F13",
+      "design": "D05",
+      "topic": "帳票",
+      "initial": "M、原票K0001〜K0004順、番号は文字列",
+      "environment": "日次",
+      "reset": "作業ファイル・公開先空",
+      "action": "原票順に4契約を出力し文字列型で再読込",
+      "expected": "先頭行はA,000000001234,K0001,1005。全4件で同順"
+    },
+    {
+      "id": "T37",
+      "requirement": "F13",
+      "design": "D05",
+      "topic": "異常",
+      "initial": "M、契約4件、新会員K0001欠落",
+      "environment": "日次",
+      "reset": "3会員・公開0件",
+      "action": "K0001の対象会員を欠落させて再作成",
+      "expected": "契約不一致を記録。部分ファイルの公開なし"
+    },
+    {
+      "id": "T38",
+      "requirement": "F14",
+      "design": "D06",
+      "topic": "再開",
+      "initial": "L、中断位置2、同一入力、モデルとDBの再開点は別",
+      "environment": "移行",
+      "reset": "両方の再開点・作業表空",
+      "action": "2件で中断し、同じ原票から再開",
+      "expected": "全4件、月額計15,604円、対応4件、明細差異0件"
+    },
+    {
+      "id": "T39",
+      "requirement": "F14",
+      "design": "D06",
+      "topic": "変更",
+      "initial": "L、2件処理後にK0001を1円増額",
+      "environment": "移行",
+      "reset": "原票1005円・切替不可に戻す",
+      "action": "中断後に原票を1円変更して再開",
+      "expected": "再開点を拒否し、切替を禁止"
+    },
+    {
+      "id": "T40",
+      "requirement": "F14",
+      "design": "D06",
+      "topic": "切戻し",
+      "initial": "M、照会専用、追加更新と引渡しなし、承認あり",
+      "environment": "移行",
+      "reset": "新経路読取専用・履歴復元",
+      "action": "照会専用期間に差異なし、引渡し履歴なしで復旧を承認",
+      "expected": "旧経路に戻り旧4件が一致。新旧表と履歴を保持"
+    },
+    {
+      "id": "T41",
+      "requirement": "F14",
+      "design": "D06",
+      "topic": "切戻し",
+      "initial": "M、書込再開後にK0100登録済み",
+      "environment": "移行",
+      "reset": "新5件・追加履歴1件",
+      "action": "新規会員を登録後に旧系復帰を要求",
+      "expected": "復帰を保留し、追加会員と更新履歴を保全"
+    },
+    {
+      "id": "T42",
+      "requirement": "F15",
+      "design": "D07",
+      "topic": "監査",
+      "initial": "M、相関ID発行、正常系列と監査書込失敗系列",
+      "environment": "API",
+      "reset": "系列ごと障害解除・申請と監査空",
+      "action": "申請から決裁までを追跡し、監査書込み失敗も再現",
+      "expected": "相関IDで追跡可能。監査失敗時は業務更新も取消"
+    },
+    {
+      "id": "T43",
+      "requirement": "F16",
+      "design": "D05",
+      "topic": "障害",
+      "initial": "D、初回模擬先応答を破棄、再起動前の試行を永続化",
+      "environment": "障害",
+      "reset": "送受台帳空・障害再設定",
+      "action": "模擬先で応答を喪失させ再起動",
+      "expected": "UNKNOWNを保持し再送0件"
+    },
+    {
+      "id": "T44",
+      "requirement": "F16",
+      "design": "D05",
+      "topic": "復旧",
+      "initial": "D、模擬先受領1件、自側完了と控え欠落",
+      "environment": "障害",
+      "reset": "受領1件・完了0件",
+      "action": "相手の受領済み記録があり、自側の完了記録だけ欠落",
+      "expected": "控えと完了記録を復元。再送0件"
+    },
+    {
+      "id": "T45",
+      "requirement": "F16",
+      "design": "D05",
+      "topic": "再試行",
+      "initial": "D、初回不達・遅着なし確認記録、再試行承認1回",
+      "environment": "障害",
+      "reset": "不達記録と承認枠1回を復元",
+      "action": "未受領と遅着なしを確認し承認後の模擬再試行も不達",
+      "expected": "EXHAUSTEDで停止。追加試行0件"
+    },
+    {
+      "id": "T46",
+      "requirement": "N01",
+      "design": "D07",
+      "topic": "負荷",
+      "initial": "架空100万件、100人、新旧50人ずつ、30分3回",
+      "environment": "負荷",
+      "reset": "各回同じデータ・予熱、計測値初期化",
+      "action": "100万件、100人、新旧各半数で30分照会を3回",
+      "expected": "各回の正常応答p95が2秒以内、失敗率0.1％未満"
+    },
+    {
+      "id": "T47",
+      "requirement": "N02",
+      "design": "D07",
+      "topic": "負荷",
+      "initial": "架空100万件の原票・新旧対応、3回",
+      "environment": "負荷",
+      "reset": "各回出力空・同一世代に復元",
+      "action": "100万件を同一条件で3回処理",
+      "expected": "毎回60分以内。件数一致、欠落と重複0件"
+    },
+    {
+      "id": "T48",
+      "requirement": "N03",
+      "design": "D07",
+      "topic": "稼働",
+      "initial": "30日毎日6〜22時、計画停止を含む28分と29分の別票",
+      "environment": "集計",
+      "reset": "各票で累計0分から開始",
+      "action": "30日分の監視記録で停止28分と29分を別々に集計",
+      "expected": "28分は合格、29分は未達。計画停止も算入"
+    },
+    {
+      "id": "T49",
+      "requirement": "N04",
+      "design": "D06",
+      "topic": "復元",
+      "initial": "架空更新履歴、基準バックアップと障害時刻固定",
+      "environment": "復旧",
+      "reset": "復元先空・計時器初期化",
+      "action": "隔離環境で障害を模擬し、復元と再開判定を計時",
+      "expected": "復旧4時間以内、喪失可能期間15分以内。件数差を説明可能"
+    },
+    {
+      "id": "T50",
+      "requirement": "N05",
+      "design": "D07",
+      "topic": "保護",
+      "initial": "M、許可・拒否の両操作、架空Cookie、許可依存と通信先の基準一覧",
+      "environment": "API",
+      "reset": "ログ・模擬通信記録空、依存一覧復元",
+      "action": "拒否を含む照会のログ、通信先一覧と依存差分を点検",
+      "expected": "平文の会員番号とCookie、未承認通信と未承認依存は0件"
+    },
+    {
+      "id": "T51",
+      "requirement": "N06",
+      "design": "D07",
+      "topic": "操作",
+      "initial": "M、申請可能なC、正常と入力誤り、200％表示",
+      "environment": "端末",
+      "reset": "各OS別にプロファイル・フォーカス復元",
+      "action": "両OSの承認済みブラウザーで200％表示しキーボードで申請",
+      "expected": "読めない欄や操作不能がなく、エラー箇所へ移動できる"
+    },
+    {
+      "id": "T52",
+      "requirement": "N06",
+      "design": "D07",
+      "topic": "切替",
+      "initial": "M、旧結果を表示中のオフラインタブ、新版配備済みの模擬先",
+      "environment": "端末",
+      "reset": "旧キャッシュ・切断状態を再作成",
+      "action": "旧画面のタブを残しオフラインから復帰",
+      "expected": "旧結果が残る端末は業務再開不可。新版再読込を確認"
+    }
+  ]
+}

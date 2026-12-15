@@ -1,0 +1,7 @@
+905890518e334d126f544205375e0fb223c3ce7d5a32ffa433f7850945af9ba3  work/2026-12-15-retest/README.md
+8f87511583e2bcf64b728d8620b38d76e05632e1a9eb96d25613ef72a1f95066  work/2026-12-15-retest/candidate.mjs
+a9c8eb2cb9faff3e6a5f456812d3626ab083ecbc4edfa9bec81252afa174bfdc  work/2026-12-15-retest/mutations.mjs
+243ccf37f1c9460bf58bfc00ac5d664372f34f9348270c874a522ebef3526970  work/2026-12-15-retest/tests.patch
+1291c5d2c405473ccbc285cd575bbb4ece083610c403f73a7ecfca288f1e923b  work/2026-12-15-retest/evidence/before.json
+f36a8ba9041fa3ec89ba010b30864a63cf055281a1b0e256c21b1e7230355c42  work/2026-12-15-retest/evidence/mutations.json
+73a02b22b9a75a84f080564f3a65f103e4732ffea2c2a0a94a2bc7ad9ea991dc  work/2026-12-15-retest/evidence/regression.json

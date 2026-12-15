@@ -1,0 +1,39 @@
+{
+  "release": "0.16.41",
+  "zipSHA256": "170edf921d0a9cbfcc46be675b89eae433494619241d0744177940d4fd19807f",
+  "source": "fabricated-local-only",
+  "fieldCredit": 0,
+  "probes": {
+    "positiveControl": {
+      "recorded": 66,
+      "failed": 0,
+      "unverified": 0,
+      "ready": true,
+      "human": "未判定"
+    },
+    "missing": {
+      "recorded": 65,
+      "failed": 0,
+      "unverified": 1,
+      "ready": false,
+      "human": "未判定"
+    },
+    "lateDeny": {
+      "recorded": 66,
+      "failed": 1,
+      "unverified": 0,
+      "ready": false,
+      "human": "未判定"
+    },
+    "duplicate": "rejected",
+    "restored": {
+      "recorded": 66,
+      "failed": 0,
+      "unverified": 0,
+      "ready": true,
+      "human": "未判定"
+    },
+    "oldRelease": "rejected",
+    "wrongEnvironment": "rejected"
+  }
+}

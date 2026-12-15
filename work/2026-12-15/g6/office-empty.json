@@ -1,0 +1,273 @@
+{
+  "schema": "ai-se/office-field/v1",
+  "release": "0.16.41",
+  "build": "0e0c91aa5dc3695469a900ac25b39d6ecfe19c9ef3ffeddbba75a5c345dc5d79",
+  "test": "A06",
+  "expected": {
+    "pages": 1,
+    "slides": 3
+  },
+  "scope": "両OSのMicrosoft Office実機申告と目視記録の点検。実行事実・本人性・最終受入は人間が確認。",
+  "status": "保留",
+  "readyForReview": false,
+  "humanAcceptance": "未判定",
+  "deliverables": {
+    "total": 24,
+    "recorded": 0,
+    "failed": 0,
+    "unverified": 24,
+    "percent": 0
+  },
+  "pairs": [
+    {
+      "format": "xlsx",
+      "change": "cells",
+      "original": null,
+      "plan": null,
+      "status": "保留"
+    },
+    {
+      "format": "xlsx",
+      "change": "media",
+      "original": null,
+      "plan": null,
+      "status": "保留"
+    },
+    {
+      "format": "xlsm",
+      "change": "cells",
+      "original": null,
+      "plan": null,
+      "status": "保留"
+    },
+    {
+      "format": "xlsm",
+      "change": "media",
+      "original": null,
+      "plan": null,
+      "status": "保留"
+    }
+  ],
+  "results": [
+    {
+      "id": "windows-xlsx-cells",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 全図形・画像を保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "06a00b080b9b50d2b4b06b959064828b140e986e97a975ebe07133cb9210de46"
+    },
+    {
+      "id": "windows-xlsx-media",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 指定図形とPNGの変更・他は保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "3655f0b4fed6dc2348d7a64b5d2b5000e74daa368f2edcdad6935db30e81a9df"
+    },
+    {
+      "id": "windows-xlsm-cells",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 全図形・画像を保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "excel VBA未実行・プロジェクト保持",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "c831f23132a8219ae6ca938c3870102d92fca1c553b781799296fecf9b293440"
+    },
+    {
+      "id": "windows-xlsm-media",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 指定図形とPNGの変更・他は保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "excel VBA未実行・プロジェクト保持",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "e464d59969f8bfd9133a67c43be627d4ea01c6a7f3c7f51965417e1ba0b7aa84"
+    },
+    {
+      "id": "macos-xlsx-cells",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 全図形・画像を保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "c8f8417f8086f699645e3b511871d9e6d540c7446f59ea8b4b829462bfa155b5"
+    },
+    {
+      "id": "macos-xlsx-media",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 指定図形とPNGの変更・他は保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "ca3ccc3ddbc5790e719aaa153137123d87c25ae97973207eebd8e1cb5c23d5d7"
+    },
+    {
+      "id": "macos-xlsm-cells",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 全図形・画像を保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "excel VBA未実行・プロジェクト保持",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "c97ccd8c0547e1f7a7699a35237ea328d8ff9353762eb881bf710d4f77901e00"
+    },
+    {
+      "id": "macos-xlsm-media",
+      "source": "未測定",
+      "items": {
+        "excel": "未検証",
+        "pages": "未検証",
+        "slides": "未検証"
+      },
+      "remaining": [
+        "excel 既知の仕様の抽出",
+        "excel セルと改訂履歴の更新",
+        "excel 原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+        "excel 指定図形とPNGの変更・他は保持",
+        "excel Excel正本と構造化正本で更新",
+        "excel 両方向で競合を表示・未出力・双方保持",
+        "excel 署名・保護が不明なら保存停止",
+        "excel Microsoft Excelで再表示・修復なし",
+        "excel VBA未実行・プロジェクト保持",
+        "pages 1",
+        "slides 1",
+        "slides 2",
+        "slides 3"
+      ],
+      "failures": [],
+      "blocked": false,
+      "status": "保留",
+      "sheetSHA256": "74f8e705600ddab1bf3dcd052c2ae657243396eab5aab4ba6a8cff439a19a2e4"
+    }
+  ]
+}

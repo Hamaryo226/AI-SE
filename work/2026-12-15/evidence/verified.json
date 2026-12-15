@@ -1,0 +1,22 @@
+{
+  "zip": "170edf921d0a9cbfcc46be675b89eae433494619241d0744177940d4fd19807f",
+  "priorFilesUnchanged": 194,
+  "ledger": {
+    "rows": 13,
+    "status": {
+      "実施可能": 0,
+      "承認待ち": 4,
+      "環境待ち": 9
+    },
+    "authorized": 0
+  },
+  "priorities": {
+    "P1": 8,
+    "P2": 15,
+    "P3": 2
+  },
+  "acceptance": 10,
+  "links": 102,
+  "fieldCredit": 0,
+  "formalAcceptance": "保留"
+}

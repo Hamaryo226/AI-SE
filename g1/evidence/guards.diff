@@ -1,0 +1,20 @@
+--- g1/evidence/unguarded.txt	2026-12-15 07:01:02
++++ g1/day.mjs	2026-12-15 07:01:18
+@@ -35,11 +35,17 @@
+ export function prepare(readLive,original) {
+   const source = structuredClone(original)
+   const first = inspect(readLive(),source)
++  if (!first.consistent || first.differences.length) {
++    return {stage:'creation',differences:first.differences}
++  }
+   return {
+     rows:structuredClone(first.plan.rows),
+     differences:first.differences,
+     handoff(start) {
+       const last = inspect(readLive(),source)
++      if (!last.consistent || last.differences.length || !equal(last.plan,first.plan)) {
++        return {stage:'preflight',differences:last.differences}
++      }
+       for (const [tenant,packet] of packets(first.plan)) start(tenant,packet)
+       return {stage:'delivered',differences:last.differences}
+     }

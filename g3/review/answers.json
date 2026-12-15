@@ -1,0 +1,262 @@
+{
+  "node": "v24.22.3",
+  "passed": true,
+  "cases": [
+    {
+      "id": "D1",
+      "checks": [
+        {
+          "name": "answer",
+          "path": "dials/inputs/request.md",
+          "rows": 18,
+          "ok": true
+        },
+        {
+          "name": "change",
+          "path": "dials/inputs/AD.md",
+          "rows": 8,
+          "ok": true
+        }
+      ],
+      "delta": {
+        "removed": [
+          "F",
+          "B",
+          "Z",
+          "E",
+          "P",
+          "H",
+          "K",
+          "V",
+          "S",
+          "D",
+          "G",
+          "J",
+          "Q",
+          "M",
+          "A",
+          "L",
+          "Y",
+          "T"
+        ],
+        "added": [
+          "S0",
+          "R0",
+          "D0",
+          "X0",
+          "P0",
+          "Z0",
+          "W0",
+          "H0"
+        ],
+        "changed": []
+      },
+      "impactMatches": true
+    },
+    {
+      "id": "D2",
+      "checks": [
+        {
+          "name": "answer",
+          "path": "dials/inputs/request.md",
+          "rows": 18,
+          "ok": true
+        },
+        {
+          "name": "change",
+          "path": "dials/inputs/BE.md",
+          "rows": 8,
+          "ok": true
+        }
+      ],
+      "delta": {
+        "removed": [
+          "F",
+          "B",
+          "Z",
+          "E",
+          "P",
+          "H",
+          "K",
+          "V",
+          "S",
+          "D",
+          "G",
+          "J",
+          "Q",
+          "M",
+          "A",
+          "L",
+          "Y",
+          "T"
+        ],
+        "added": [
+          "H1",
+          "S1",
+          "R1",
+          "D1",
+          "X1",
+          "P1",
+          "Z1",
+          "W1"
+        ],
+        "changed": []
+      },
+      "impactMatches": true
+    },
+    {
+      "id": "D3",
+      "checks": [
+        {
+          "name": "answer",
+          "path": "dials/inputs/request.md",
+          "rows": 18,
+          "ok": true
+        },
+        {
+          "name": "change",
+          "path": "dials/inputs/CF.md",
+          "rows": 8,
+          "ok": true
+        }
+      ],
+      "delta": {
+        "removed": [
+          "F",
+          "B",
+          "Z",
+          "E",
+          "P",
+          "H",
+          "K",
+          "V",
+          "S",
+          "D",
+          "G",
+          "J",
+          "Q",
+          "M",
+          "A",
+          "L",
+          "Y",
+          "T"
+        ],
+        "added": [
+          "W2",
+          "H2",
+          "S2",
+          "R2",
+          "D2",
+          "X2",
+          "P2",
+          "Z2"
+        ],
+        "changed": []
+      },
+      "impactMatches": true
+    },
+    {
+      "id": "F1",
+      "checks": [
+        {
+          "name": "answer",
+          "path": "folios/inputs/request.md",
+          "rows": 12,
+          "ok": true
+        },
+        {
+          "name": "change",
+          "path": "folios/inputs/change.md",
+          "rows": 12,
+          "ok": true
+        }
+      ],
+      "delta": {
+        "removed": [],
+        "added": [],
+        "changed": [
+          "F",
+          "A",
+          "D"
+        ]
+      },
+      "impactMatches": true
+    },
+    {
+      "id": "F2",
+      "checks": [
+        {
+          "name": "answer",
+          "path": "folios/inputs/request.md",
+          "rows": 12,
+          "ok": true
+        },
+        {
+          "name": "change",
+          "path": "folios/inputs/change.md",
+          "rows": 12,
+          "ok": true
+        }
+      ],
+      "delta": {
+        "removed": [],
+        "added": [],
+        "changed": [
+          "F",
+          "A",
+          "D"
+        ]
+      },
+      "impactMatches": true
+    },
+    {
+      "id": "F3",
+      "checks": [
+        {
+          "name": "answer",
+          "path": "folios/inputs/request.md",
+          "rows": 12,
+          "ok": true
+        },
+        {
+          "name": "change",
+          "path": "folios/inputs/change.md",
+          "rows": 12,
+          "ok": true
+        }
+      ],
+      "delta": {
+        "removed": [],
+        "added": [],
+        "changed": [
+          "F",
+          "A",
+          "D"
+        ]
+      },
+      "impactMatches": true
+    }
+  ],
+  "sha256": {
+    "dials/inputs/brief.md": "e36293d86bc608e8c6d004bb8351ca919aed0ffb42484f9ba8f242341aff54f7",
+    "dials/inputs/request.md": "b9db9658f59fc86fb9b9db03b5a5396cac1006c76a2b5a9c62109fa7bffb279a",
+    "g3/records/D1/answer.json": "9381ef4ec8433e7e19d5899e789b72953b156a6808284b2a1f87df44899bd291",
+    "dials/inputs/AD.md": "6b78256fabab6f7647d5a0ffac35e43137637b6762576259c952484370549006",
+    "g3/records/D1/change.json": "5172da053fb4fb40ff13e98ed169de1be2efbb9dda890fcf2fca8516b11ac226",
+    "g3/records/D2/answer.json": "83e7d4fd1a1b09afd4c87311dbc147837d33ec87f24a1c8510dd215d4b137db1",
+    "dials/inputs/BE.md": "2ac46815b129e4ff58267f5117627becf7a91768dc1f601e5c304ba9a3bd48f8",
+    "g3/records/D2/change.json": "d6579e112141f441a9c44bc60210cf458df131de58908f2ca07141df03d0f74a",
+    "g3/records/D3/answer.json": "83e7d4fd1a1b09afd4c87311dbc147837d33ec87f24a1c8510dd215d4b137db1",
+    "dials/inputs/CF.md": "dbc8275ca751c67b574bbfb3b186ad1f06aec4d363c3ffa90c17bad26ae9ab0c",
+    "g3/records/D3/change.json": "250a376b2742c196dd8072062a6ab0a3e9497fc4b8c41160bebfde5089e69e51",
+    "folios/inputs/brief.md": "ab3fd10ee59d822f6e9acdd3553af2862dee963fb9a1df0494a5c692be6bfeb2",
+    "folios/inputs/request.md": "3313dcdda30c3e2df9ac843c13d54960e437d781c3e513bcadb791ba3d1d0ced",
+    "g3/records/F1/answer.json": "77159366a56906559ffb37c1f69b899d04ea44024d3e8de13331dde9e1b65850",
+    "folios/inputs/change.md": "5645b0e96e6917789a5eb6de5fa318f811a825c9f4e2efb9b1df565e06bb1a9e",
+    "g3/records/F1/change.json": "a4eadde0fa25577651ec2fe336d269172d5ac049e332c9d8a755b521b912f418",
+    "g3/records/F2/answer.json": "77159366a56906559ffb37c1f69b899d04ea44024d3e8de13331dde9e1b65850",
+    "g3/records/F2/change.json": "a4eadde0fa25577651ec2fe336d269172d5ac049e332c9d8a755b521b912f418",
+    "g3/records/F3/answer.json": "77159366a56906559ffb37c1f69b899d04ea44024d3e8de13331dde9e1b65850",
+    "g3/records/F3/change.json": "a4eadde0fa25577651ec2fe336d269172d5ac049e332c9d8a755b521b912f418"
+  }
+}

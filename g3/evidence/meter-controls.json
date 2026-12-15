@@ -1,0 +1,664 @@
+[
+  {
+    "caseId": "D1-M2",
+    "rule": "機番数値順",
+    "correct": [
+      [
+        [
+          "K10",
+          131
+        ],
+        [
+          "K2",
+          20
+        ],
+        [
+          "K3",
+          0
+        ]
+      ],
+      151,
+      82
+    ],
+    "wrong": [
+      [
+        [
+          "K2",
+          20
+        ],
+        [
+          "K3",
+          0
+        ],
+        [
+          "K10",
+          131
+        ]
+      ],
+      151,
+      82
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-M3",
+    "rule": "機番だけで集約",
+    "correct": [
+      [
+        [
+          "K2",
+          101
+        ]
+      ],
+      101,
+      1
+    ],
+    "wrong": [
+      [
+        [
+          "K2",
+          20
+        ]
+      ],
+      20,
+      0
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-M4a",
+    "rule": "超過50枚目から高率",
+    "correct": [
+      150,
+      80
+    ],
+    "wrong": [
+      150,
+      80
+    ],
+    "distinguishable": false
+  },
+  {
+    "caseId": "D1-M4b",
+    "rule": "超過50枚目から高率",
+    "correct": [
+      152,
+      84
+    ],
+    "wrong": [
+      152,
+      85
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-H7",
+    "rule": "同版で欠測を競合より優先",
+    "correct": "競合",
+    "wrong": "欠測",
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-H",
+    "rule": "区間相殺",
+    "correct": [
+      [
+        [
+          "K10",
+          "不整合"
+        ],
+        [
+          "K2",
+          "競合"
+        ],
+        [
+          "K3",
+          "欠測"
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "K10",
+          30
+        ],
+        [
+          "K2",
+          "競合"
+        ],
+        [
+          "K3",
+          "欠測"
+        ]
+      ],
+      null,
+      null
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-H8",
+    "rule": "判明分だけ課金",
+    "correct": [
+      [
+        [
+          "K10",
+          131
+        ],
+        [
+          "K2",
+          20
+        ],
+        [
+          "K3",
+          "欠測"
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "K10",
+          131
+        ],
+        [
+          "K2",
+          20
+        ],
+        [
+          "K3",
+          "欠測"
+        ]
+      ],
+      151,
+      82
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-N",
+    "rule": "auto-wrap",
+    "correct": [
+      [
+        [
+          "K2",
+          "不整合"
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "K2",
+          9999
+        ]
+      ],
+      9999,
+      23717
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D1-R",
+    "rule": "accept-equal",
+    "correct": [
+      [
+        [
+          "K2",
+          "不整合"
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "K2",
+          10000
+        ]
+      ],
+      10000,
+      23720
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-B",
+    "rule": "keep-note",
+    "correct": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      152,
+      84
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          "競合"
+        ]
+      ],
+      null,
+      null
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-C0",
+    "rule": "先頭だけ",
+    "correct": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      152,
+      84
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      152,
+      84
+    ],
+    "distinguishable": false
+  },
+  {
+    "caseId": "D2-C1",
+    "rule": "先頭だけ",
+    "correct": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      152,
+      84
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          "欠測"
+        ]
+      ],
+      null,
+      null
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-D0",
+    "rule": "price-each",
+    "correct": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      152,
+      84
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          112
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      152,
+      19
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-D1",
+    "rule": "price-each",
+    "correct": [
+      [
+        [
+          "10",
+          110
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      150,
+      80
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          110
+        ],
+        [
+          "2",
+          40
+        ]
+      ],
+      150,
+      16
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-E",
+    "rule": "機番数値順",
+    "correct": [
+      [
+        [
+          "10",
+          0
+        ],
+        [
+          "2",
+          100
+        ]
+      ],
+      100,
+      0
+    ],
+    "wrong": [
+      [
+        [
+          "2",
+          100
+        ],
+        [
+          "10",
+          0
+        ]
+      ],
+      100,
+      0
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-F100",
+    "rule": "四捨五入",
+    "correct": 0,
+    "wrong": 0,
+    "distinguishable": false
+  },
+  {
+    "caseId": "D2-F101",
+    "rule": "四捨五入",
+    "correct": 1,
+    "wrong": 2,
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-H1",
+    "rule": "欠測先決",
+    "correct": [
+      [
+        [
+          "x",
+          "競合"
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "x",
+          "欠測"
+        ]
+      ],
+      null,
+      null
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D2-H2",
+    "rule": "旧版の欠測を残す",
+    "correct": [
+      [
+        [
+          "x",
+          151
+        ]
+      ],
+      151,
+      82
+    ],
+    "wrong": [
+      [
+        [
+          "x",
+          "欠測"
+        ]
+      ],
+      null,
+      null
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D3-M",
+    "rule": "機番数値順",
+    "correct": [
+      [
+        [
+          "10",
+          70
+        ],
+        [
+          "2",
+          30
+        ],
+        [
+          "D",
+          52
+        ]
+      ],
+      152,
+      84
+    ],
+    "wrong": [
+      [
+        [
+          "2",
+          30
+        ],
+        [
+          "10",
+          70
+        ],
+        [
+          "D",
+          52
+        ]
+      ],
+      152,
+      84
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D3-6",
+    "rule": "use-prior",
+    "correct": [
+      [
+        [
+          "10",
+          70
+        ],
+        [
+          "2",
+          "欠測"
+        ],
+        [
+          "D",
+          52
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          70
+        ],
+        [
+          "2",
+          30
+        ],
+        [
+          "D",
+          52
+        ]
+      ],
+      152,
+      84
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D3-5",
+    "rule": "prefer-last",
+    "correct": [
+      [
+        [
+          "10",
+          70
+        ],
+        [
+          "2",
+          "競合"
+        ],
+        [
+          "D",
+          52
+        ]
+      ],
+      null,
+      null
+    ],
+    "wrong": [
+      [
+        [
+          "10",
+          70
+        ],
+        [
+          "2",
+          31
+        ],
+        [
+          "D",
+          52
+        ]
+      ],
+      153,
+      87
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D3-8",
+    "rule": "同版複数を一律競合",
+    "correct": [
+      "b",
+      2
+    ],
+    "wrong": [
+      "b",
+      "競合"
+    ],
+    "distinguishable": true
+  },
+  {
+    "caseId": "D3-2",
+    "rule": "100枚目から課金",
+    "correct": 0,
+    "wrong": 1,
+    "distinguishable": true
+  },
+  {
+    "caseId": "D3-4a",
+    "rule": "超過50枚目から高率",
+    "correct": [
+      150,
+      80
+    ],
+    "wrong": [
+      150,
+      80
+    ],
+    "distinguishable": false
+  },
+  {
+    "caseId": "D3-4b",
+    "rule": "超過50枚目から高率",
+    "correct": [
+      151,
+      82
+    ],
+    "wrong": [
+      151,
+      83
+    ],
+    "distinguishable": true
+  }
+]

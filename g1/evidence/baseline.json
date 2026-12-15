@@ -1,0 +1,57 @@
+{
+  "priorities": {
+    "P1": 8,
+    "P2": 15,
+    "P3": 2
+  },
+  "parents": 13,
+  "conditions": 36,
+  "regression": {
+    "release": "0.16.35",
+    "files": 86,
+    "recordedPasses": [
+      512,
+      512,
+      512
+    ],
+    "evidenceReferences": [
+      "test/conflicts.test.mjs",
+      "test/document-links.test.mjs",
+      "test/duties-integration.test.mjs",
+      "test/hook-assurance.test.mjs",
+      "test/hook-coverage.test.mjs",
+      "test/inquiry.test.mjs",
+      "test/install-check.test.mjs",
+      "test/integration.test.mjs",
+      "test/priority.test.mjs",
+      "test/project-isolation.test.mjs",
+      "test/quay.test.mjs",
+      "test/retired-labels.test.mjs",
+      "test/scope-evidence.test.mjs",
+      "test/story.test.mjs",
+      "test/trace.test.mjs",
+      "test/transfer-check.test.mjs",
+      "test/upgrade.test.mjs",
+      "test/versioning.test.mjs"
+    ]
+  },
+  "membership": {
+    "T28": "合成5件一致",
+    "T30": {
+      "contractDifferences": 2,
+      "states": [
+        "READY",
+        "READY"
+      ],
+      "stopAll": "未確認",
+      "received": "未確認",
+      "separateDispatchModel": {
+        "normalTenants": 2,
+        "normalRows": 5,
+        "rejected": "WRONG_OWNER",
+        "mockReceipts": 0
+      }
+    }
+  },
+  "humanAcceptance": "pending"
+}

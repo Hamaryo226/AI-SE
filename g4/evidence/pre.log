@@ -1,0 +1,39 @@
+Output /var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T//ai-se-g2.3EZhlm4z
+G1 replay OK
+86 files and 512 tests, original and instrumented runs OK
+fault=none exit=0
+fault=hook exit=1
+not ok 1 - hook
+fault=lookup exit=1
+not ok 2 - lookup
+fault=payment exit=1
+not ok 3 - payment
+fault=none exit=0
+[ 'v24.22.3', 'darwin', 'arm64' ] {
+  '独立原票': 31,
+  '保存結果との一致': 31,
+  '決定性': 13,
+  '試験内指定': 425,
+  '未分類': 410,
+  locations: 3069,
+  onlyUnknown: 72
+}
+52 cases, 13 parents / 36 unique conditions, accounting 保留
+✔ 固定正解と別計算、誤規則の感度 (0.52975ms)
+✔ request の全行で欠落・重複・順序・余分な欄・型の違いを検出 (9.674625ms)
+✔ AD の全行で欠落・重複・順序・余分な欄・型の違いを検出 (2.1415ms)
+✔ BE の全行で欠落・重複・順序・余分な欄・型の違いを検出 (1.974291ms)
+✔ CF の全行で欠落・重複・順序・余分な欄・型の違いを検出 (1.914292ms)
+✔ folio の全行で欠落・重複・順序・余分な欄・型の違いを検出 (1.860125ms)
+✔ change の全行で欠落・重複・順序・余分な欄・型の違いを検出 (1.983458ms)
+✔ 審査票の欠測・重複・不一致・両者否決は合格しない (2.669917ms)
+✔ 各稿の誤規則を識別し、識別不能な条件も残す (2.255958ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.911917
+PASS

@@ -1,0 +1,72 @@
++ root=/Users/ryota/Desktop/DevApp/AI-SE
++ e=/Users/ryota/Desktop/DevApp/AI-SE/g4/independent
++ zip=AI-SE-0.16.41-preview.zip
++ old=AI-SE-0.16.35-preview.zip
++ date -u
+Mon Dec 14 23:09:07 UTC 2026
++ node -v
+v24.22.3
++ node -e 'require("node:assert/strict").equal(process.versions.node.split(".")[0],"24")'
++ printf '%s  %s\n' 170edf921d0a9cbfcc46be675b89eae433494619241d0744177940d4fd19807f g4/AI-SE-0.16.41-preview.zip
++ shasum -a 256 -c -
+g4/AI-SE-0.16.41-preview.zip: OK
+++ mktemp -d /private/tmp/g4-repro.XXXXXXXX
++ work=/private/tmp/g4-repro.maQlzDUx
++ cd /private/tmp/g4-repro.maQlzDUx
++ mkdir home tmp candidate
++ export HOME=/private/tmp/g4-repro.maQlzDUx/home TMPDIR=/private/tmp/g4-repro.maQlzDUx/tmp
++ HOME=/private/tmp/g4-repro.maQlzDUx/home
++ TMPDIR=/private/tmp/g4-repro.maQlzDUx/tmp
++ cd candidate
++ unzip -q /Users/ryota/Desktop/DevApp/AI-SE/g4/AI-SE-0.16.41-preview.zip
++ node tools/pack.mjs
++ tee /Users/ryota/Desktop/DevApp/AI-SE/g4/independent/pack.json
+{"file":"AI-SE-0.16.41-preview.zip","sha256":"170edf921d0a9cbfcc46be675b89eae433494619241d0744177940d4fd19807f","count":567}
++ cmp /Users/ryota/Desktop/DevApp/AI-SE/g4/AI-SE-0.16.41-preview.zip AI-SE-0.16.41-preview.zip
++ shasum -a 256 AI-SE-0.16.41-preview.zip
+170edf921d0a9cbfcc46be675b89eae433494619241d0744177940d4fd19807f  AI-SE-0.16.41-preview.zip
++ node -e 'const {release,trials,labLinked,files}=require("./evidence/local.json"); console.log({release,trials,labLinked,testFiles:files.length})'
+{
+  release: '0.16.41',
+  trials: [
+    {
+      trial: 1,
+      passed: 521,
+      testsHash: '1d2afa0f69ea012c471b26f507f9c419e70539b6b3157bc51cbb1c5cfff99907'
+    },
+    {
+      trial: 2,
+      passed: 521,
+      testsHash: '1d2afa0f69ea012c471b26f507f9c419e70539b6b3157bc51cbb1c5cfff99907'
+    },
+    {
+      trial: 3,
+      passed: 521,
+      testsHash: '1d2afa0f69ea012c471b26f507f9c419e70539b6b3157bc51cbb1c5cfff99907'
+    }
+  ],
+  labLinked: 11,
+  testFiles: 89
+}
++ node g1/run.mjs
++ node g2/mutations.mjs
++ node g2/children.mjs
++ node tools/deploy.mjs
++ node tools/hook-assurance.mjs
++ printf '%s  %s\n' 35a38021f2dc850a1fc5cd732de6697ba7031b1bbbe434674cf09638e77f95f1 /Users/ryota/Desktop/DevApp/AI-SE/AI-SE-0.16.35-preview.zip
++ shasum -a 256 -c -
+/Users/ryota/Desktop/DevApp/AI-SE/AI-SE-0.16.35-preview.zip: OK
++ node tools/upgrade.mjs /Users/ryota/Desktop/DevApp/AI-SE/AI-SE-0.16.35-preview.zip
++ node --test --test-reporter=tap test/affiliation.test.mjs test/approval.test.mjs test/assessment.test.mjs test/boundaries.test.mjs test/build.test.mjs test/cache.test.mjs test/codex-readiness.test.mjs test/conflict-audit.test.mjs test/conflicts.test.mjs test/continuity-audit.test.mjs test/contracts.test.mjs test/control-regression.test.mjs test/core.test.mjs test/decision.test.mjs test/dependencies.test.mjs test/deploy-audit.test.mjs test/deploy.test.mjs test/distribution.test.mjs test/document-links.test.mjs test/duties-cli.test.mjs test/duties-independence.test.mjs test/duties-integration.test.mjs test/duties-matrix.test.mjs test/duties-paired.test.mjs test/evaluation.test.mjs test/evaluator.test.mjs test/field-coverage.test.mjs test/field-witness.test.mjs test/field.test.mjs test/g1-day.test.mjs test/g2-critical.test.mjs test/g4-integration.test.mjs test/hook-assurance.test.mjs test/hook-coverage.test.mjs test/impact-score.test.mjs test/inquiry.test.mjs test/install-audit.test.mjs test/install-check.test.mjs test/integration.test.mjs test/json-preview.test.mjs test/lab.test.mjs test/migration-audit.test.mjs test/office-field-audit.test.mjs test/office-field.test.mjs test/office-pair.test.mjs test/office-regression.test.mjs test/office-witness.test.mjs test/office.test.mjs test/pairs.test.mjs test/pdf-pages.test.mjs test/plan-pin.test.mjs test/policy-continuity.test.mjs test/policy-diff.test.mjs test/priority.test.mjs test/project-isolation.test.mjs test/proposals.test.mjs test/quay.test.mjs test/recheck-ids.test.mjs test/reference-revision.test.mjs test/relay-basis-audit.test.mjs test/relay-delta.test.mjs test/relay-detail.test.mjs test/relay-independent.test.mjs test/relay-preflight.test.mjs test/relay-receivers.test.mjs test/relay-review.test.mjs test/relay-revision.test.mjs test/relay-routes.test.mjs test/report-location.test.mjs test/resources.test.mjs test/results.test.mjs test/retired-labels.test.mjs test/revision.test.mjs test/routing-cases.test.mjs test/routing.test.mjs test/sample-review.test.mjs test/scope-evidence.test.mjs test/score-binding.test.mjs test/search.test.mjs test/skills.test.mjs test/story.test.mjs test/trace.test.mjs test/transfer-audit.test.mjs test/transfer-check.test.mjs test/trial-metrics.test.mjs test/upgrade.test.mjs test/versioning.test.mjs test/windows-office.test.mjs test/witness.test.mjs
++ tail -9 /Users/ryota/Desktop/DevApp/AI-SE/g4/independent/regression.tap
+1..521
+# tests 521
+# suites 0
+# pass 521
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8449.159875
++ date -u
+Mon Dec 14 23:09:48 UTC 2026

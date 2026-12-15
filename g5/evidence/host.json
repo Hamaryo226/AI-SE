@@ -1,0 +1,20 @@
+{
+  "node": "v24.22.3",
+  "arch": "arm64",
+  "os": [
+    "ProductName:\t\tmacOS",
+    "ProductVersion:\t\t27.2.1",
+    "BuildVersion:\t\t26B131"
+  ],
+  "commands": {
+    "codex": "0.144.1",
+    "claude": null,
+    "code": null,
+    "psql": null,
+    "postgres": null,
+    "mvn": null,
+    "java": "visible"
+  },
+  "apps": [],
+  "extensions": []
+}

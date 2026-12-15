@@ -1,0 +1,27 @@
+{
+  "id": "G3-1",
+  "guide": "0.16.40",
+  "commit": "871f47845758076e4bc77951b59558d6d4ff6b71",
+  "environment": [
+    "v24.22.3",
+    "darwin",
+    "arm64"
+  ],
+  "drafts": 6,
+  "observations": {
+    "meter": 78,
+    "folio": 72
+  },
+  "reviewsAgreed": 36,
+  "independentAnswers": 12,
+  "meterControls": 26,
+  "meterDifferences": 22,
+  "folioPairs": 9,
+  "exchange": {
+    "pass": 32,
+    "fail": 0,
+    "pending": 0
+  },
+  "publicRegression": true,
+  "humanAcceptance": "pending"
+}

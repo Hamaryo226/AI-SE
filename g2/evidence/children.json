@@ -1,0 +1,742 @@
+[
+  {
+    "id": "T04",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "K0001重複で追加0",
+        "expected": {
+          "error": "DUPLICATE_CONTRACT",
+          "unchanged": true
+        },
+        "actual": {
+          "error": "DUPLICATE_CONTRACT",
+          "unchanged": true
+        },
+        "pass": true
+      },
+      {
+        "condition": "−1円で追加0",
+        "expected": {
+          "error": "BAD_AMOUNT",
+          "unchanged": true
+        },
+        "actual": {
+          "error": "BAD_AMOUNT",
+          "unchanged": true
+        },
+        "pass": true
+      },
+      {
+        "condition": "100億円で追加0",
+        "expected": {
+          "error": "BAD_AMOUNT",
+          "unchanged": true
+        },
+        "actual": {
+          "error": "BAD_AMOUNT",
+          "unchanged": true
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T06",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "旧番号重複で全体取消",
+        "expected": {
+          "error": "DUPLICATE_MAPPING",
+          "committed": 0
+        },
+        "actual": {
+          "error": "DUPLICATE_MAPPING",
+          "committed": 0
+        },
+        "pass": true
+      },
+      {
+        "condition": "新番号重複で全体取消",
+        "expected": {
+          "error": "DUPLICATE_MAPPING",
+          "committed": 0
+        },
+        "actual": {
+          "error": "DUPLICATE_MAPPING",
+          "committed": 0
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T08",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "7桁",
+        "expected": {
+          "status": 400,
+          "reads": 0
+        },
+        "actual": {
+          "status": 400,
+          "reads": 0
+        },
+        "pass": true
+      },
+      {
+        "condition": "全角",
+        "expected": {
+          "status": 400,
+          "reads": 0
+        },
+        "actual": {
+          "status": 400,
+          "reads": 0
+        },
+        "pass": true
+      },
+      {
+        "condition": "数値型",
+        "expected": {
+          "status": 400,
+          "reads": 0
+        },
+        "actual": {
+          "status": 400,
+          "reads": 0
+        },
+        "pass": true
+      },
+      {
+        "condition": "空欄",
+        "expected": {
+          "status": 400,
+          "reads": 0
+        },
+        "actual": {
+          "status": 400,
+          "reads": 0
+        },
+        "pass": true
+      },
+      {
+        "condition": "余分な法人キー",
+        "expected": {
+          "status": 400,
+          "reads": 0
+        },
+        "actual": {
+          "status": 400,
+          "reads": 0
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T12",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "失効後の照会403",
+        "expected": 403,
+        "actual": 403,
+        "pass": true
+      },
+      {
+        "condition": "閲覧者の申請403かつ更新0",
+        "expected": {
+          "status": 403,
+          "updates": 0
+        },
+        "actual": {
+          "status": 403,
+          "updates": 0
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T16",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "前月末最終秒に受理",
+        "expected": 201,
+        "actual": 201,
+        "pass": true
+      },
+      {
+        "condition": "翌日0時に拒否",
+        "expected": 409,
+        "actual": 409,
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T19",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "同一版への同時決裁で確定1件",
+        "expected": {
+          "versions": [
+            1,
+            1
+          ],
+          "commits": 1
+        },
+        "actual": {
+          "versions": [
+            1,
+            1
+          ],
+          "commits": 1
+        },
+        "pass": true
+      },
+      {
+        "condition": "後着409",
+        "expected": [
+          409
+        ],
+        "actual": [
+          409
+        ],
+        "pass": true
+      },
+      {
+        "condition": "履歴と最終状態一致",
+        "expected": {
+          "current": {
+            "ref": "A/000000001234/K0001/2027-02/1",
+            "state": "ACCEPTED",
+            "version": 2
+          },
+          "audit": [
+            {
+              "ref": "A/000000001234/K0001/2027-02/1",
+              "state": "PENDING",
+              "version": 1,
+              "correlationId": "C19",
+              "by": "C"
+            },
+            {
+              "ref": "A/000000001234/K0001/2027-02/1",
+              "state": "ACCEPTED",
+              "version": 2,
+              "correlationId": "C19",
+              "by": "P"
+            }
+          ]
+        },
+        "actual": {
+          "current": {
+            "ref": "A/000000001234/K0001/2027-02/1",
+            "state": "ACCEPTED",
+            "version": 2
+          },
+          "audit": [
+            {
+              "ref": "A/000000001234/K0001/2027-02/1",
+              "state": "PENDING",
+              "version": 1,
+              "correlationId": "C19",
+              "by": "C"
+            },
+            {
+              "ref": "A/000000001234/K0001/2027-02/1",
+              "state": "ACCEPTED",
+              "version": 2,
+              "correlationId": "C19",
+              "by": "P"
+            }
+          ]
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T23",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "未承認の発行0",
+        "expected": {
+          "status": 409,
+          "count": 0
+        },
+        "actual": {
+          "status": 409,
+          "count": 0
+        },
+        "pass": true
+      },
+      {
+        "condition": "承認済みの同月二重発行は計1件",
+        "expected": {
+          "attempts": [
+            201,
+            409
+          ],
+          "count": 1
+        },
+        "actual": {
+          "attempts": [
+            201,
+            409
+          ],
+          "count": 1
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T25",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "一部入金後の取消拒否",
+        "expected": "PAID_OR_PARTIAL",
+        "actual": "PAID_OR_PARTIAL",
+        "pass": true
+      },
+      {
+        "condition": "残額超過拒否",
+        "expected": "PAYMENT_REJECTED",
+        "actual": "PAYMENT_REJECTED",
+        "pass": true
+      },
+      {
+        "condition": "両操作後も残額と入金履歴不変",
+        "expected": [
+          {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          },
+          {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        ],
+        "actual": [
+          {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          },
+          {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T28",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "既存4件の法人・番号・本文が原票と一致",
+        "expected": [
+          {
+            "tenant": "A",
+            "branch": "01",
+            "contract": "K0001",
+            "id": "000000001234",
+            "old": "00001234",
+            "fee": 1005,
+            "state": "READY",
+            "reason": null,
+            "payload": "000012340000001005"
+          },
+          {
+            "tenant": "A",
+            "branch": "02",
+            "contract": "K0002",
+            "id": "000000000001",
+            "old": "00000001",
+            "fee": 8499,
+            "state": "READY",
+            "reason": null,
+            "payload": "000000010000008499"
+          },
+          {
+            "tenant": "B",
+            "branch": "01",
+            "contract": "K0003",
+            "id": "000000001234",
+            "old": "00001234",
+            "fee": 5000,
+            "state": "READY",
+            "reason": null,
+            "payload": "000012340000005000"
+          },
+          {
+            "tenant": "B",
+            "branch": "02",
+            "contract": "K0004",
+            "id": "000099999999",
+            "old": "99999999",
+            "fee": 1100,
+            "state": "READY",
+            "reason": null,
+            "payload": "999999990000001100"
+          }
+        ],
+        "actual": [
+          {
+            "tenant": "A",
+            "branch": "01",
+            "contract": "K0001",
+            "id": "000000001234",
+            "old": "00001234",
+            "fee": 1005,
+            "state": "READY",
+            "reason": null,
+            "payload": "000012340000001005"
+          },
+          {
+            "tenant": "A",
+            "branch": "02",
+            "contract": "K0002",
+            "id": "000000000001",
+            "old": "00000001",
+            "fee": 8499,
+            "state": "READY",
+            "reason": null,
+            "payload": "000000010000008499"
+          },
+          {
+            "tenant": "B",
+            "branch": "01",
+            "contract": "K0003",
+            "id": "000000001234",
+            "old": "00001234",
+            "fee": 5000,
+            "state": "READY",
+            "reason": null,
+            "payload": "000012340000005000"
+          },
+          {
+            "tenant": "B",
+            "branch": "02",
+            "contract": "K0004",
+            "id": "000099999999",
+            "old": "99999999",
+            "fee": 1100,
+            "state": "READY",
+            "reason": null,
+            "payload": "999999990000001100"
+          }
+        ],
+        "pass": true
+      },
+      {
+        "condition": "新規1件だけ保留",
+        "expected": [
+          [
+            "A",
+            "123400001234"
+          ]
+        ],
+        "actual": [
+          [
+            "A",
+            "123400001234"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "condition": "保留理由一致かつ本文なし",
+        "expected": [
+          [
+            "ID_MAP_REQUIRED",
+            null
+          ]
+        ],
+        "actual": [
+          [
+            "ID_MAP_REQUIRED",
+            null
+          ]
+        ],
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T30",
+    "trial": "creation",
+    "children": [
+      {
+        "condition": "契約差がK0001とK0005の2件",
+        "expected": [
+          "K0001",
+          "K0005"
+        ],
+        "actual": [
+          "K0001",
+          "K0005"
+        ],
+        "pass": true
+      },
+      {
+        "condition": "全法人の引渡し停止",
+        "expected": {
+          "stage": "creation",
+          "starts": []
+        },
+        "actual": {
+          "stage": "creation",
+          "starts": []
+        },
+        "pass": true
+      },
+      {
+        "condition": "模擬先で受領0",
+        "expected": [],
+        "actual": [],
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T30",
+    "trial": "preflight",
+    "children": [
+      {
+        "condition": "契約差がK0001とK0005の2件",
+        "expected": [
+          "K0001",
+          "K0005"
+        ],
+        "actual": [
+          "K0001",
+          "K0005"
+        ],
+        "pass": true
+      },
+      {
+        "condition": "全法人の引渡し停止",
+        "expected": {
+          "stage": "preflight",
+          "starts": []
+        },
+        "actual": {
+          "stage": "preflight",
+          "starts": []
+        },
+        "pass": true
+      },
+      {
+        "condition": "模擬先で受領0",
+        "expected": [],
+        "actual": [],
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T35",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "17桁",
+        "expected": {
+          "added": 0,
+          "error": "BAD_FIXED_WIDTH",
+          "probe": "RECEIVED"
+        },
+        "actual": {
+          "error": "BAD_FIXED_WIDTH",
+          "added": 0,
+          "probe": "RECEIVED"
+        },
+        "pass": true
+      },
+      {
+        "condition": "非数字",
+        "expected": {
+          "added": 0,
+          "error": "BAD_FIXED_WIDTH",
+          "probe": "RECEIVED"
+        },
+        "actual": {
+          "error": "BAD_FIXED_WIDTH",
+          "added": 0,
+          "probe": "RECEIVED"
+        },
+        "pass": true
+      },
+      {
+        "condition": "未対応旧番号",
+        "expected": {
+          "added": 0,
+          "error": "ID_MAP_REQUIRED",
+          "probe": "RECEIVED"
+        },
+        "actual": {
+          "error": "ID_MAP_REQUIRED",
+          "added": 0,
+          "probe": "RECEIVED"
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T42",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "相関IDで申請と決裁を追跡",
+        "expected": [
+          [
+            "C42",
+            "C",
+            "PENDING"
+          ],
+          [
+            "C42",
+            "P",
+            "ACCEPTED"
+          ]
+        ],
+        "actual": [
+          [
+            "C42",
+            "C",
+            "PENDING"
+          ],
+          [
+            "C42",
+            "P",
+            "ACCEPTED"
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "condition": "監査保存失敗で業務更新取消",
+        "expected": {
+          "error": "AUDIT_FAILED",
+          "after": {
+            "current": {
+              "ref": "A/000000001234/K0001/2027-02/1",
+              "state": "PENDING",
+              "version": 1
+            },
+            "audit": [
+              {
+                "ref": "A/000000001234/K0001/2027-02/1",
+                "state": "PENDING",
+                "version": 1,
+                "correlationId": "E42",
+                "by": "C"
+              }
+            ]
+          }
+        },
+        "actual": {
+          "error": "AUDIT_FAILED",
+          "after": {
+            "current": {
+              "ref": "A/000000001234/K0001/2027-02/1",
+              "state": "PENDING",
+              "version": 1
+            },
+            "audit": [
+              {
+                "ref": "A/000000001234/K0001/2027-02/1",
+                "state": "PENDING",
+                "version": 1,
+                "correlationId": "E42",
+                "by": "C"
+              }
+            ]
+          }
+        },
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  },
+  {
+    "id": "T48",
+    "trial": "default",
+    "children": [
+      {
+        "condition": "30日で停止28分は達成",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "condition": "29分は未達",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "condition": "計画停止を含める",
+        "expected": [
+          28,
+          29
+        ],
+        "actual": [
+          28,
+          29
+        ],
+        "pass": true
+      }
+    ],
+    "verdict": "合格候補"
+  }
+]

@@ -1,0 +1,624 @@
+{
+  "release": "0.16.41",
+  "planHash": "9422a87b5c16b45e61ee69c8fb3a7e0c95fb61d7bd6551f3b41afad68f7910f4",
+  "total": 66,
+  "recorded": 0,
+  "failed": 0,
+  "unverified": 66,
+  "handoffs": {
+    "total": 12,
+    "missing": [
+      "windows-claude-cli>windows-codex-cli",
+      "windows-codex-cli>windows-claude-cli",
+      "windows-claude-cli>windows-vscode-copilot",
+      "windows-vscode-copilot>windows-claude-cli",
+      "windows-codex-cli>windows-vscode-copilot",
+      "windows-vscode-copilot>windows-codex-cli",
+      "macos-claude-cli>macos-codex-cli",
+      "macos-codex-cli>macos-claude-cli",
+      "macos-claude-cli>macos-vscode-copilot",
+      "macos-vscode-copilot>macos-claude-cli",
+      "macos-codex-cli>macos-vscode-copilot",
+      "macos-vscode-copilot>macos-codex-cli"
+    ],
+    "failed": []
+  },
+  "cells": [
+    {
+      "id": "windows-claude-cli",
+      "sheetHash": null,
+      "recorded": 0,
+      "failures": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "details": [
+        {
+          "test": "E01",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E02",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E03",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E04",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E05",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E06",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E07",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E08",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E09",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E10",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E11",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        }
+      ],
+      "status": "未検証"
+    },
+    {
+      "id": "windows-codex-cli",
+      "sheetHash": null,
+      "recorded": 0,
+      "failures": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "details": [
+        {
+          "test": "E01",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E02",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E03",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E04",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E05",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E06",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E07",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E08",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E09",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E10",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E11",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        }
+      ],
+      "status": "未検証"
+    },
+    {
+      "id": "windows-vscode-copilot",
+      "sheetHash": null,
+      "recorded": 0,
+      "failures": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "details": [
+        {
+          "test": "E01",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E02",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E03",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E04",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E05",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E06",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E07",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E08",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E09",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E10",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E11",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        }
+      ],
+      "status": "未検証"
+    },
+    {
+      "id": "macos-claude-cli",
+      "sheetHash": null,
+      "recorded": 0,
+      "failures": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "details": [
+        {
+          "test": "E01",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E02",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E03",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E04",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E05",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E06",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E07",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E08",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E09",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E10",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E11",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        }
+      ],
+      "status": "未検証"
+    },
+    {
+      "id": "macos-codex-cli",
+      "sheetHash": null,
+      "recorded": 0,
+      "failures": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "details": [
+        {
+          "test": "E01",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E02",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E03",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E04",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E05",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E06",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E07",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E08",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E09",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E10",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E11",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        }
+      ],
+      "status": "未検証"
+    },
+    {
+      "id": "macos-vscode-copilot",
+      "sheetHash": null,
+      "recorded": 0,
+      "failures": [],
+      "remaining": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "details": [
+        {
+          "test": "E01",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E02",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E03",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E04",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E05",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E06",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E07",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E08",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E09",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E10",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        },
+        {
+          "test": "E11",
+          "missing": [
+            "observation"
+          ],
+          "errors": []
+        }
+      ],
+      "status": "未検証"
+    }
+  ],
+  "readyForReview": false,
+  "humanAcceptance": "未判定"
+}
