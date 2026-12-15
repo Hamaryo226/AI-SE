@@ -1,0 +1,120 @@
+{
+  "format": "ai-se/quality/v1",
+  "project": "LENDING",
+  "revision": "R1",
+  "controls": {
+    "assets": "備品番号、貸出先、操作履歴",
+    "trustBoundary": "認証済みセッションから所属を取得し、他支店のデータを返さない",
+    "authorization": "担当者だけが自支店で貸出、閲覧者の更新は拒否",
+    "validation": "備品番号は英数字8文字。未定義の項目を拒否",
+    "dataProtection": "貸出先をログに残さず、保存期間を30日に限定",
+    "dependencies": "承認した固定版の依存だけを使用し、自動取得を禁止",
+    "invariants": "同一備品の有効な貸出は1件まで",
+    "atomicity": "一意制約、要求ID、版、履歴を同時確定",
+    "observability": "相関IDと結果だけを監査記録に保存",
+    "rollback": "更新を停止し、直前の複製と取引履歴を照合して復元"
+  },
+  "requirements": [
+    {
+      "id": "F01",
+      "expected": "担当者は空き備品だけを自支店から貸し出せる"
+    }
+  ],
+  "sources": [
+    "src/lending.mjs"
+  ],
+  "tests": [
+    "test/lending.test.mjs"
+  ],
+  "coverage": {
+    "lines": 98,
+    "branches": 95,
+    "functions": 95
+  },
+  "plan": {
+    "unit": [
+      {
+        "id": "T01",
+        "requirement": "F01",
+        "expected": "7文字と9文字を拒否し8文字を受理"
+      }
+    ],
+    "integration": [
+      {
+        "id": "T02",
+        "requirement": "F01",
+        "expected": "明細と監査記録は同じ取引で1件ずつ作成"
+      }
+    ],
+    "api": [
+      {
+        "id": "T03",
+        "requirement": "F01",
+        "expected": "余分な所属キーを含む入力は400"
+      }
+    ],
+    "e2e": [
+      {
+        "id": "T04",
+        "requirement": "F01",
+        "expected": "貸出後に再読込して貸出中と表示"
+      }
+    ],
+    "security": [
+      {
+        "id": "T05",
+        "requirement": "F01",
+        "expected": "他支店の照会は未登録と同じ応答。閲覧者の更新は403"
+      }
+    ],
+    "concurrency": [
+      {
+        "id": "T06",
+        "requirement": "F01",
+        "expected": "2件の同時申請の成功は1件のみ"
+      }
+    ],
+    "performance": [
+      {
+        "id": "T07",
+        "requirement": "F01",
+        "expected": "1万件の合成データで1000回照会しp95が200ms以内"
+      }
+    ],
+    "recovery": [
+      {
+        "id": "T08",
+        "requirement": "F01",
+        "expected": "監査の保存失敗時に貸出明細が残らない"
+      }
+    ],
+    "accessibility": [
+      {
+        "id": "T09",
+        "requirement": "F01",
+        "expected": "キーボードだけで申請しエラー項目に移動できる"
+      }
+    ],
+    "migration": [
+      {
+        "id": "T10",
+        "requirement": "F01",
+        "expected": "旧台帳の100件の番号と状態を全件照合"
+      }
+    ],
+    "regression": [
+      {
+        "id": "T11",
+        "requirement": "F01",
+        "expected": "同じ要求IDの再送では明細が増えない"
+      }
+    ],
+    "acceptance": [
+      {
+        "id": "T12",
+        "requirement": "F01",
+        "expected": "担当者の貸出後に別担当者の二重貸出を拒否"
+      }
+    ]
+  }
+}

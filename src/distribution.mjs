@@ -1,3 +1,4 @@
+import {guide} from './guidance.mjs'
 import fs from 'node:fs'
 import { join, dirname, resolve, relative, isAbsolute, sep } from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
@@ -16,7 +17,10 @@ const meta='.ai-se/state/'
 const manifest=meta+'release.json'
 const previous=meta+'previous.json'
 const marker=meta+'.gitignore'
-const runtime=['.ai-se/runtime/hook.mjs','.ai-se/runtime/policy.mjs']
+const legacyRuntime=['.ai-se/runtime/hook.mjs','.ai-se/runtime/policy.mjs']
+const runtime=[...legacyRuntime,'.ai-se/runtime/harness.mjs','.ai-se/runtime/base-hook.mjs']
+const runtimeSource=path=>path.endsWith('/base-hook.mjs')?'src/hook.mjs':
+  path.endsWith('/hook.mjs')?'src/guard.mjs':path.replace('.ai-se/runtime/','src/')
 const json=value=>JSON.stringify(value,null,2)+'\n'
 const hash=text=>text===null?null:digest(text)
 const obj=x=>x && typeof x==='object' && !Array.isArray(x) && !JSON.isRawJSON(x)
@@ -102,9 +106,10 @@ function addHooks(t,original,legacyNumbers=false) {
   }
   return json(config)
 }
-function bundle(targets,original) {
+function bundle(targets,original,candidate) {
+  const source=key=>candidate?candidate.files.get(key):get(base,key)
   // Only copy reviewed entries. The source checkout can also contain local settings and drafts.
-  const list=parseJson(get(base,'tools/sources.json'))
+  const list=candidate?[...candidate.files.keys()]:parseJson(get(base,'tools/sources.json'))
   if(!Array.isArray(list)||!list.every(k=>typeof k==='string')||
     new Set(list.map(k=>k.toLowerCase())).size!==list.length)throw Error('配布一覧不正')
   const skills=list.filter(k=>k.startsWith('skills/'))
@@ -112,15 +117,18 @@ function bundle(targets,original) {
   if(!roles.length||!skills.length||skills.some(k=>!skills.includes(k.split('/').slice(0,2).join('/')+'/SKILL.md')))
     throw Error('配布項目不足')
   const out={}
-  for(const k of runtime)out[k]=get(base,k.replace('.ai-se/runtime/','src/'))
+  for(const k of runtime){
+    const key=runtimeSource(k)
+    out[k]=['src/guard.mjs','src/harness.mjs'].includes(key)?get(base,key):source(key)
+  }
   for(const t of targets) {
     const [folder,agents,hooks]=platforms[t]
     // VS Code also discovers .agents/skills and .claude/skills.
-    if(ownsSkills(t,targets))for(const key of skills)out[folder+key.slice(6)]=get(base,key)
+    if(ownsSkills(t,targets))for(const key of skills)out[folder+key.slice(6)]=guide(key,source(key))
     for(const key of roles) {
       if(!/^roles\/ai-se-[a-z0-9-]+\.md$/.test(key))throw Error('役割ファイル名不正')
       const id=key.slice(6,-3)
-      out[agents+'/'+id+suffix(t)]=agent(t,id,get(base,key))
+      out[agents+'/'+id+suffix(t)]=agent(t,id,guide(key,source(key)))
     }
     out[hooks]=addHooks(t,original[hooks]??null)
   }
@@ -138,7 +146,8 @@ function validateRecord(record) {
   for(const [k,h] of Object.entries(files)) {
     if(!allowed(k,targets)||typeof h!=='string'||!/^[a-f0-9]{64}$/.test(h))throw Error('台帳項目不正')
   }
-  if(runtime.some(k=>!Object.hasOwn(files,k)))throw Error('台帳項目不足')
+  if(Object.hasOwn(files,runtime[2])!==Object.hasOwn(files,runtime[3]))throw Error('品質検査の配布項目不足')
+  if(legacyRuntime.some(k=>!Object.hasOwn(files,k)))throw Error('台帳項目不足')
   for(const [k,v] of Object.entries(original)) {
     if(!targets.some(t=>platforms[t][2]===k)||typeof v!=='string')throw Error('復元項目不正')
   }
@@ -186,11 +195,12 @@ export function doctor(dir) {
   const {conflicts,parallel}=loadPolicy(root)
   const warnings=['実行時の信頼設定・有効状態・タイムアウト時の制御は製品で確認してください']
   if(current?.products.includes('claude')&&current.products.includes('copilot')) warnings.push('VS CodeのClaude互換設定の重複を確認してください')
-  return {installed:!!current,version:current?.version,products:current?.products,changed,conflicts,parallel,warnings,
+  return {harness:current?.files[runtime[2]]?'quality/v1':null,installed:!!current,version:current?.version,products:current?.products,changed,conflicts,parallel,warnings,
     filesMatch:!!current && !changed.length && !conflicts.length}
 }
 
-function plan(operation,dir,targets,apply) {
+function plan(operation,dir,targets,apply,candidate) {
+  const version=candidate?.version??release
   const root=fs.realpathSync(dir)
   if(!fs.statSync(root).isDirectory())throw Error('対象はディレクトリです')
   if(!['install','update','rollback','uninstall'].includes(operation))throw Error('不明な操作')
@@ -234,7 +244,9 @@ function plan(operation,dir,targets,apply) {
       const k=platforms[t][2],v=read(k)
       if(v!==null) original[k]=v
     }
-    const bundleFiles=bundle(targets,original)
+    if(old&&old.version.split('.').map(n=>n.padStart(8,'0')).join('.')>version.split('.').map(n=>n.padStart(8,'0')).join('.'))
+      throw Error('旧版への上書きはできません。更新元と --preview を確認してください')
+    const bundleFiles=bundle(targets,original,candidate)
     set(marker,'*\n')
     const files={}
     for(const [k,v] of Object.entries(bundleFiles)){
@@ -242,9 +254,9 @@ function plan(operation,dir,targets,apply) {
       files[k]=hash(v);set(k,v)
     }
     for(const k in old?.files)if(!files[k])set(k,null)
-    if(!old||release!==old.version||Object.keys(after).length) {
+    if(!old||version!==old.version||Object.keys(after).length) {
       if(old&&operation==='install')throw Error('更新はupdateで実行してください')
-      rotate({version:release,products:targets,files,original})
+      rotate({version,products:targets,files,original})
     }
   }
   const changes=Object.keys(after)
@@ -306,6 +318,14 @@ export function deploy(operation,dir,targets,apply=false) {
   const p=plan(operation,dir,targets,apply)
   if(apply)commit([p])
   return p.summary
+}
+export async function deployPreview(operation,dir,targets,apply=false){
+  if(!['install','update'].includes(operation))throw Error('候補版はinstallまたはupdateを指定してください')
+  const {preview}=await import('./preview.mjs')
+  const candidate=preview(base)
+  const p=plan(operation,dir,targets,apply,candidate)
+  if(apply)commit([p])
+  return {...p.summary,version:candidate.version,harness:'quality/v1'}
 }
 export function fleet(spec,apply=false) {
   if(!obj(spec)||spec.version!==release||!Array.isArray(spec.targets)||!spec.targets.length||

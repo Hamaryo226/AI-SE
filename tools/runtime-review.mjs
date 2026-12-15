@@ -1,5 +1,6 @@
 // Replay archived observations only. Never contact a product or infer authorization.
-import {readFileSync,readdirSync} from 'node:fs'
+import {tmpdir} from 'node:os'
+import {readFileSync,readdirSync,mkdtempDisposableSync} from 'node:fs'
 import {join} from 'node:path'
 import assert from 'node:assert/strict'
 import {base,release,products} from '../src/distribution.mjs'
@@ -7,7 +8,7 @@ import {digest,read} from '../src/policy.mjs'
 import {inspectSkill} from '../src/skill-review.mjs'
 import {archives} from './archives.mjs'
 import {review as overview} from './runtime.mjs'
-import {report as field} from './field-coverage.mjs'
+import {prepare as prepareField,report as field} from './field-coverage.mjs'
 import {report as pilot} from './routing-pilot.mjs'
 
 const root=join(base,'evidence/runtime-v15')
@@ -100,8 +101,21 @@ export function replay(){
     assert.deepEqual(row.results,steps)
   }
   const status=overview()
-  assert.deepEqual(status,load('overview'))
-  assert.deepEqual(field(),load('field'))
+  // Rebuild both schedules. The recorded plan used the v0.15.0 archive
+  // (sha256 entries for ai-se.mjs, src, skills and roles in manifest order).
+  const baseline='c84532a06d4fb460e8aae43308145f96bc7c0f48315dfdb051d5c69c7800af2b'
+  const tmp=mkdtempDisposableSync(join(tmpdir(),'ai-se-replay-'))
+  try{
+    const dir=join(tmp.path,'plans')
+    const schedules=prepareField(dir).map(id=>read(join(dir,id+'-coverage.json')))
+    const hash=items=>digest(JSON.stringify(items,null,2)+'\n')
+    const current=field()
+    assert.equal(status.planHash,hash(schedules))
+    assert.equal(current.planHash,status.planHash)
+    const planHash=hash(schedules.map(s=>({...s,build:baseline})))
+    assert.deepEqual({...status,planHash},load('overview'))
+    assert.deepEqual({...current,planHash},load('field'))
+  }finally{tmp.remove()}
   assert.deepEqual(pilot(),load('pilot'))
   const evidence=Object.fromEntries(['discovery','payload','lifecycle','loopback','deploy','upgrade','overview','pilot','field']
     .map(name=>[name,sha('evidence/runtime-v15/'+name+'.json')]))

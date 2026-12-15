@@ -5,6 +5,19 @@
 **0.15.0 検証版 ｜ 2026-12-14 ｜ 最終受入前**
 日本語の[スキル15本](skills/)、[専門役割24種](roles/)、操作前後のHook、導入・診断・復旧CLIを収録。Node.js 24の標準機能で動作する。実行済みの範囲は[実行台帳](docs/worklog.md)を参照。
 
+## 開発ハーネス v1
+
+[導入と試験判定](docs/harness.md) ｜ [品質計画の記入例](examples/quality.json)
+
+検証中の追加機能。通常の install と update で、3製品のスキルと役割に工程別の指示を組み込み、Hook に変更範囲の検査を追加する。基盤は既定で0.15.0、単一案件の `--preview` では保存済みの0.16.42を使用する。いずれもハーネス適用後の配布物は元の実測・受入記録とは別に扱う。
+
+```sh
+node ai-se.mjs install ../sample --products=codex --preview --apply
+node ai-se.mjs quality init ../sample --apply
+# 管理者が ../sample/.ai-se/quality.json を記入してから実行
+node ai-se.mjs quality preflight ../sample
+```
+
 ## 手元で試す
 
 展開したAI-SEのルートで次のコマンドを実行する。パッケージの取得や普段のAI設定の変更は行わない。

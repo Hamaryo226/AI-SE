@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { readFileSync,writeFileSync } from 'node:fs'
-import { deploy, doctor, fleet, release } from './src/distribution.mjs'
+import { deploy, deployPreview, doctor, fleet, release } from './src/distribution.mjs'
 import { read,digest } from './src/policy.mjs'
 import { checkRequest,keyFingerprint,policyIdentity } from './src/approval.mjs'
 import { createCandidate, score } from './src/factory.mjs'
@@ -16,9 +16,12 @@ import { planTransfer,checkTransfer } from './src/transfer-check.mjs'
 import { story } from './src/story.mjs'
 import { checkpoint,resume } from './src/continuity.mjs'
 
+import {invoke as quality} from './src/harness.mjs'
 const usage = [
   'AI-SE '+release+' | node ai-se.mjs',
   '  install|update|uninstall|rollback DIR [--products=codex,claude,copilot] [--apply]',
+  '  install|update DIR --preview [--products=codex,claude,copilot] [--apply]',
+  '  quality init DIR [--apply] | quality preflight|snapshot|run DIR | quality verify DIR REPORT.json',
   '  fleet FILE [--apply]   (version, operation, targets[{dir,products}])',
   '  doctor DIR [--codex]',
   '  identity DIR [PUBLIC.pem]',
@@ -43,12 +46,16 @@ const usage = [
 ].join('\n')
 async function main([cmd,...args]) {
   if(!cmd||cmd==='--help')return usage
+  if(cmd==='quality')return quality(args)
   const apply=args.includes('--apply')
   const selected=args.find(a=>a.startsWith('--products='))
   const list=args.filter(a=>!a.startsWith('--'))
   const [dir,file,receipt,key]=list
   if(['install','update','uninstall','rollback'].includes(cmd)&&list.length===1&&
-    args.length===1+Number(apply)+Number(!!selected))return deploy(cmd,dir,selected?.slice(11).split(','),apply)
+    args.length===1+Number(apply)+Number(!!selected)+Number(args.includes('--preview'))){
+    const install=args.includes('--preview')?deployPreview:deploy
+    return install(cmd,dir,selected?.slice(11).split(','),apply)
+  }
   if(cmd==='fleet'&&list.length===1&&args.length===1+Number(apply)) {
     return fleet(read(dir),apply)
   }

@@ -1,14 +1,14 @@
 # AI-SE 正式版までの実行計画
 
-2026年12月15日更新 ｜ [統合検証版 v0.16.35](ridge/README.md) ｜ [改訂候補 v0.16.40](ruling/README.md) ｜ [ゴールモードの実行順と開始指示](ROADMAP-GOAL.md) ｜ 最終受入前
+2026年12月15日更新 ｜ [統合検証版 v0.16.35](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/ridge/README.md) ｜ [改訂候補 v0.16.40](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/ruling/README.md) ｜ [ゴールモードの実行順と開始指示](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/ROADMAP-GOAL.md) ｜ 最終受入前
 
 ## 2026年12月15日　DeepSeek監査後の実行順
 
-基準は `871f478`。[原報告](cross-review/opencode-deepseek-v4-1-flash/871f478/run-01/09-findings.md)のP1が8件、P2が15件、P3が2件。[対応台帳](cross-review/response.md)に全IDの根拠、対応と終了条件を記載する。今回はDeepSeekと開発側の照合で進める。Geminiの完了は待たない。監査点数は参考値とし、[必須受入条件](ridge/docs/acceptance.md)を維持する。
+基準は `871f478`。[原報告](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/cross-review/opencode-deepseek-v4-1-flash/871f478/run-01/09-findings.md)のP1が8件、P2が15件、P3が2件。[対応台帳](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/cross-review/response.md)に全IDの根拠、対応と終了条件を記載する。今回はDeepSeekと開発側の照合で進める。Geminiの完了は待たない。監査点数は参考値とし、[必須受入条件](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/ridge/docs/acceptance.md)を維持する。
 
 | 順 | 担当と作業 | 完了の証拠 |
 |---|---|---|
-| 0　根拠の点検 | QAが25件の重複、既存試験、版差を照合。会員管理の複合条件を分解する | [再点検](cross-review/check.mjs)で全IDと件数が一致し、失敗・欠測を合格としない。指摘への回答と修正完了を分ける |
+| 0　根拠の点検 | QAが25件の重複、既存試験、版差を照合。会員管理の複合条件を分解する | [再点検](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/cross-review/check.mjs)で全IDと件数が一致し、失敗・欠測を合格としない。指摘への回答と修正完了を分ける |
 | 1　試験の強化 | QAと業務担当がHook、会員照合、入金の独立した期待値を用意。スキル担当は保守料と手順書配布で改訂案を各3本再審査 | 誤った結果を与えた試験が失敗し、正常例が通る。J08は変更前後の根拠と独立審査を保持。公開課題は回帰専用 |
 | 2　候補の固定 | 構成管理が1の合格後に別候補を作り、実装者以外が再現。独立評価者が非公開比較を管理 | 同版のZIP・指紋・回帰・更新復旧の記録。候補で再判定するまで統合版のJ08を変更しない |
 | 3　実機検証 | 環境管理者は0から準備し、対象版・権限・費用の承認後に実測。業務担当はOfficeと実構成を照合 | 6環境66件、自然発動の予備72回と本試験54,000回、Office 24点を別集計。未信頼時を含む阻止または代替制御の実効性を確認。欠測なら保留 |
@@ -16,7 +16,7 @@
 
 **次回のSkill Factory比較案**　下記v0.11の過去計画とは別の試行とする。スキルなし、出典と版を確認したAnthropic公式版、統合版、改訂候補の4条件。改善用と最終評価用を業務単位で分け、未知の最終課題10種類以上を独立管理する。各条件で初稿と改善3回、最終課題ごとに同数の独立試行を各5回目標とする。モデル、権限、時間、費用上限、フィードバックを統一し、作成者・利用者・匿名採点者を分ける。採点規則・失格条件・予算は開始前に人間が確認する。未実施の比較から優位性を推定しない。
 
-以下は策定時の計画と過去の進捗。再開時は上表と[実行台帳](STATUS.md)を優先する。
+以下は策定時の計画と過去の進捗。再開時は上表と[実行台帳](https://github.com/Hamaryo226/AI-SE/blob/6d7ccca887305feca08bd90aebfef5f7c71ec1dd/STATUS.md)を優先する。
 
 **最初の目標は、15本のスキルごとに「何を任せられ、どこで人間の判断が必要か」を試験で示すこと。** 次に、スキル作成手順の違いが未知の業務でどれだけ成果に影響するかを測る。最終的に、国内法人向け開発で承認済みのストーリーを設計から試験まで任せられる範囲を確定する。自律範囲はLv.3とし、スプリント全体を任せるLv.4は次期検討とする。
 
