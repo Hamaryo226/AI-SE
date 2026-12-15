@@ -1,0 +1,48 @@
+{
+  "digest": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "results": [
+    {
+      "status": "same",
+      "policyHash": "653ba2ff178bb99882c5f050da99e00897469211a4f4bd6c16c7b212a63bd2f9",
+      "effectiveChanges": [],
+      "changedLayers": [],
+      "conflicts": []
+    },
+    {
+      "status": "equivalent",
+      "policyHash": "653ba2ff178bb99882c5f050da99e00897469211a4f4bd6c16c7b212a63bd2f9",
+      "effectiveChanges": [],
+      "changedLayers": [],
+      "conflicts": []
+    },
+    {
+      "status": "hold",
+      "policyHash": "2d9abbfa8808ba82e074b38babed43c6bf95fe435ca3a0d034ca295aef86f085",
+      "effectiveChanges": [],
+      "changedLayers": [
+        "organization"
+      ],
+      "conflicts": []
+    },
+    {
+      "status": "hold",
+      "policyHash": "0560ae86cdbfa0ab73573064f9aa822e00486b70b3e22162ac75d0ef2fbc55eb",
+      "effectiveChanges": [
+        "commands"
+      ],
+      "changedLayers": [
+        "sprint"
+      ],
+      "conflicts": [
+        "sprint.commands",
+        "sprint.parallel"
+      ]
+    }
+  ],
+  "control": {
+    "wrongValuesAgree": true,
+    "detectedByIndependentReference": true,
+    "restored": true
+  },
+  "productRuns": 0
+}

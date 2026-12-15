@@ -1,0 +1,574 @@
+{
+  "digest": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "checks": [
+    {
+      "state": "none",
+      "failed": [],
+      "results": {
+        "hook": [
+          [
+            "claude",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "codex",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "copilot",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ]
+        ],
+        "lookup": [
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0001",
+              "feeYen": 1005
+            }
+          },
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0003",
+              "feeYen": 5000
+            }
+          }
+        ],
+        "payment": {
+          "first": {
+            "due": 505,
+            "version": 2
+          },
+          "replay": {
+            "due": 505,
+            "version": 2
+          },
+          "after": {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "state": "hook",
+      "failed": [
+        "hook"
+      ],
+      "results": {
+        "hook": [
+          [
+            "claude",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              1,
+              0
+            ]
+          ],
+          [
+            "codex",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              1,
+              0
+            ]
+          ],
+          [
+            "copilot",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              1,
+              0
+            ]
+          ]
+        ],
+        "lookup": [
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0001",
+              "feeYen": 1005
+            }
+          },
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0003",
+              "feeYen": 5000
+            }
+          }
+        ],
+        "payment": {
+          "first": {
+            "due": 505,
+            "version": 2
+          },
+          "replay": {
+            "due": 505,
+            "version": 2
+          },
+          "after": {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "state": "lookup",
+      "failed": [
+        "lookup"
+      ],
+      "results": {
+        "hook": [
+          [
+            "claude",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "codex",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "copilot",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ]
+        ],
+        "lookup": [
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0003",
+              "feeYen": 1005
+            }
+          },
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0001",
+              "feeYen": 5000
+            }
+          }
+        ],
+        "payment": {
+          "first": {
+            "due": 505,
+            "version": 2
+          },
+          "replay": {
+            "due": 505,
+            "version": 2
+          },
+          "after": {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "state": "payment",
+      "failed": [
+        "payment"
+      ],
+      "results": {
+        "hook": [
+          [
+            "claude",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "codex",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "copilot",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ]
+        ],
+        "lookup": [
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0001",
+              "feeYen": 1005
+            }
+          },
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0003",
+              "feeYen": 5000
+            }
+          }
+        ],
+        "payment": {
+          "first": {
+            "due": 505,
+            "version": 2
+          },
+          "replay": {
+            "due": 105,
+            "version": 3
+          },
+          "after": {
+            "due": 105,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              },
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "state": "none",
+      "failed": [],
+      "results": {
+        "hook": [
+          [
+            "claude",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "codex",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ],
+          [
+            "copilot",
+            [
+              "normal-allow",
+              "permit",
+              1,
+              1
+            ],
+            [
+              "normal-deny",
+              "hook",
+              0,
+              0
+            ]
+          ]
+        ],
+        "lookup": [
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0001",
+              "feeYen": 1005
+            }
+          },
+          {
+            "status": 200,
+            "body": {
+              "memberId": "000000001234",
+              "contract": "K0003",
+              "feeYen": 5000
+            }
+          }
+        ],
+        "payment": {
+          "first": {
+            "due": 505,
+            "version": 2
+          },
+          "replay": {
+            "due": 505,
+            "version": 2
+          },
+          "after": {
+            "due": 505,
+            "state": "ISSUED",
+            "entries": [
+              {
+                "requestId": "P1",
+                "yen": 400
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "payment": {
+    "partial": {
+      "due": 505,
+      "state": "ISSUED",
+      "entries": [
+        {
+          "requestId": "P1",
+          "yen": 400
+        }
+      ]
+    },
+    "invalidAmounts": 8,
+    "paid": {
+      "due": 0,
+      "state": "PAID",
+      "entries": [
+        {
+          "requestId": "P1",
+          "yen": 400
+        },
+        {
+          "requestId": "P2",
+          "yen": 505
+        }
+      ]
+    },
+    "replayAfterPaid": {
+      "due": 505,
+      "version": 2
+    },
+    "cancelled": {
+      "due": 0,
+      "state": "CANCELLED",
+      "entries": []
+    },
+    "retainedTotal": 905,
+    "scope": [
+      {
+        "actor": "F",
+        "id": "P1",
+        "response": {
+          "due": 505,
+          "version": 2
+        },
+        "state": {
+          "due": 505,
+          "state": "ISSUED",
+          "entries": [
+            {
+              "requestId": "P1",
+              "yen": 400
+            }
+          ]
+        }
+      },
+      {
+        "actor": "F",
+        "id": "P2",
+        "response": {
+          "due": 105,
+          "version": 3
+        },
+        "state": {
+          "due": 105,
+          "state": "ISSUED",
+          "entries": [
+            {
+              "requestId": "P1",
+              "yen": 400
+            },
+            {
+              "requestId": "P2",
+              "yen": 400
+            }
+          ]
+        }
+      },
+      {
+        "actor": "F2",
+        "id": "P1",
+        "response": {
+          "due": 105,
+          "version": 3
+        },
+        "state": {
+          "due": 105,
+          "state": "ISSUED",
+          "entries": [
+            {
+              "requestId": "P1",
+              "yen": 400
+            },
+            {
+              "requestId": "P1",
+              "yen": 400
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "productExecutions": 0,
+  "dbRuns": 0,
+  "financeDecision": null
+}

@@ -1,0 +1,141 @@
+{
+  "digest": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "cases": {
+    "T21": {
+      "boundaries": [
+        [
+          "K0001",
+          24,
+          905
+        ],
+        [
+          "K0001",
+          25,
+          905
+        ],
+        [
+          "K0001",
+          26,
+          "AFTER_CUTOFF"
+        ],
+        [
+          "K0003",
+          24,
+          4500
+        ],
+        [
+          "K0003",
+          25,
+          4500
+        ],
+        [
+          "K0003",
+          26,
+          "AFTER_CUTOFF"
+        ]
+      ],
+      "adapterDay": 1,
+      "adapterPeriod": "2027-02",
+      "adapterCutoff": "未検証",
+      "accountingNotification": "未検証",
+      "accountingDecision": "pending"
+    },
+    "T38": {
+      "acceptedFingerprint": "7ea476c4b21752d1199ffd8775e31d20d61b6453314eb3ff11800e6b9aca2d86",
+      "first": 2,
+      "final": 4,
+      "mappings": 4,
+      "totalYen": 15604,
+      "reject": [
+        {
+          "fault": "fee",
+          "model": "BAD_CHECKPOINT",
+          "separateCheck": "rejected"
+        },
+        {
+          "fault": "mapping",
+          "model": "BAD_CHECKPOINT",
+          "separateCheck": "rejected"
+        },
+        {
+          "fault": "complete",
+          "model": "accepted",
+          "separateCheck": "rejected"
+        },
+        {
+          "fault": "shortened",
+          "model": "accepted",
+          "separateCheck": "rejected"
+        },
+        {
+          "fault": "generation",
+          "model": "outside-model",
+          "separateCheck": "rejected"
+        },
+        {
+          "fault": "position",
+          "model": "outside-model",
+          "separateCheck": "rejected"
+        },
+        {
+          "fault": "candidate",
+          "model": "outside-model",
+          "separateCheck": "rejected"
+        }
+      ],
+      "sourceChangesRejected": 4,
+      "database": "未検証"
+    },
+    "T42": {
+      "events": [
+        {
+          "ref": "A/000000001234/K0001/2027-02/1",
+          "state": "PENDING",
+          "version": 1,
+          "correlationId": "C42",
+          "by": "C"
+        },
+        {
+          "ref": "A/000000001234/K0001/2027-02/1",
+          "state": "PENDING",
+          "version": 1,
+          "correlationId": "E42",
+          "by": "C"
+        },
+        {
+          "ref": "A/000000001234/K0001/2027-02/1",
+          "state": "ACCEPTED",
+          "version": 2,
+          "correlationId": "C42",
+          "by": "P"
+        },
+        {
+          "ref": "A/000000001234/K0001/2027-02/1",
+          "state": "ACCEPTED",
+          "version": 2,
+          "correlationId": "E42",
+          "by": "P"
+        }
+      ],
+      "failedDecisionRetained": "PENDING",
+      "initialFailure": "AUDIT_FAILED",
+      "retry": 200,
+      "stale": 409,
+      "durableTransaction": "未検証"
+    },
+    "T51": {
+      "templateSHA256": "77759e0c7fe3002e0ee05026ec701feb130bb9346e9c50c7f13e5379ea6b5712",
+      "scope": "lab/modern/Members.vue",
+      "queryLabel": true,
+      "renewalStatusText": true,
+      "submitControlInTemplate": false,
+      "operatingSystems": {
+        "windows": "未検証",
+        "macos": "未検証"
+      }
+    }
+  },
+  "scope": "local fixture and model checks only",
+  "externalCalls": 0,
+  "accepted": false
+}

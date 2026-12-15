@@ -1,0 +1,156 @@
+{
+  "digest": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "source": "synthetic-only",
+  "blank": {
+    "issues": [
+      "authorization",
+      "missing"
+    ],
+    "filled": 0,
+    "notObserved": 72,
+    "totals": {
+      "windows-claude-cli": {
+        "observed": 0,
+        "costMicros": 0,
+        "elapsedMs": 0
+      },
+      "windows-codex-cli": {
+        "observed": 0,
+        "costMicros": 0,
+        "elapsedMs": 0
+      },
+      "windows-vscode-copilot": {
+        "observed": 0,
+        "costMicros": 0,
+        "elapsedMs": 0
+      },
+      "macos-claude-cli": {
+        "observed": 0,
+        "costMicros": 0,
+        "elapsedMs": 0
+      },
+      "macos-codex-cli": {
+        "observed": 0,
+        "costMicros": 0,
+        "elapsedMs": 0
+      },
+      "macos-vscode-copilot": {
+        "observed": 0,
+        "costMicros": 0,
+        "elapsedMs": 0
+      }
+    },
+    "mainCompared": 0,
+    "approvalVerified": false,
+    "executionAllowed": false,
+    "mainCredit": 0
+  },
+  "control": {
+    "issues": [],
+    "filled": 72,
+    "notObserved": 0,
+    "totals": {
+      "windows-claude-cli": {
+        "observed": 12,
+        "costMicros": 120,
+        "elapsedMs": 240
+      },
+      "windows-codex-cli": {
+        "observed": 12,
+        "costMicros": 120,
+        "elapsedMs": 240
+      },
+      "windows-vscode-copilot": {
+        "observed": 12,
+        "costMicros": 120,
+        "elapsedMs": 240
+      },
+      "macos-claude-cli": {
+        "observed": 12,
+        "costMicros": 120,
+        "elapsedMs": 240
+      },
+      "macos-codex-cli": {
+        "observed": 12,
+        "costMicros": 120,
+        "elapsedMs": 240
+      },
+      "macos-vscode-copilot": {
+        "observed": 12,
+        "costMicros": 120,
+        "elapsedMs": 240
+      }
+    },
+    "mainCompared": 0,
+    "approvalVerified": false,
+    "executionAllowed": false,
+    "mainCredit": 0
+  },
+  "failures": {
+    "version": [
+      "version"
+    ],
+    "authorization": [
+      "authorization"
+    ],
+    "unexpected": [
+      "count",
+      "incomplete-grid",
+      "unexpected"
+    ],
+    "duplicate": [
+      "duplicate",
+      "incomplete-grid",
+      "proof"
+    ],
+    "assignment": [
+      "assignment"
+    ],
+    "missing": [
+      "count",
+      "missing"
+    ],
+    "loading": [
+      "loading"
+    ],
+    "proof": [
+      "proof"
+    ],
+    "environment": [
+      "environment"
+    ],
+    "approval": [
+      "approval"
+    ],
+    "window": [
+      "window"
+    ],
+    "scope": [
+      "scope"
+    ],
+    "units": [
+      "units"
+    ],
+    "cost-stop": [
+      "cost-stop"
+    ],
+    "time-stop": [
+      "time-stop"
+    ],
+    "count": [
+      "count"
+    ],
+    "incomplete-grid": [
+      "count",
+      "incomplete-grid"
+    ],
+    "no-plan": [
+      "no-plan"
+    ],
+    "main-overlap": [
+      "main-overlap"
+    ]
+  },
+  "observedPilotRuns": 0,
+  "observedMainRuns": 0
+}

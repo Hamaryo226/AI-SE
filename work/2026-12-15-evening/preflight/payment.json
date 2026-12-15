@@ -1,0 +1,43 @@
+{
+  "release": "0.16.42",
+  "zipSHA256": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "first": {
+    "due": 505,
+    "version": 2
+  },
+  "repeated": {
+    "due": 505,
+    "version": 2
+  },
+  "conflict": "CONFLICT",
+  "changedRole": "FORBIDDEN",
+  "before": {
+    "due": 505,
+    "state": "ISSUED",
+    "entries": [
+      {
+        "requestId": "P1",
+        "yen": 400
+      }
+    ]
+  },
+  "second": {
+    "due": 105,
+    "version": 3
+  },
+  "after": {
+    "due": 105,
+    "state": "ISSUED",
+    "entries": [
+      {
+        "requestId": "P1",
+        "yen": 400
+      },
+      {
+        "requestId": "P2",
+        "yen": 400
+      }
+    ]
+  },
+  "accountingApproval": null
+}

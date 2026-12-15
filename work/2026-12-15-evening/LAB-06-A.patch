@@ -1,0 +1,69 @@
+--- a/test/lab.test.mjs
++++ b/test/lab.test.mjs
+@@ -103,8 +103,66 @@
+ });
+ 
+ test('LAB-06-A すべての中断境界で再開・再実行・切り戻し。空データも許容', () => {
++  // Independently enumerated from the four legacy records, with tenant-scoped mappings.
++  const expectedRows = [
++    {
++      "tenant": "A",
++      "branch": "01",
++      "memberId": "000000001234",
++      "feeYen": 1005,
++      "contract": "K0001"
++    },
++    {
++      "tenant": "A",
++      "branch": "02",
++      "memberId": "000000000001",
++      "feeYen": 8499,
++      "contract": "K0002"
++    },
++    {
++      "tenant": "B",
++      "branch": "01",
++      "memberId": "000000001234",
++      "feeYen": 5000,
++      "contract": "K0003"
++    },
++    {
++      "tenant": "B",
++      "branch": "02",
++      "memberId": "000099999999",
++      "feeYen": 1100,
++      "contract": "K0004"
++    }
++  ];
++  const expectedRegister = [
++    {
++      "tenant": "A",
++      "legacyId": "00001234",
++      "memberId": "000000001234"
++    },
++    {
++      "tenant": "A",
++      "legacyId": "00000001",
++      "memberId": "000000000001"
++    },
++    {
++      "tenant": "B",
++      "legacyId": "00001234",
++      "memberId": "000000001234"
++    },
++    {
++      "tenant": "B",
++      "legacyId": "99999999",
++      "memberId": "000099999999"
++    }
++  ];
++  assert.deepEqual(data.rows, expectedRows);
++  assert.deepEqual(data.register, expectedRegister);
+   for (let n = 1; n <= source.length; n++) {
+     const checkpoint = JSON.parse(JSON.stringify(migrate(source, null, n)));
++    assert.deepEqual(checkpoint.rows, expectedRows.slice(0, n));
++    assert.deepEqual(checkpoint.register, expectedRegister.slice(0, n));
++    assert.equal(checkpoint.complete, n === 4);
+     const complete = migrate(source, checkpoint);
+     assert.deepEqual(complete, data);
+     assert.deepEqual(migrate(source, complete), data);

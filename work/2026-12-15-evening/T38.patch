@@ -1,0 +1,91 @@
+--- a/lab/model.mjs
++++ b/lab/model.mjs
+@@ -119,6 +119,7 @@
+     requireRule(previous.snapshot === snapshot, 'SOURCE_CHANGED');
+     const prefix = source.slice(0, staged.length);
+     requireRule(Array.isArray(previous.rows) && staged.length <= source.length &&
++      previous.complete === (staged.length === source.length) &&
+       isDeepStrictEqual(staged, prefix.map(transform)) && isDeepStrictEqual(previous.register, prefix.map(mapping)),
+       'BAD_CHECKPOINT');
+   }
+--- a/tools/migration-worker.mjs
++++ b/tools/migration-worker.mjs
+@@ -1,6 +1,6 @@
+ // One private IPC request per process. All files are relative to the disposable trial.
+ import {existsSync, linkSync, readFileSync, renameSync, writeFileSync} from 'node:fs'
+-import {randomUUID} from 'node:crypto'
++import {randomUUID, createHash} from 'node:crypto'
+ import {once} from 'node:events'
+ import {advance} from '../src/migration-recovery.mjs'
+ import {ReceiptTrial} from '../lab/proposals/compare.mjs'
+@@ -9,9 +9,15 @@
+ const stage = 'stage-'+randomUUID()
+ const write = bytes => writeFileSync(stage, bytes, {flag:'wx', flush:true, mode:0o600})
+ 
+-function checkpoint({snapshot, initialize, limit, fault}) {
++const checksum = bytes => createHash('sha256').update(bytes).digest('hex')
++
++// The single writer must retain the last acknowledged digest separately.
++// If the reply was lost, reconcile before resuming with a new digest.
++function checkpoint({snapshot, initialize, limit, fault, expectedCheckpoint}) {
+   if (initialize && existsSync('checkpoint')) throw Error('ALREADY_STARTED')
+-  const previous = initialize ? null : read('checkpoint')
++  const saved = initialize ? null : readFileSync('checkpoint')
++  if (!initialize && checksum(saved) !== expectedCheckpoint) throw Error('CHECKPOINT_CHANGED')
++  const previous = initialize ? null : JSON.parse(saved.toString('utf8'))
+   if (!initialize && !previous) throw Error('BAD_CHECKPOINT')
+   const target = advance(read('source'), snapshot, previous, limit)
+   const bytes = JSON.stringify(target)
+@@ -23,7 +29,7 @@
+   // Single migration writer. Never publish a partial file.
+   renameSync(stage,'checkpoint')
+   if (fault === 'lost') process.exit(72)
+-  return {from:previous?.rows.length ?? 0, to:target.rows.length, complete:target.complete}
++  return {from:previous?.rows.length ?? 0, to:target.rows.length, complete:target.complete, checkpointHash:checksum(bytes)}
+ }
+ 
+ async function receive({sender, tenant, batch, wait, fault}) {
+--- a/test/migration-audit.test.mjs
++++ b/test/migration-audit.test.mjs
+@@ -1,5 +1,6 @@
+ import test from 'node:test'
+ import assert from 'node:assert/strict'
++import {createHash} from 'node:crypto'
+ import {fork} from 'node:child_process'
+ import {once} from 'node:events'
+ import {existsSync, mkdtempDisposableSync, readFileSync, writeFileSync} from 'node:fs'
+@@ -53,17 +54,31 @@
+   writeFileSync(file('source'),JSON.stringify(source))
+   await run(job,/ENOENT/)
+   assert.equal(existsSync(checkpoint),false)
+-  assert.deepEqual(await run({...job,initialize:true}),{from:0,to:2,complete:false})
++  const first = await run({...job,initialize:true})
++  const sha = () => createHash('sha256').update(readFileSync(checkpoint)).digest('hex')
++  assert.deepEqual(first,{from:0,to:2,complete:false,checkpointHash:sha()})
++  await run(job,/CHECKPOINT_CHANGED/)
++  job.expectedCheckpoint = first.checkpointHash
+   const before = readFileSync(checkpoint,'utf8')
+   await run({...job,initialize:true,limit:4},/ALREADY_STARTED/)
+   assert.equal(readFileSync(checkpoint,'utf8'),before)
++  const shorter = JSON.parse(before)
++  shorter.rows.pop()
++  shorter.register.pop()
++  writeFileSync(checkpoint,JSON.stringify(shorter))
++  await run(job,/CHECKPOINT_CHANGED/)
++  assert.equal(readFileSync(checkpoint,'utf8'),JSON.stringify(shorter))
+   const damaged = JSON.parse(before)
+   damaged.register.pop()
+   writeFileSync(checkpoint,JSON.stringify(damaged))
+-  await run(job,/BAD_CHECKPOINT/)
++  await run({...job,expectedCheckpoint:sha()},/BAD_CHECKPOINT/)
+   assert.equal(readFileSync(checkpoint,'utf8'),JSON.stringify(damaged))
+   writeFileSync(checkpoint,before)
+-  assert.deepEqual(await run(job),{from:2,to:4,complete:true})
++  const last = await run(job)
++  assert.deepEqual(last,{from:2,to:4,complete:true,checkpointHash:sha()})
++  await run(job,/CHECKPOINT_CHANGED/)
++  assert.throws(()=>migrate(source,{...JSON.parse(before),complete:true}),/BAD_CHECKPOINT/)
++  assert.throws(()=>migrate(source,{...migrate(source),complete:false}),/BAD_CHECKPOINT/)
+   assert.deepEqual(JSON.parse(readFileSync(checkpoint,'utf8')),migrate(source))
+ })
+ 

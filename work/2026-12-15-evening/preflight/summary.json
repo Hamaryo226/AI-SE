@@ -1,0 +1,22 @@
+{
+  "version": "0.16.42",
+  "zip": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "ledger": {
+    "rows": 13,
+    "status": {
+      "実施可能": 0,
+      "承認待ち": 4,
+      "環境待ち": 9
+    },
+    "authorized": 0
+  },
+  "comparisonSlots": 200,
+  "fieldMissing": 66,
+  "handoffsMissing": 12,
+  "pilotMissing": 72,
+  "mainMissing": 54000,
+  "officeMissing": 24,
+  "recoveryScenarios": 8,
+  "actualProductRuns": 0,
+  "humanAcceptance": "pending"
+}

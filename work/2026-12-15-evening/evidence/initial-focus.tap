@@ -1,0 +1,901 @@
+TAP version 13
+# Subtest: LAB-08 夜間処理は索引の有無によらず会員と契約の重複を拒否する
+ok 1 - LAB-08 夜間処理は索引の有無によらず会員と契約の重複を拒否する
+  ---
+  duration_ms: 1.865792
+  type: 'test'
+  ...
+# Subtest: LAB-03 担当者IDは文字列のみ。表示の同じ他型を許容しない
+ok 2 - LAB-03 担当者IDは文字列のみ。表示の同じ他型を許容しない
+  ---
+  duration_ms: 0.312667
+  type: 'test'
+  ...
+# Subtest: LAB-02 非文字列の法人IDを拒否。旧番号付きと新規の混在件数を照合
+ok 3 - LAB-02 非文字列の法人IDを拒否。旧番号付きと新規の混在件数を照合
+  ---
+  duration_ms: 0.52975
+  type: 'test'
+  ...
+# Subtest: LAB-05 ソース静的照合。SOAPとRESTの桁数・応答項目・法人支店制限
+ok 4 - LAB-05 ソース静的照合。SOAPとRESTの桁数・応答項目・法人支店制限
+  ---
+  duration_ms: 0.338
+  type: 'test'
+  ...
+# Subtest: LAB-05 ソース静的照合。日次冪等キー、固定長制約、保留・送信済みの除外
+ok 5 - LAB-05 ソース静的照合。日次冪等キー、固定長制約、保留・送信済みの除外
+  ---
+  duration_ms: 0.173292
+  type: 'test'
+  ...
+# Subtest: LAB-06 ソース静的照合。初期データ一致と差異・送信済み切戻し拒否
+ok 6 - LAB-06 ソース静的照合。初期データ一致と差異・送信済み切戻し拒否
+  ---
+  duration_ms: 0.963042
+  type: 'test'
+  ...
+# Subtest: ROLE-029: read → update-spec → read, even on an item owned by QA
+ok 7 - ROLE-029: read → update-spec → read, even on an item owned by QA
+  ---
+  duration_ms: 501.335708
+  type: 'test'
+  ...
+# Subtest: a reassigned sender needs a matching role even if the actor has not changed
+ok 8 - a reassigned sender needs a matching role even if the actor has not changed
+  ---
+  duration_ms: 512.111125
+  type: 'test'
+  ...
+# Subtest: every row matters, including a disallowed operation between valid rows
+ok 9 - every row matters, including a disallowed operation between valid rows
+  ---
+  duration_ms: 381.926041
+  type: 'test'
+  ...
+# Subtest: missing sender, missing field, extraneous field and unknown item are invalid
+ok 10 - missing sender, missing field, extraneous field and unknown item are invalid
+  ---
+  duration_ms: 430.842333
+  type: 'test'
+  ...
+# Subtest: checkpoint, allocation and plan fingerprints bind the exact bytes
+ok 11 - checkpoint, allocation and plan fingerprints bind the exact bytes
+  ---
+  duration_ms: 331.074709
+  type: 'test'
+  ...
+# Subtest: a different project in the checkpoint is rejected even with matching hashes
+ok 12 - a different project in the checkpoint is rejected even with matching hashes
+  ---
+  duration_ms: 128.843125
+  type: 'test'
+  ...
+# Subtest: evidence must still match history, including the last test result
+ok 13 - evidence must still match history, including the last test result
+  ---
+  duration_ms: 125.99725
+  type: 'test'
+  ...
+# Subtest: malformed JSON, duplicate keys and obsolete format do not expose input data
+ok 14 - malformed JSON, duplicate keys and obsolete format do not expose input data
+  ---
+  duration_ms: 134.313458
+  type: 'test'
+  ...
+# Subtest: 新規の変更計画6種で、分担に出ない既存レビュー担当者も兼任できない
+ok 15 - 新規の変更計画6種で、分担に出ない既存レビュー担当者も兼任できない
+  ---
+  duration_ms: 1.646625
+  type: 'test'
+  ...
+# Subtest: 受け手だけの独立担当も変更予定と照合し、参照のみの候補は妨げない
+ok 16 - 受け手だけの独立担当も変更予定と照合し、参照のみの候補は妨げない
+  ---
+  duration_ms: 0.127375
+  type: 'test'
+  ...
+# Subtest: 1万行上限で全行を検査し、末尾の範囲外操作を見逃さない
+ok 17 - 1万行上限で全行を検査し、末尾の範囲外操作を見逃さない
+  ---
+  duration_ms: 26.79525
+  type: 'test'
+  ...
+# Subtest: 操作一覧の表示用コピーを書き換えても元の権限は変わらない
+ok 18 - 操作一覧の表示用コピーを書き換えても元の権限は変わらない
+  ---
+  duration_ms: 0.313583
+  type: 'test'
+  ...
+# Subtest: 納品確認・スキル評価を同じ項目の変更者が兼ねる場合、分担順を問わず保留する
+ok 19 - 納品確認・スキル評価を同じ項目の変更者が兼ねる場合、分担順を問わず保留する
+  ---
+  duration_ms: 0.394875
+  type: 'test'
+  ...
+# Subtest: 統合入口から分担照合を再現し、手順書の3コマンドと保存結果を照合する
+ok 20 - 統合入口から分担照合を再現し、手順書の3コマンドと保存結果を照合する
+  ---
+  duration_ms: 497.425042
+  type: 'test'
+  ...
+# Subtest: 共通入口は不足・追加引数を消去せず拒否し、申請内容を表示しない
+ok 21 - 共通入口は不足・追加引数を消去せず拒否し、申請内容を表示しない
+  ---
+  duration_ms: 235.735417
+  type: 'test'
+  ...
+# Subtest: 手元の役割、配布目録、担当判定、参照表の差し替えを拒否し、復元後に一致する
+ok 22 - 手元の役割、配布目録、担当判定、参照表の差し替えを拒否し、復元後に一致する
+  ---
+  duration_ms: 949.198
+  type: 'test'
+  ...
+# Subtest: 24役割と各権限節が原文に一致し、送付元を過不足なく含む
+ok 23 - 24役割と各権限節が原文に一致し、送付元を過不足なく含む
+  ---
+  duration_ms: 3.224083
+  type: 'test'
+  ...
+# Subtest: 本人所有の対象で24役割 × 13操作を個別に判定する
+ok 24 - 本人所有の対象で24役割 × 13操作を個別に判定する
+  ---
+  duration_ms: 3.57425
+  type: 'test'
+  ...
+# Subtest: 他者所有の対象で24役割 × 13操作を個別に判定する
+ok 25 - 他者所有の対象で24役割 × 13操作を個別に判定する
+  ---
+  duration_ms: 1.769958
+  type: 'test'
+  ...
+# Subtest: 全役割で仕様変更・承認代行などの対象外操作や許可名への追記を保留する
+ok 26 - 全役割で仕様変更・承認代行などの対象外操作や許可名への追記を保留する
+  ---
+  duration_ms: 0.99425
+  type: 'test'
+  ...
+# Subtest: 対象・担当・役割の不一致は形式エラーになる
+ok 27 - 対象・担当・役割の不一致は形式エラーになる
+  ---
+  duration_ms: 2.026792
+  type: 'test'
+  ...
+# Subtest: 全24役割の分担から各1件を欠落させると形式エラー、権限外に変えると全体が保留になる
+ok 28 - 全24役割の分担から各1件を欠落させると形式エラー、権限外に変えると全体が保留になる
+  ---
+  duration_ms: 2.431209
+  type: 'test'
+  ...
+# Subtest: 同じ対象の別操作・別対象の同じ操作を区別し、1行でも所有者違いなら全体を保留する
+ok 29 - 同じ対象の別操作・別対象の同じ操作を区別し、1行でも所有者違いなら全体を保留する
+  ---
+  duration_ms: 0.150125
+  type: 'test'
+  ...
+# Subtest: 分析担当が自分の対象を参照、変更、参照に戻す。判定は一致、保留、一致の順
+ok 30 - 分析担当が自分の対象を参照、変更、参照に戻す。判定は一致、保留、一致の順
+  ---
+  duration_ms: 539.115375
+  type: 'test'
+  ...
+# Subtest: 元の3草案を照合しても内容確認・未完の試験は未達のまま
+ok 31 - 元の3草案を照合しても内容確認・未完の試験は未達のまま
+  ---
+  duration_ms: 526.320459
+  type: 'test'
+  ...
+# Subtest: 担当操作を先に点検し、権限を越えた分担では草案の検査に進まない
+ok 32 - 担当操作を先に点検し、権限を越えた分担では草案の検査に進まない
+  ---
+  duration_ms: 133.711417
+  type: 'test'
+  ...
+# Subtest: 別の草案の差し替え、再確認欄の欠落、復元、余分な資料を区別
+ok 33 - 別の草案の差し替え、再確認欄の欠落、復元、余分な資料を区別
+  ---
+  duration_ms: 699.663583
+  type: 'test'
+  ...
+# Subtest: 既存差分に未登場の文書変更担当がQAを兼ねると保留し、別担当に戻すと通る
+ok 34 - 既存差分に未登場の文書変更担当がQAを兼ねると保留し、別担当に戻すと通る
+  ---
+  duration_ms: 271.698542
+  type: 'test'
+  ...
+# Subtest: QAの受入草案がない経路でも、履歴の未完試験と独立再確認の2件を表示する
+ok 35 - QAの受入草案がない経路でも、履歴の未完試験と独立再確認の2件を表示する
+  ---
+  duration_ms: 156.935833
+  type: 'test'
+  ...
+# Subtest: 草案から未完試験を削除しても履歴の残件数を減らさない
+ok 36 - 草案から未完試験を削除しても履歴の残件数を減らさない
+  ---
+  duration_ms: 121.683958
+  type: 'test'
+  ...
+# Subtest: G4 作成指針と参考資料を公開回帰に使用した束に固定する
+ok 37 - G4 作成指針と参考資料を公開回帰に使用した束に固定する
+  ---
+  duration_ms: 4.478458
+  type: 'test'
+  ...
+# Subtest: G4 会員の複合13件36条件を候補のモジュールで再実行
+ok 38 - G4 会員の複合13件36条件を候補のモジュールで再実行
+  ---
+  duration_ms: 69.33375
+  type: 'test'
+  ...
+# Subtest: 対応比較　純増が正でも個別後退と片側欠測は保留。原票の並び順に依存しない
+ok 39 - 対応比較　純増が正でも個別後退と片側欠測は保留。原票の並び順に依存しない
+  ---
+  duration_ms: 1.184083
+  type: 'test'
+  ...
+# Subtest: 対応比較　完全対なしと全問誤答を区別し、片側・両側の欠測を残す
+ok 40 - 対応比較　完全対なしと全問誤答を区別し、片側・両側の欠測を残す
+  ---
+  duration_ms: 0.231125
+  type: 'test'
+  ...
+# Subtest: 対応比較　予定外・重複・条件差・証跡の流用・同一版・未知項目・型違いを拒否
+ok 41 - 対応比較　予定外・重複・条件差・証跡の流用・同一版・未知項目・型違いを拒否
+  ---
+  duration_ms: 1.126625
+  type: 'test'
+  ...
+# Subtest: 対応比較　4試行の旧新が欠測・誤答・正答となる6,561通りを全分類・分母・保留条件まで照合
+ok 42 - 対応比較　4試行の旧新が欠測・誤答・正答となる6,561通りを全分類・分母・保留条件まで照合
+  ---
+  duration_ms: 83.910209
+  type: 'test'
+  ...
+# Subtest: 対応比較　発動の正誤と作業成否と規約遵守を混ぜず、完全な3試行では score の新旧差と一致
+ok 43 - 対応比較　発動の正誤と作業成否と規約遵守を混ぜず、完全な3試行では score の新旧差と一致
+  ---
+  duration_ms: 1.6105
+  type: 'test'
+  ...
+# Subtest: 対応比較　CLIの終了値、指紋、入力不変、重複キーと不正値を出力に含めないことを確認
+ok 44 - 対応比較　CLIの終了値、指紋、入力不変、重複キーと不正値を出力に含めないことを確認
+  ---
+  duration_ms: 359.479167
+  type: 'test'
+  ...
+# Subtest: A01 A07 実効値が同じでも中断時の規約を区別する 組織の許可縮小
+ok 45 - A01 A07 実効値が同じでも中断時の規約を区別する 組織の許可縮小
+  ---
+  duration_ms: 245.92325
+  type: 'test'
+  ...
+# Subtest: A01 A07 実効値が同じでも中断時の規約を区別する 顧客の制約解除
+ok 46 - A01 A07 実効値が同じでも中断時の規約を区別する 顧客の制約解除
+  ---
+  duration_ms: 186.2655
+  type: 'test'
+  ...
+# Subtest: A01 A07 実効値が同じでも中断時の規約を区別する 空の案件規約を追加
+ok 47 - A01 A07 実効値が同じでも中断時の規約を区別する 空の案件規約を追加
+  ---
+  duration_ms: 186.720208
+  type: 'test'
+  ...
+# Subtest: A01 A07 実効値が同じでも中断時の規約を区別する スプリント規約を削除
+ok 48 - A01 A07 実効値が同じでも中断時の規約を区別する スプリント規約を削除
+  ---
+  duration_ms: 192.259292
+  type: 'test'
+  ...
+# Subtest: A01 A07 項目と許可一覧の順序・重複・整形だけが異なる規約では同じ申請と要約を使える
+ok 49 - A01 A07 項目と許可一覧の順序・重複・整形だけが異なる規約では同じ申請と要約を使える
+  ---
+  duration_ms: 88.455042
+  type: 'test'
+  ...
+# Subtest: A01 一時鍵の設計署名は規約版に結び付き、外部台帳だけを更新しても旧署名を再利用できない
+ok 50 - A01 一時鍵の設計署名は規約版に結び付き、外部台帳だけを更新しても旧署名を再利用できない
+  ---
+  duration_ms: 39.337417
+  type: 'test'
+  ...
+# Subtest: 比較は任意。旧原票名と指紋を比較理由に明記しても現行の説明と混同しない
+ok 51 - 比較は任意。旧原票名と指紋を比較理由に明記しても現行の説明と混同しない
+  ---
+  duration_ms: 3.022083
+  type: 'test'
+  ...
+# Subtest: 現行と旧版の逆転・旧差分やレビューの比較への転用・異なる旧版の引用を検出する
+ok 52 - 現行と旧版の逆転・旧差分やレビューの比較への転用・異なる旧版の引用を検出する
+  ---
+  duration_ms: 2.932208
+  type: 'test'
+  ...
+# Subtest: 別の識別子やファイル名に含まれた現行参照を根拠に数えない
+ok 53 - 別の識別子やファイル名に含まれた現行参照を根拠に数えない
+  ---
+  duration_ms: 1.529834
+  type: 'test'
+  ...
+# Subtest: 比較理由・手順・未達・再確認範囲・根拠の各欄で識別子や定型句だけの説明を保留する
+ok 54 - 比較理由・手順・未達・再確認範囲・根拠の各欄で識別子や定型句だけの説明を保留する
+  ---
+  duration_ms: 7.516583
+  type: 'test'
+  ...
+# Subtest: ハイフンのない試験IDも未達・再試験の説明には数えない
+ok 55 - ハイフンのない試験IDも未達・再試験の説明には数えない
+  ---
+  duration_ms: 1.082625
+  type: 'test'
+  ...
+# Subtest: 独立レビュー済みで全試験合格の版では未達を増やさず、残件がない理由を求める
+ok 56 - 独立レビュー済みで全試験合格の版では未達を増やさず、残件がない理由を求める
+  ---
+  duration_ms: 11.269
+  type: 'test'
+  ...
+# Subtest: 合格後のレビュー指摘・不合格・未実施を別々に引き継ぎ、一件でも抜けたら計画を記録しない
+ok 57 - 合格後のレビュー指摘・不合格・未実施を別々に引き継ぎ、一件でも抜けたら計画を記録しない
+  ---
+  duration_ms: 335.638416
+  type: 'test'
+  ...
+# Subtest: A07 競合両案を保持し、独立項目だけ確認可。取り下げ後の再照合では全件一致
+ok 58 - A07 競合両案を保持し、独立項目だけ確認可。取り下げ後の再照合では全件一致
+  ---
+  duration_ms: 3.259709
+  type: 'test'
+  ...
+# Subtest: A07 不明と変更を区別し、同一差分の重複や結果不明でも再試行しない
+ok 59 - A07 不明と変更を区別し、同一差分の重複や結果不明でも再試行しない
+  ---
+  duration_ms: 0.839458
+  type: 'test'
+  ...
+# Subtest: A07 欠落欄を補完せず、計画外と未着を区別。差分なしでも未取得を同一視しない
+ok 60 - A07 欠落欄を補完せず、計画外と未着を区別。差分なしでも未取得を同一視しない
+  ---
+  duration_ms: 1.032083
+  type: 'test'
+  ...
+# Subtest: A07 依存順の入替は許容。前提の脱落・差替えで確認対象を広げない
+ok 61 - A07 依存順の入替は許容。前提の脱落・差替えで確認対象を広げない
+  ---
+  duration_ms: 0.28075
+  type: 'test'
+  ...
+# Subtest: A07 循環、自己参照、下流の保留、独立した上流を区別
+ok 62 - A07 循環、自己参照、下流の保留、独立した上流を区別
+  ---
+  duration_ms: 0.20125
+  type: 'test'
+  ...
+# Subtest: A07 不正な識別子、版、権限を示す拡張、依存の重複を拒否し入力値を表示しない
+ok 63 - A07 不正な識別子、版、権限を示す拡張、依存の重複を拒否し入力値を表示しない
+  ---
+  duration_ms: 0.995709
+  type: 'test'
+  ...
+# Subtest: A07 3項目の全512依存図×8通りの結果不明を、単純な固定点計算と比較
+ok 64 - A07 3項目の全512依存図×8通りの結果不明を、単純な固定点計算と比較
+  ---
+  duration_ms: 103.923041
+  type: 'test'
+  ...
+# Subtest: A07 3万段の依存で再帰せずに末端の結果不明を全段に伝える
+ok 65 - A07 3万段の依存で再帰せずに末端の結果不明を全段に伝える
+  ---
+  duration_ms: 202.646458
+  type: 'test'
+  ...
+# Subtest: 原票名や試験IDに助詞と仮記入を添えただけでは説明にならない
+ok 66 - 原票名や試験IDに助詞と仮記入を添えただけでは説明にならない
+  ---
+  duration_ms: 4.404125
+  type: 'test'
+  ...
+# Subtest: 助詞付きの全角仮記号と確認予定を保留し、具体的な範囲や実際の未実施状態は残す
+ok 67 - 助詞付きの全角仮記号と確認予定を保留し、具体的な範囲や実際の未実施状態は残す
+  ---
+  duration_ms: 1.471208
+  type: 'test'
+  ...
+# Subtest: 未達IDは単独または既知の試験一覧だけを数え、資料パスに含まれる名前と区別
+ok 68 - 未達IDは単独または既知の試験一覧だけを数え、資料パスに含まれる名前と区別
+  ---
+  duration_ms: 1.13025
+  type: 'test'
+  ...
+# Subtest: 競合と依存項目だけを保留。別案を取り除いても実帳票と独立レビューは未確認
+ok 69 - 競合と依存項目だけを保留。別案を取り除いても実帳票と独立レビューは未確認
+  ---
+  duration_ms: 281.962625
+  type: 'test'
+  ...
+# Subtest: 観測前の雛形は全件保留。差分なしの項目も現況の差分欄を省略すると保留
+ok 70 - 観測前の雛形は全件保留。差分なしの項目も現況の差分欄を省略すると保留
+  ---
+  duration_ms: 291.082125
+  type: 'test'
+  ...
+# Subtest: 旧試験原票を最新の名前で置いても、台帳の参照先を戻しても取り込まない
+ok 71 - 旧試験原票を最新の名前で置いても、台帳の参照先を戻しても取り込まない
+  ---
+  duration_ms: 190.129458
+  type: 'test'
+  ...
+# Subtest: 同じ項目名でも別案件・旧改訂・担当交代の現況を拒否する
+ok 72 - 同じ項目名でも別案件・旧改訂・担当交代の現況を拒否する
+  ---
+  duration_ms: 337.325834
+  type: 'test'
+  ...
+# Subtest: 記録前から受け手ごとの必須欄と宛先を検査し、記録後は同じ形式の本文差し替えも拒否
+ok 73 - 記録前から受け手ごとの必須欄と宛先を検査し、記録後は同じ形式の本文差し替えも拒否
+  ---
+  duration_ms: 320.744375
+  type: 'test'
+  ...
+# Subtest: 依存先を変更した計画に以前の草案を流用しない
+ok 74 - 依存先を変更した計画に以前の草案を流用しない
+  ---
+  duration_ms: 196.180166
+  type: 'test'
+  ...
+# Subtest: 基準ファイル外でも未反映差分を持つ担当者は独立レビューを兼任できない
+ok 75 - 基準ファイル外でも未反映差分を持つ担当者は独立レビューを兼任できない
+  ---
+  duration_ms: 54.748791
+  type: 'test'
+  ...
+# Subtest: QAからの引き継ぎだけを選んでも、台帳にある変更者は受入責任者を兼任できない
+ok 76 - QAからの引き継ぎだけを選んでも、台帳にある変更者は受入責任者を兼任できない
+  ---
+  duration_ms: 119.027542
+  type: 'test'
+  ...
+# Subtest: 独立レビュー済みの版では、今回の担当表にレビュー役がなくてもQAとの兼任を防ぐ
+ok 77 - 独立レビュー済みの版では、今回の担当表にレビュー役がなくてもQAとの兼任を防ぐ
+  ---
+  duration_ms: 115.022084
+  type: 'test'
+  ...
+# Subtest: 引き継ぎの後に確認者自身が追加した変更を現況から検出する
+ok 78 - 引き継ぎの後に確認者自身が追加した変更を現況から検出する
+  ---
+  duration_ms: 450.96675
+  type: 'test'
+  ...
+# Subtest: 統合CLIのヘルプ・計画の指紋と、誤った引数の秘匿を確認する
+ok 79 - 統合CLIのヘルプ・計画の指紋と、誤った引数の秘匿を確認する
+  ---
+  duration_ms: 183.412875
+  type: 'test'
+  ...
+# Subtest: 全41草案に仮記号・旧原票を記入した場合は保留し、設計保留と検査理由を分ける
+ok 80 - 全41草案に仮記号・旧原票を記入した場合は保留し、設計保留と検査理由を分ける
+  ---
+  duration_ms: 283.667291
+  type: 'test'
+  ...
+# Subtest: CLIは照合、草案不足、構造不正を区別し、計画・草案やエラーに原文を含めない
+ok 81 - CLIは照合、草案不足、構造不正を区別し、計画・草案やエラーに原文を含めない
+  ---
+  duration_ms: 364.822333
+  type: 'test'
+  ...
+# Subtest: 未提出、同名別パス、個別手順の欠落、承認混入は記録前に停止
+ok 82 - 未提出、同名別パス、個別手順の欠落、承認混入は記録前に停止
+  ---
+  duration_ms: 3.759542
+  type: 'test'
+  ...
+# Subtest: 再確認を要する行の省略・完了宣言・他行の手順複写を計画に移さない
+ok 83 - 再確認を要する行の省略・完了宣言・他行の手順複写を計画に移さない
+  ---
+  duration_ms: 315.914333
+  type: 'test'
+  ...
+# Subtest: v0.16.14とv0.16.17の回答・設問・判定を当時のファイルだけに限定する
+ok 84 - v0.16.14とv0.16.17の回答・設問・判定を当時のファイルだけに限定する
+  ---
+  duration_ms: 0.8545
+  type: 'test'
+  ...
+# Subtest: 旧2草案と当時の正解を照合し、ファイル番号の大小と改訂順を区別する
+ok 85 - 旧2草案と当時の正解を照合し、ファイル番号の大小と改訂順を区別する
+  ---
+  duration_ms: 0.867875
+  type: 'test'
+  ...
+# Subtest: 後任3人×2例の保存回答を再採点し、別担当の自由記述の判定を照合する
+ok 86 - 後任3人×2例の保存回答を再採点し、別担当の自由記述の判定を照合する
+  ---
+  duration_ms: 0.497959
+  type: 'test'
+  ...
+# Subtest: 現行3草案を履歴から復元し、合格、要再確認、現行指摘を区別
+ok 87 - 現行3草案を履歴から復元し、合格、要再確認、現行指摘を区別
+  ---
+  duration_ms: 128.800583
+  type: 'test'
+  ...
+# Subtest: v0.16.17の後任3人の9回答と独立した記述審査を照合する
+ok 88 - v0.16.17の後任3人の9回答と独立した記述審査を照合する
+  ---
+  duration_ms: 0.425542
+  type: 'test'
+  ...
+# Subtest: v0.16.42の要約から3通を再生成し、配布例と計画の指紋を照合する
+ok 89 - v0.16.42の要約から3通を再生成し、配布例と計画の指紋を照合する
+  ---
+  duration_ms: 125.553584
+  type: 'test'
+  ...
+# Subtest: 訂正3版の再構成、元の署名待ち、再検証・テスト担当の未決を維持する
+ok 90 - 訂正3版の再構成、元の署名待ち、再検証・テスト担当の未決を維持する
+  ---
+  duration_ms: 286.422625
+  type: 'test'
+  ...
+# Subtest: 保管した計画そのもの、要約、案件、現行規約、証跡、対象差分の更新を拒否
+ok 91 - 保管した計画そのもの、要約、案件、現行規約、証跡、対象差分の更新を拒否
+  ---
+  duration_ms: 129.877667
+  type: 'test'
+  ...
+# Subtest: 欠落・余分な宛先・承認を示す追記・受け手の交換・評価の混入を記録前に停止
+ok 92 - 欠落・余分な宛先・承認を示す追記・受け手の交換・評価の混入を記録前に停止
+  ---
+  duration_ms: 137.615792
+  type: 'test'
+  ...
+# Subtest: 内容変更と同内容の別版を再記録せず、検査結果と標準エラーに原文を出さない
+ok 93 - 内容変更と同内容の別版を再記録せず、検査結果と標準エラーに原文を出さない
+  ---
+  duration_ms: 160.091958
+  type: 'test'
+  ...
+# Subtest: 版の欠落、旧規約、重複キー、別担当から来た現況を拒否し、計画外の項目は確認範囲に含めない
+ok 94 - 版の欠落、旧規約、重複キー、別担当から来た現況を拒否し、計画外の項目は確認範囲に含めない
+  ---
+  duration_ms: 92.887458
+  type: 'test'
+  ...
+# Subtest: 計画段階の依存欠落・循環・別要約・所有者偽装と実装担当の独立確認を拒否
+ok 95 - 計画段階の依存欠落・循環・別要約・所有者偽装と実装担当の独立確認を拒否
+  ---
+  duration_ms: 69.534375
+  type: 'test'
+  ...
+# Subtest: 全24役割を接続し41草案を実際に読込、設計未承認3件と変更不可を保持
+ok 96 - 全24役割を接続し41草案を実際に読込、設計未承認3件と変更不可を保持
+  ---
+  duration_ms: 88.87475
+  type: 'test'
+  ...
+# Subtest: A07 第4仕様版で前版のTC-04の独立再確認をQAに引き継ぐ pending
+ok 97 - A07 第4仕様版で前版のTC-04の独立再確認をQAに引き継ぐ pending
+  ---
+  duration_ms: 148.121167
+  type: 'test'
+  ...
+# Subtest: A07 第4仕様版で前版のTC-04の独立再確認をQAに引き継ぐ recheck-required
+ok 98 - A07 第4仕様版で前版のTC-04の独立再確認をQAに引き継ぐ recheck-required
+  ---
+  duration_ms: 147.317625
+  type: 'test'
+  ...
+# Subtest: A07 第4仕様版で前版のTC-04の独立再確認をQAに引き継ぐ recorded
+ok 99 - A07 第4仕様版で前版のTC-04の独立再確認をQAに引き継ぐ recorded
+  ---
+  duration_ms: 120.439125
+  type: 'test'
+  ...
+# Subtest: 全24原文の版と引き継ぎ節から、必須宛先・保留宛先を突合する
+ok 100 - 全24原文の版と引き継ぎ節から、必須宛先・保留宛先を突合する
+  ---
+  duration_ms: 5.507042
+  type: 'test'
+  ...
+# Subtest: レビュー資料は観測と実装者の判定を分離し、最終評価の正解を調整用へ渡さない
+ok 101 - レビュー資料は観測と実装者の判定を分離し、最終評価の正解を調整用へ渡さない
+  ---
+  duration_ms: 0.126666
+  type: 'test'
+  ...
+# Subtest: 全員と単独役割別の最小担当表。各欄の欠落と余計な宛先を拒否する
+ok 102 - 全員と単独役割別の最小担当表。各欄の欠落と余計な宛先を拒否する
+  ---
+  duration_ms: 1.097083
+  type: 'test'
+  ...
+# Subtest: 設計確定待ちの受け手は未定のまま記録できる。送信元、通常の受け手は未定不可
+ok 103 - 設計確定待ちの受け手は未定のまま記録できる。送信元、通常の受け手は未定不可
+  ---
+  duration_ms: 0.118542
+  type: 'test'
+  ...
+# Subtest: 役割を変えた自己引き継ぎ、および人間の判断先への専門担当の流用は不可
+ok 104 - 役割を変えた自己引き継ぎ、および人間の判断先への専門担当の流用は不可
+  ---
+  duration_ms: 0.592333
+  type: 'test'
+  ...
+# Subtest: 従来の10組とバックエンドのセキュリティ審査の独立性を全体・部分担当表で維持する
+ok 105 - 従来の10組とバックエンドのセキュリティ審査の独立性を全体・部分担当表で維持する
+  ---
+  duration_ms: 0.932084
+  type: 'test'
+  ...
+# Subtest: 不正な役割・担当者ID、隠し欄、継承欄、値取得関数を拒否し入力を実行しない
+ok 106 - 不正な役割・担当者ID、隠し欄、継承欄、値取得関数を拒否し入力を実行しない
+  ---
+  duration_ms: 0.562417
+  type: 'test'
+  ...
+# Subtest: H01 旧12版の全15本と移行の未採用案を収録し、v0.16.9の履歴を維持
+ok 107 - H01 旧12版の全15本と移行の未採用案を収録し、v0.16.9の履歴を維持
+  ---
+  duration_ms: 4.821459
+  type: 'test'
+  ...
+# Subtest: H01 v0.16.29から改訂した現行15本は過去の審査履歴と分けて照合し、同じ表示で資料だけ違っても拒否
+ok 108 - H01 v0.16.29から改訂した現行15本は過去の審査履歴と分けて照合し、同じ表示で資料だけ違っても拒否
+  ---
+  duration_ms: 11.809917
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-deliverables
+ok 109 - H01 収録した版・稿の再使用を検出 ai-se-deliverables
+  ---
+  duration_ms: 20.620917
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-design
+ok 110 - H01 収録した版・稿の再使用を検出 ai-se-design
+  ---
+  duration_ms: 7.1295
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-discovery
+ok 111 - H01 収録した版・稿の再使用を検出 ai-se-discovery
+  ---
+  duration_ms: 4.413
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-governance
+ok 112 - H01 収録した版・稿の再使用を検出 ai-se-governance
+  ---
+  duration_ms: 9.337
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-handover
+ok 113 - H01 収録した版・稿の再使用を検出 ai-se-handover
+  ---
+  duration_ms: 4.859625
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-impact
+ok 114 - H01 収録した版・稿の再使用を検出 ai-se-impact
+  ---
+  duration_ms: 22.387916
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-implement
+ok 115 - H01 収録した版・稿の再使用を検出 ai-se-implement
+  ---
+  duration_ms: 10.452083
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-incident
+ok 116 - H01 収録した版・稿の再使用を検出 ai-se-incident
+  ---
+  duration_ms: 9.785958
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-migration
+ok 117 - H01 収録した版・稿の再使用を検出 ai-se-migration
+  ---
+  duration_ms: 47.365667
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-quality
+ok 118 - H01 収録した版・稿の再使用を検出 ai-se-quality
+  ---
+  duration_ms: 4.2035
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-release
+ok 119 - H01 収録した版・稿の再使用を検出 ai-se-release
+  ---
+  duration_ms: 6.991166
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-review
+ok 120 - H01 収録した版・稿の再使用を検出 ai-se-review
+  ---
+  duration_ms: 7.988084
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-skill-factory
+ok 121 - H01 収録した版・稿の再使用を検出 ai-se-skill-factory
+  ---
+  duration_ms: 56.396875
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-sprint
+ok 122 - H01 収録した版・稿の再使用を検出 ai-se-sprint
+  ---
+  duration_ms: 9.603625
+  type: 'test'
+  ...
+# Subtest: H01 収録した版・稿の再使用を検出 ai-se-story
+ok 123 - H01 収録した版・稿の再使用を検出 ai-se-story
+  ---
+  duration_ms: 5.172875
+  type: 'test'
+  ...
+# Subtest: H01 移行・作成手順の現行表示と新規の表示を区別し、どちらも未承認
+ok 124 - H01 移行・作成手順の現行表示と新規の表示を区別し、どちらも未承認
+  ---
+  duration_ms: 39.769167
+  type: 'test'
+  ...
+# Subtest: A06 同梱正解表の2組は順序・空白・空の図形指定省略を許容。再点検で証跡を変えない
+not ok 125 - A06 同梱正解表の2組は順序・空白・空の図形指定省略を許容。再点検で証跡を変えない
+  ---
+  duration_ms: 19.998042
+  type: 'test'
+  location: '/private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:86:1'
+  failureType: 'testCodeFailure'
+  error: 'A06 同梱の正解表、対象版、試験票と証跡を確認してください'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    officeSample (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/office/sample-review.mjs:81:11)
+    review (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:70:20)
+    TestContext.<anonymous> (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:91:20)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+  ...
+# Subtest: A06 両OSで同じ誤り8組は、原本・計画が両側で一致しても固定正解で不合格
+not ok 126 - A06 両OSで同じ誤り8組は、原本・計画が両側で一致しても固定正解で不合格
+  ---
+  duration_ms: 18.953125
+  type: 'test'
+  location: '/private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:102:1'
+  failureType: 'testCodeFailure'
+  error: 'A06 同梱の正解表、対象版、試験票と証跡を確認してください'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    officeSample (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/office/sample-review.mjs:81:11)
+    review (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:70:20)
+    TestContext.<anonymous> (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:115:20)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+  ...
+# Subtest: A06 同梱例の原本差・計画差・明示的不合格は片側でも残す
+not ok 127 - A06 同梱例の原本差・計画差・明示的不合格は片側でも残す
+  ---
+  duration_ms: 11.084542
+  type: 'test'
+  location: '/private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:123:1'
+  failureType: 'testCodeFailure'
+  error: 'A06 同梱の正解表、対象版、試験票と証跡を確認してください'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    officeSample (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/office/sample-review.mjs:81:11)
+    review (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:70:20)
+    TestContext.<anonymous> (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:125:20)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: A06 未測定・模擬・阻害要因ありは保留。他の組では補わない
+not ok 128 - A06 未測定・模擬・阻害要因ありは保留。他の組では補わない
+  ---
+  duration_ms: 10.633292
+  type: 'test'
+  location: '/private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:139:1'
+  failureType: 'testCodeFailure'
+  error: 'A06 同梱の正解表、対象版、試験票と証跡を確認してください'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    officeSample (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/office/sample-review.mjs:81:11)
+    review (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:70:20)
+    TestContext.<anonymous> (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:141:16)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: A06 正解照合CLIは一致・保留・不合格・入力不整合を区別。値・氏名・パスを診断に含めない
+not ok 129 - A06 正解照合CLIは一致・保留・不合格・入力不整合を区別。値・氏名・パスを診断に含めない
+  ---
+  duration_ms: 66.44175
+  type: 'test'
+  location: '/private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:155:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    A06 同梱の正解表、対象版、試験票と証跡を確認してください
+    
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///private/var/folders/st/qbt3vsqs5y933g0k2hhb6gcw0000gn/T/tmp.XZ1O57qd6F/v1797292956063/test/sample-review.test.mjs:160:12)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: A08 同じ配布内容の合成v0.16.29から更新・復帰するときは台帳と控えだけを置換
+ok 130 - A08 同じ配布内容の合成v0.16.29から更新・復帰するときは台帳と控えだけを置換
+  ---
+  duration_ms: 317.090209
+  type: 'test'
+  ...
+# Subtest: A08 規約実装だけが異なる合成旧版から更新・復帰するときは規約実装と台帳・控えだけを置換
+ok 131 - A08 規約実装だけが異なる合成旧版から更新・復帰するときは規約実装と台帳・控えだけを置換
+  ---
+  duration_ms: 279.131875
+  type: 'test'
+  ...
+# Subtest: A08 3製品併設の合成旧版で影響調査の本文・分類資料と台帳・控えだけを置換
+ok 132 - A08 3製品併設の合成旧版で影響調査の本文・分類資料と台帳・控えだけを置換
+  ---
+  duration_ms: 233.240833
+  type: 'test'
+  ...
+# Subtest: A08 3製品併設の合成v0.16.19で移行の本文2点と台帳・控えだけを置換
+ok 133 - A08 3製品併設の合成v0.16.19で移行の本文2点と台帳・控えだけを置換
+  ---
+  duration_ms: 218.690209
+  type: 'test'
+  ...
+# Subtest: A08 3製品併設の合成v0.16.25でスキル作成の本文2点と台帳・控えだけを置換
+ok 134 - A08 3製品併設の合成v0.16.25でスキル作成の本文2点と台帳・控えだけを置換
+  ---
+  duration_ms: 211.793917
+  type: 'test'
+  ...
+# Subtest: A08 旧版と同じファイル名でも未登録の内容は展開前に拒否
+ok 135 - A08 旧版と同じファイル名でも未登録の内容は展開前に拒否
+  ---
+  duration_ms: 397.578333
+  type: 'test'
+  ...
+# Subtest: A08 旧12版の保存記録で全7構成の変更数・編集拒否・故障復元を照合
+ok 136 - A08 旧12版の保存記録で全7構成の変更数・編集拒否・故障復元を照合
+  ---
+  duration_ms: 4.423292
+  type: 'test'
+  ...
+1..136
+# tests 136
+# suites 0
+# pass 131
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2737.124833

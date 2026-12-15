@@ -1,0 +1,33 @@
+{
+  "candidate": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "source": "synthetic",
+  "fieldCredit": 0,
+  "routes": [
+    "macos-claude-cli>macos-codex-cli",
+    "macos-claude-cli>macos-vscode-copilot",
+    "macos-codex-cli>macos-claude-cli",
+    "macos-codex-cli>macos-vscode-copilot",
+    "macos-vscode-copilot>macos-claude-cli",
+    "macos-vscode-copilot>macos-codex-cli",
+    "windows-claude-cli>windows-codex-cli",
+    "windows-claude-cli>windows-vscode-copilot",
+    "windows-codex-cli>windows-claude-cli",
+    "windows-codex-cli>windows-vscode-copilot",
+    "windows-vscode-copilot>windows-claude-cli",
+    "windows-vscode-copilot>windows-codex-cli"
+  ],
+  "totals": {
+    "missingHash": 12,
+    "hashMismatch": 12,
+    "sameOperator": 12,
+    "lostPending": 12,
+    "notResumed": 12,
+    "wrongRoute": 12
+  },
+  "restored": true,
+  "blank": {
+    "recorded": 0,
+    "routesMissing": 12,
+    "ready": false
+  }
+}

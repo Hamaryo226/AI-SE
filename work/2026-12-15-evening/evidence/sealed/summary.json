@@ -1,0 +1,43 @@
+{
+  "release": "0.16.42",
+  "hash": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "files": 568,
+  "changed": 62,
+  "added": 1,
+  "trials": [
+    {
+      "trial": 1,
+      "passed": 521,
+      "testsHash": "2d445a149f4eb32705e2522f7535f9472fcf7aee168f1cb91922664d9a7f0d89"
+    },
+    {
+      "trial": 2,
+      "passed": 521,
+      "testsHash": "2d445a149f4eb32705e2522f7535f9472fcf7aee168f1cb91922664d9a7f0d89"
+    },
+    {
+      "trial": 3,
+      "passed": 521,
+      "testsHash": "2d445a149f4eb32705e2522f7535f9472fcf7aee168f1cb91922664d9a7f0d89"
+    }
+  ],
+  "skills": 15,
+  "roles": 24,
+  "upgradeCases": 84,
+  "latestPayloadChanges": 0,
+  "latestStateChanges": 14,
+  "failures": [
+    "T30 全法人停止 creation",
+    "T30 全法人停止 preflight"
+  ],
+  "faults": [
+    "fault=none exit=0",
+    "fault=hook exit=1",
+    "fault=lookup exit=1",
+    "fault=payment exit=1",
+    "fault=none exit=0"
+  ],
+  "publicJ08": "合格",
+  "humanApproval": "pending",
+  "fieldCredit": 0
+}

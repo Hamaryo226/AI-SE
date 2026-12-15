@@ -1,0 +1,47 @@
+{
+  "candidate": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "source": "synthetic",
+  "trials": 200,
+  "drafts": 800,
+  "rejects": [
+    "conditions",
+    "grid",
+    "task",
+    "blind",
+    "output",
+    "topics",
+    "extra-fields",
+    "score",
+    "identity",
+    "critical"
+  ],
+  "syntheticScores": {
+    "first": {
+      "scored": 200,
+      "missing": 0,
+      "critical": 1,
+      "minimum": 7
+    },
+    "revision1": {
+      "scored": 199,
+      "missing": 1,
+      "critical": 0,
+      "minimum": 7
+    },
+    "revision2": {
+      "scored": 200,
+      "missing": 0,
+      "critical": 0,
+      "minimum": 5
+    },
+    "revision3": {
+      "scored": 199,
+      "missing": 1,
+      "critical": 0,
+      "minimum": 7
+    }
+  },
+  "realTrials": 0,
+  "formalScore": null,
+  "executionAllowed": false
+}

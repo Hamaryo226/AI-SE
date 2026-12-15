@@ -1,0 +1,108 @@
+{
+  "schema": "ai-se/office-field/v1",
+  "release": "0.16.42",
+  "build": "2dfb59926d624910bc8808063bc361674c138c88e743604463125ce303c420ee",
+  "id": "macos-xlsm-cells",
+  "os": "macos",
+  "format": "xlsm",
+  "change": "cells",
+  "expected": {
+    "pages": 1,
+    "slides": 3
+  },
+  "source": "未測定",
+  "blocker": "",
+  "environment": {
+    "osVersion": "",
+    "excelVersion": "",
+    "powerPointVersion": ""
+  },
+  "human": {
+    "reviewer": "",
+    "at": ""
+  },
+  "sha256": {
+    "macos-xlsm-cells-original.xlsm": "",
+    "macos-xlsm-cells-plan.json": "",
+    "macos-xlsm-cells-diff.json": "",
+    "macos-xlsm-cells-output.xlsm": "",
+    "macos-xlsm-cells-print.pdf": "",
+    "macos-xlsm-cells-briefing.pptx": "",
+    "macos-xlsm-cells-witness.txt": ""
+  },
+  "excel": [
+    {
+      "item": "既知の仕様の抽出",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "セルと改訂履歴の更新",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "原本保全・対象外の値・数式・罫線・書式・結合・印刷設定",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "全図形・画像を保持",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "Excel正本と構造化正本で更新",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "両方向で競合を表示・未出力・双方保持",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "署名・保護が不明なら保存停止",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "Microsoft Excelで再表示・修復なし",
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": "VBA未実行・プロジェクト保持",
+      "status": "未検証",
+      "observation": ""
+    }
+  ],
+  "pages": [
+    {
+      "item": 1,
+      "status": "未検証",
+      "observation": ""
+    }
+  ],
+  "slides": [
+    {
+      "item": 1,
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": 2,
+      "status": "未検証",
+      "observation": ""
+    },
+    {
+      "item": 3,
+      "status": "未検証",
+      "observation": ""
+    }
+  ],
+  "observed": {
+    "pages": null,
+    "slides": null
+  }
+}

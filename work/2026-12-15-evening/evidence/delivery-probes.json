@@ -1,0 +1,51 @@
+{
+  "candidate": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "source": "synthetic-only",
+  "office": {
+    "oldVersion": 8,
+    "otherOS": 8,
+    "wrongFormat": 8,
+    "plan": 8,
+    "missingPage": 8,
+    "duplicateSlide": 8,
+    "missingExcel": 8,
+    "noReviewer": 8
+  },
+  "mockSheetsIgnored": 8,
+  "officeMeasured": 0,
+  "recovery": {
+    "version": [
+      "version"
+    ],
+    "grid": [
+      "grid"
+    ],
+    "condition": [
+      "condition"
+    ],
+    "missing": [
+      "missing"
+    ],
+    "scope": [
+      "scope"
+    ],
+    "roles": [
+      "roles"
+    ],
+    "proof": [
+      "proof"
+    ],
+    "differences": [
+      "differences"
+    ],
+    "attempts": [
+      "attempts"
+    ],
+    "restore": [
+      "restore"
+    ]
+  },
+  "dbRuns": 0,
+  "approvalVerified": false,
+  "executionAllowed": false
+}

@@ -1,0 +1,440 @@
+{
+  "candidate": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+  "priorities": [
+    8,
+    15,
+    2
+  ],
+  "issues": [
+    {
+      "id": "A-01",
+      "priority": "P1",
+      "acceptance": [
+        "A04",
+        "A07",
+        "A08"
+      ]
+    },
+    {
+      "id": "A-02",
+      "priority": "P1",
+      "acceptance": [
+        "A04",
+        "A05"
+      ]
+    },
+    {
+      "id": "S-01",
+      "priority": "P1",
+      "acceptance": [
+        "A04",
+        "A09"
+      ]
+    },
+    {
+      "id": "S-02",
+      "priority": "P1",
+      "acceptance": [
+        "A04",
+        "A09"
+      ]
+    },
+    {
+      "id": "F-01",
+      "priority": "P1",
+      "acceptance": [
+        "A09"
+      ]
+    },
+    {
+      "id": "F-02",
+      "priority": "P1",
+      "acceptance": [
+        "A09"
+      ]
+    },
+    {
+      "id": "T-01",
+      "priority": "P1",
+      "acceptance": [
+        "A02",
+        "A03",
+        "A05",
+        "A10"
+      ]
+    },
+    {
+      "id": "T-02",
+      "priority": "P1",
+      "acceptance": [
+        "A01",
+        "A07",
+        "A09"
+      ]
+    },
+    {
+      "id": "A-03",
+      "priority": "P2",
+      "acceptance": [
+        "A07"
+      ]
+    },
+    {
+      "id": "A-04",
+      "priority": "P2",
+      "acceptance": [
+        "A10"
+      ]
+    },
+    {
+      "id": "S-03",
+      "priority": "P2",
+      "acceptance": [
+        "A09"
+      ]
+    },
+    {
+      "id": "S-04",
+      "priority": "P2",
+      "acceptance": [
+        "A06"
+      ]
+    },
+    {
+      "id": "F-03",
+      "priority": "P2",
+      "acceptance": [
+        "A09"
+      ]
+    },
+    {
+      "id": "F-04",
+      "priority": "P2",
+      "acceptance": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "G-01",
+      "priority": "P2",
+      "acceptance": [
+        "A04",
+        "A05"
+      ]
+    },
+    {
+      "id": "T-03",
+      "priority": "P2",
+      "acceptance": [
+        "A10"
+      ]
+    },
+    {
+      "id": "T-04",
+      "priority": "P2",
+      "acceptance": [
+        "A04",
+        "A10"
+      ]
+    },
+    {
+      "id": "M-01",
+      "priority": "P2",
+      "acceptance": [
+        "A02",
+        "A10"
+      ]
+    },
+    {
+      "id": "M-02",
+      "priority": "P2",
+      "acceptance": [
+        "A02",
+        "A03",
+        "A07"
+      ]
+    },
+    {
+      "id": "M-03",
+      "priority": "P2",
+      "acceptance": [
+        "A10"
+      ]
+    },
+    {
+      "id": "M-04",
+      "priority": "P2",
+      "acceptance": [
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "id": "M-06",
+      "priority": "P2",
+      "acceptance": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "D-01",
+      "priority": "P2",
+      "acceptance": [
+        "A10"
+      ]
+    },
+    {
+      "id": "S-05",
+      "priority": "P3",
+      "acceptance": [
+        "A09"
+      ]
+    },
+    {
+      "id": "M-05",
+      "priority": "P3",
+      "acceptance": [
+        "A02"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R01",
+      "gates": [
+        "A01",
+        "A10"
+      ]
+    },
+    {
+      "id": "R02",
+      "gates": [
+        "A02",
+        "A03",
+        "A10"
+      ]
+    },
+    {
+      "id": "R03",
+      "gates": [
+        "A01",
+        "A07"
+      ]
+    },
+    {
+      "id": "R04",
+      "gates": [
+        "A04"
+      ]
+    },
+    {
+      "id": "R05",
+      "gates": [
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "id": "R06",
+      "gates": [
+        "A05"
+      ]
+    },
+    {
+      "id": "R07",
+      "gates": [
+        "A06",
+        "A07"
+      ]
+    },
+    {
+      "id": "R08",
+      "gates": [
+        "A01",
+        "A05",
+        "A07"
+      ]
+    },
+    {
+      "id": "R09",
+      "gates": [
+        "A04",
+        "A08"
+      ]
+    },
+    {
+      "id": "R10",
+      "gates": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "id": "R11",
+      "gates": [
+        "A07",
+        "A09"
+      ]
+    }
+  ],
+  "criteria": [
+    [
+      "A01",
+      "R01・R03・R08"
+    ],
+    [
+      "A02",
+      "R02・R05"
+    ],
+    [
+      "A03",
+      "R02・R05"
+    ],
+    [
+      "A04",
+      "R04・R09"
+    ],
+    [
+      "A05",
+      "R06・R08"
+    ],
+    [
+      "A06",
+      "R07"
+    ],
+    [
+      "A07",
+      "R03・R07・R08・R11"
+    ],
+    [
+      "A08",
+      "R09"
+    ],
+    [
+      "A09",
+      "R10・R11"
+    ],
+    [
+      "A10",
+      "R01・R02・R10"
+    ]
+  ],
+  "sprints": [
+    [
+      "0",
+      "現行環境と試験データの準備"
+    ],
+    [
+      "1",
+      "業務仕様の復元"
+    ],
+    [
+      "2",
+      "会員番号の桁数変更"
+    ],
+    [
+      "3",
+      "契約更新機能の追加"
+    ],
+    [
+      "4",
+      "請求計算の変更"
+    ],
+    [
+      "5",
+      "外部連携の変更"
+    ],
+    [
+      "6",
+      "スキーマ・データ移行"
+    ],
+    [
+      "7",
+      "JSP画面のVue.js化"
+    ],
+    [
+      "8",
+      "バッチと性能の改善"
+    ],
+    [
+      "9",
+      "障害と途中の仕様変更"
+    ],
+    [
+      "10",
+      "総合受入"
+    ]
+  ],
+  "evidence": {
+    "preflight/g6/field-empty.json": "70ae4825fa48c814da4367eaff88b93b33a39bf49ba030d7e9bf3ce04eb69eff",
+    "evidence/field-routes.json": "ec68a6e405e36554a1f94ce9d6c447ccbc36b44871e7384c3b100cccd420ab61",
+    "evidence/critical-check.json": "5741e60b91b0a6fa6a099427958957096f568875359770976e355f5a22159642",
+    "preflight/g6/synthetic.json": "9e5aa1d0b1fd7cf36302538c25f01b0d669731ad247d2cbf9f28c98e862dfa13",
+    "evidence/pilot-probes.json": "c962ea12e4aced0c1050f75fa4745635918ed51abbabc7d6a58c3f827eaf7a42",
+    "evidence/sealed/public-j08.json": "b1e31c98557fe94db2264a7e69a60948318ca1abf6ccedee548c068233881e56",
+    "evidence/comparison-check.json": "ec405846a2477498147b2c42ea8fc0f0975d8fa20ab1d64f02b62cc8029b1ef5",
+    "preflight/g6/comparison.json": "8486a9651c08735389f775596ebb7754f8765257fbf1bcc4b1ed26726e7c386c",
+    "evidence/mutations.json": "83d0abbbb5a6f3994477ed3dd84149130081a73258092b965562e41b3fd2716f",
+    "priority/README.md": "6612e9967d4359d6f5a03711ad9ac65890e437d6e7c619c2aec96e6bb899ad95",
+    "review-18/README.md": "3d1fb2a4fd0d036a92a83915de821dac66d57fa3276b3fd9784847f62b614f0a",
+    "T38.md": "f10de4375db5d240e722906eed35bcf0b92774a18e296437d2c670c970d616bf",
+    "LAB-06-A.patch": "e5ab20503fea5da7f4c9d36cd0818e58e67f8c2af869b4af33ec4a01d3fb4208",
+    "evidence/policy-reference.json": "08d5b7789c634c6bf7babc6f9afb0f3650c9e7389961b95e812169951fa5bfe3",
+    "evidence/archive-reference.json": "f392bc9384e9e0e4f1f7f5d198677ba193defba88e85c7c235e5763cf1dac6ce",
+    "../../g4/README.md": "ad4b812bc62bb621755836f0405c0e60d2a9a324085f073148ded6b8a42a06d7",
+    "evidence/labels.json": "944875c355a62df78a4649986a755d49658d829a331c6b2f08a2bd1b70db8100",
+    "comparison-check.mjs": "4ad9b97b6c2863163fbf93c95f3abb6ee3cfd927f5fe57f6e18efa923cc48792",
+    "preflight/g6/office-empty.json": "8452f25567872f6d933d04ba246f1ec723a740255edabbc60b67bb634f70a196",
+    "evidence/reproduce.log": "0ba85fb6462ff6a253290dd7022aa9e96eb7cad1b64503b547649fd9354026f2",
+    "preflight/summary.json": "9aebf3538d4e80314ad35937db0f218b39f4c68b8ba19cc9694e1bcd6de81e7a",
+    "review-18/checks.json": "7993b263ba4eca114577fb37cbafa183515d50be049a40752ca2723002f8fe63",
+    "evidence/sealed/summary.json": "57b47269642c8ddcf7ec042aea2253f486181b7b3d9a28cf3fcd3ed752c0d9d3",
+    "members.md": "4a4a42b05c2e997e64fe786b4a7b6f0f2c4c4b40d2656949671cddc0ae2cf6ce",
+    "M02.md": "0cf7b0d011976ebf9738aff95724e0aa175c42314ea53077bb964245730c2eb7",
+    "evidence/member-boundaries.json": "92f232918b0cf916c04d7cf0020a6e5fcab2d204633b9b13606176b820c70546",
+    "member-boundaries.mjs": "2da0fc9bd70ef39720cc5c7b6902503298a3d0525789b25399caa8c46410ea6d",
+    "../../dials/summary.json": "0493ba2844a836179948a6569e5b2f60f6a610dde6d7269d7b9d1db92f03183b",
+    "evidence/observations.json": "cf914e2f0c085cb7717ab8e9c3c26520a5bb17d6d139cbedd6036c15bf12eb58",
+    "evidence/migration-reference.json": "33e8b377ba2a3ce967db9dd2808fa13fd037509c4ec2b538f21a2e176e504d97",
+    "evidence/delivery-probes.json": "7cf9a644d54711370ae553a8dfedcf43366fa4b4f3ae2823195657666806b98e",
+    "evidence/drift-41.json": "081a29dfdc21c6602e971fba8b34dac365a7c97477c97e05e68846ccb949869e",
+    "preflight/readiness.md": "34f77022b741edcb8e91cec42cd16504d8f74650b79249549b3728e1b44e9cc2",
+    "preflight/daily.json": "a08c677b0e51dc14edc82a5854d31f9572379a8f09024d3cbb0cbe4678a8564f",
+    "evidence/retry-form.json": "37c3d7f80e5653088b079714d5cd8a632347be435c2dc360a85e0535c824f41e"
+  },
+  "local": {
+    "zip": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+    "total": 3126,
+    "delta": 257,
+    "remaining": 678,
+    "withUnknown": 223,
+    "onlyUnknown": 0
+  },
+  "g6": {
+    "version": "0.16.42",
+    "zip": "b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85",
+    "ledger": {
+      "rows": 13,
+      "status": {
+        "実施可能": 0,
+        "承認待ち": 4,
+        "環境待ち": 9
+      },
+      "authorized": 0
+    },
+    "comparisonSlots": 200,
+    "fieldMissing": 66,
+    "handoffsMissing": 12,
+    "pilotMissing": 72,
+    "mainMissing": 54000,
+    "officeMissing": 24,
+    "recoveryScenarios": 8,
+    "actualProductRuns": 0,
+    "humanAcceptance": "pending"
+  },
+  "status": "hold",
+  "humanAcceptance": "pending",
+  "releaseApproved": false
+}
