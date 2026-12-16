@@ -72,7 +72,7 @@ test('T01 備品番号の長さ', () => {
 })
 ```
 
-TAPの試験数、ID、終了状態、ソース別計測の有無、集計網羅率と実行前後の指紋を照合する。失敗、未計測、重複、欠落、追加、skip、todo、中断を拒否する。成功時の result に標準出力のSHA-256を記録する。生の実行ログは保存しない。
+TAPの試験数、ID、終了状態、ソース別計測の有無、集計網羅率と実行前後の指紋を照合する。失敗、未計測、重複、欠落、追加、skip、todo、中断を拒否する。成功時の result に構造化した観測記録のSHA-256を記録する。再照合には下記の新規ディレクトリを指定する。生の実行ログは保存しない。
 
 ### 外部CIや別言語の結果を照合する場合
 
@@ -92,7 +92,89 @@ CIで試験直前に snapshot の fingerprint を取得する。計画、申告�
 }
 ```
 
-実際には全試験を1行ずつ登録する。verify は証跡ファイルの存在とハッシュを照合する。外部の集計値、ログの真偽、実行者の身元やテスト内容の十分性は自動証明しない。信頼したCIの実行記録と独立した確認が必要。両方式とも終了コード0は審査可能を表す。accepted は常に false。未実施を成功とせず、欠けた条件を解消するまで提供判断を保留する。
+実際には全試験を1行ずつ登録する。verify は証跡ファイルの存在とハッシュを照合する。外部の集計値、ログの真偽、実行者の身元やテスト内容の十分性は自動証明しない。信頼したCIの実行記録と独立した確認が必要。旧結果は読取専用の照合に限り readyForReview は false。終了コード0は処理終了を表す。accepted は常に false。未実施を成功とせず、欠けた条件を解消するまで提供判断を保留する。
+
+### 観測記録 v3 と変更前の再検査
+
+```sh
+node ai-se.mjs quality scope ../sample src/lending.mjs test/lending.test.mjs
+node ai-se.mjs quality run ../sample ../proof-001
+node ai-se.mjs quality verify ../sample ../proof-001/report.json
+```
+
+scope は案件相対の計画上のパスを列挙する。移動は両端を指定する。ホストのイベント解釈やツール禁止は基本Hookが別途検査する。計画・組織規約は管理者が保護し、変更後は再検査する。任意の .ai-se/coverage-floor.json は coverage と同じ3キーで、設定時のみ計画の下限になる。preflight の thresholds は初期値 defaults、組織下限 floor、計画 plan を分離する。試験後の coverage が実測または外部申告値。下限ファイルを削除できる人や過去の全入力を復元できる人への強制力はない。
+
+run は出力先省略時に保存しない。指定時は実在する親の下に新規ディレクトリを作り、観測記録と最後に目録を排他作成する。中断時は別名で再試行する。案件情報、条件、根拠、ID、数値、環境にも秘密を入れない。試験自身の書込みや環境変数へのアクセスは隔離環境側の責任となる。
+
+計画の各試験行に任意の measurement を追加する。condition は事前条件、basis は独立した仕様の参照、kind は合成 synthetic または実測 measured、oracle は試験前に固定する期待値。例は判定器の合成試験用。
+
+```json
+{"condition":"二つの申請を同時に送る","basis":"SPEC-F01-6","kind":"synthetic","oracle":{"attempts":2,"successes":1,"commits":1}}
+```
+
+Node の試験内で次の形式を一行だけ出す。変数には実行結果を渡す。期待値をコピーしない。直前のTAP成功IDと照合する。
+
+```js
+t.diagnostic('AISE '+JSON.stringify({id:'T06',observed:{attempts,successes,commits},capture:{kind:'synthetic'}}))
+```
+
+| level | oracle と observed の必須キー |
+|---|---|
+| unit | checks, mismatches |
+| integration | entries, audits |
+| api | status (100–599) |
+| e2e | device, engine, reloadConfirmed (真偽) |
+| security | hidden, denied (真偽) |
+| concurrency | attempts (2以上), successes, commits |
+| performance | size, requests, parallel, durationMs (下限), p95Ms と failureRate (上限、率は0–1) |
+| recovery | checkpoint (write/audit/commit/restart), restored (匿名明細番号の配列、順序も照合) |
+| accessibility | device, engine, keyboard, focus (後二者は真偽) |
+| migration | compared, mismatches |
+| regression | replays, added |
+| acceptance | completed, duplicateRejected (真偽) |
+
+件数は非負整数、試行数・規模・並列度・時間は正。device は desktop/mobile/tablet、engine は webkit/chromium/gecko/native。上下限以外は完全一致。環境詳細、復元明細の意味や用途に合わない尺度は独立レビューに残し、未測定を埋めない。既存の記入例には measurement がなく全行保留になる。
+
+#### 目録と再照合
+
+run の reportHash は report.json の SHA-256。実行時に信頼できる別の場所に控える。配布元 CLI と導入済みの実行器で同じオプションが使える。
+
+```sh
+node ai-se.mjs quality verify ../sample ../proof-001/report.json "$REPORT_SHA256"
+node ai-se.mjs quality gate ../sample ../proof-001/report.json "$REPORT_SHA256"
+```
+
+最後の指紋は省略可能。指定時は目録の生バイトを検算する。verify の終了コード0は照合処理成功を示す。自動処理では gate を使う。審査保留・証跡不正で非ゼロになる。既存の v1 ログと v2 報告は読取互換を維持し、集計だけの証拠は審査保留にする。
+
+外部生成時は次のキーを持つ UTF-8 JSON (8 MiB以内) を作る。
+
+- format は ai-se/observations/v3、origin は reported、context は snapshot.context (キー順も維持)、environment は環境とランナー版の文字列、coverage は計測した集計値。
+- execution は id (小文字UUID)、started と finished (Unixミリ秒)、files (計測した全ソースのパス配列)、commandHash (コマンド文字列の SHA-256)。個人情報や秘密をコマンドに含めない。Node 直接実行時は許可されたコマンドと照合し、前後のファイル識別子・変更時刻も比較する。ホスト全体の途中変更を監視する機能はない。
+- records は全試験の {id,status:"pass",observed,capture} 配列。未測定は observed と capture を null にする。外部のスキップや失敗を pass に変えない。ひとつの証跡内の全行についてID、件数、状態を照合する。v2 は execution と capture がない。
+- ファイル名は内容の SHA-256 小文字64桁に .json を付ける。同じ場所に format、origin、evidence (そのハッシュ) だけを持つ report.json を置く。Node 直接実行は adapter=node、再照合は replay。再照合時の origin=node も自己申告である。発行者の認証は別途必要。
+
+#### 計画と実行時の区別
+
+実行時の capture は合成なら {"kind":"synthetic"}。実測なら kind が measured、sensor が次表の値、samples が実行から得た匿名配列。Node では同じ試験の t.diagnostic に observed と一緒に入れる。計画から試料を作らない。表の角括弧は配列を示す。自由文のログや顧客番号は入れない。
+
+| level | sensor | samples |
+|---|---|---|
+| unit | assertions | 検査ごとの一致真偽 |
+| integration | readback | [明細の匿名連番配列, 監査の匿名連番配列] |
+| api | response | [HTTP状態番号] |
+| e2e | ui | [OS, OS主版, エンジン主版, 再読込確認真偽] |
+| security | access | [非表示真偽, 拒否真偽] |
+| concurrency | transactions | 試行ごとの [成功真偽, 確定真偽] |
+| performance | timings | 要求ごとの [所要ms, 成功真偽]。昇順の ceil(0.95×件数) 番目をp95とし失敗率を再計算 |
+| recovery | restore | [中断点, 復元明細の匿名番号1, …] |
+| accessibility | assistive | [OS, OS主版, エンジン主版, キーボード真偽, フォーカス真偽] |
+| migration | comparison | 明細ごとの一致真偽 |
+| regression | replay | [初期件数, 各再送後の件数…] |
+| acceptance | workflow | [完了真偽, 二重操作拒否真偽] |
+
+OS は macos、ios、windows、android、linux。主版は正整数。試料配列は最大10万要素、復元明細は最大1,024件。測定器が扱えない規模・業務条件を黙って間引かず保留する。
+
+gaps は要件ごとの計画漏れ、counts は判定別の件数、passed はランナー成功件数。区分・条件・根拠・試料が同一の実測行は duplicates に列挙し、人の確認まで保留する。共有ログ自体は許可する。重複候補がなく全要件に12区分がそろい、table の verdict が全行 measured のときのみ readyForReview が true。合成 synthetic、未測定 unmeasured、試料不足 unsubstantiated、不一致 mismatch は保留。試料の形式不正や集計との矛盾はエラー。計画の plannedKind と実行の kind のいずれかが synthetic なら実測に昇格しない。独立した正解、試料の真正性、試験の意味や改名、網羅すべき条件は人が確認する。accepted は常に false。
 
 ## 4　ハーネス本体の再検証
 
@@ -101,4 +183,4 @@ node --test test/harness.test.mjs
 node tools/package-harness.mjs AI-SE-harness-v1-preview.zip
 ```
 
-パッケージ作成は配布一覧だけを一時領域へ複製し、全回帰を3回実行する。結果の対応とZIP再読込を確認し、新しいファイルにだけ書き出す。既存の配布版・受入台帳・案件設定は更新しない。
+再梱包では試験名一覧から件数・順序の指紋を再計算し、各回の失敗、取消、スキップ、TODOが0であることを確認する。パッケージ作成は配布一覧だけを一時領域へ複製し、全回帰を3回実行する。結果の対応とZIP再読込を確認し、新しいファイルにだけ書き出す。既存の配布版・受入台帳・案件設定は更新しない。

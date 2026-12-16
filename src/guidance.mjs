@@ -20,5 +20,5 @@ export function guide(path,body){
   if(typeof body!=='string')throw Error('配布本文がありません')
   return body.trimEnd()+'\n\n## 開発ハーネス v1\n\n'+
     (stages[stage]??'担当範囲で保護対象、操作権限、変更の不変条件、検証結果と未確認事項を共有する。')+
-    '\n\n変更前に案件の .ai-se/quality.json と quality preflight の結果を確認する。計画外の変更は保留する。計画の作成と修正は管理者に引き継ぐ。許可された試験だけを隔離環境で行い、quality run または quality verify の結果を確認する。未実施を合格に含めず、審査可能と正式受入を区別する。\n'
+    '\n\n変更前に案件の .ai-se/quality.json と quality preflight の結果を確認する。組織下限と変更範囲を確認し、移動元と移動先を quality scope で再検査する。計画外の変更は保留する。計画の作成と修正は管理者に引き継ぐ。許可された試験だけを隔離環境で行い、quality run DIR NEW_DIR の後に 別に保存した目録の指紋を使って quality verify DIR NEW_DIR/report.json SHA256 で再照合する。終了コードだけで判断せず readyForReview と各行の根拠を確認する。合成・未測定・試料不足を保留する。自動処理には quality gate を使う。未実施を合格に含めず、審査可能と正式受入を区別する。\n'
 }

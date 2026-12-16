@@ -18,6 +18,8 @@ node ai-se.mjs quality init ../sample --apply
 node ai-se.mjs quality preflight ../sample
 ```
 
+品質計画は v1、観測記録は v3。自動処理では quality gate で審査保留を検出する。実行時の試料と計画を区別し、合成試験を実測に含めない。
+
 ## 手元で試す
 
 展開したAI-SEのルートで次のコマンドを実行する。パッケージの取得や普段のAI設定の変更は行わない。

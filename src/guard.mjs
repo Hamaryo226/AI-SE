@@ -4,7 +4,7 @@ import {realpathSync} from 'node:fs'
 import {relative,resolve,sep} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {parseJson,resolvePolicy} from './policy.mjs'
-import {preflight} from './harness.mjs'
+import {preflight,inScope} from './harness.mjs'
 
 const reads=new Set(['read','read_file','view','glob','grep','list_dir'])
 const shells=new Set(['bash','powershell','exec_command','shell','shell_command','run_in_terminal'])
@@ -27,8 +27,7 @@ function inspect(root,input){
     ?Array.from((args.patch??args.input??args.command).split(/\r?\n/),line=>
       /^\*\*\* (?:Add File|Update File|Delete File|Move to): (.+)$/.exec(line)?.[1]).filter(Boolean)
     :[args.path??args.file_path??args.filePath]
-  const allowed=new Set([...plan.sources,...plan.tests])
-  if(!targets.length||!targets.every(path=>allowed.has(relative(root,resolve(cwd,path)).split(sep).join('/'))))
+  if(!inScope(plan,targets.map(path=>relative(root,resolve(cwd,path)).split(sep).join('/'))))
     return '品質計画の対象外です。変更範囲を再確認してください'
 }
 export function guard(respond,adapter,root,input,phase){

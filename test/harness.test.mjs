@@ -185,10 +185,346 @@ test('入れ子のソースを計測し、未計測・スキップ・試験中�
   write('src/unused.mjs','export const other=1')
   plan.sources.push('src/unused.mjs')
   approve()
-  assert.throws(()=>run('run'),/計測対象/)
+  assert.throws(()=>run('run'),/Node 計測対象の不足/)
 })
 test('実例は12区分すべての期待値を持つ',()=>{
   const q=JSON.parse(fs.readFileSync(join(base,'examples/quality.json')))
   const cases=validate(q)
   assert.equal(new Set(cases.map(c=>c.expected)).size,12)
+})
+
+function approved(t){
+  const p=project(t)
+  p.save()
+  p.write('.ai-se/policies/organization.json',{commands:[p.run('preflight').nodeCommand]})
+  const out=join(p.dir,'proof')
+  const verify=()=>p.run('verify',join(out,'report.json'))
+  return {...p,out,verify}
+}
+test('再照合、既存出力保護、ログ非保存、改変と欠落',t=>{
+  const {dir,run,out,verify}=approved(t)
+  fs.appendFileSync(join(dir,'check.test.mjs'),"\nconsole.log('PRIVATE-SENTINEL')")
+  const r=run('run',out)
+  assert.equal(r.readyForReview,false)
+  assert.equal(verify().evidenceHash,r.evidenceHash)
+  assert.equal(verify().adapter,'replay')
+  assert.throws(()=>run('run',out),/EEXIST/)
+  const path=join(out,r.evidenceHash+'.json')
+  assert.doesNotMatch(fs.readFileSync(path,'utf8'),/PRIVATE-SENTINEL/)
+  fs.appendFileSync(path,' ')
+  assert.throws(verify,/証跡/)
+  fs.unlinkSync(path)
+  assert.throws(verify,/証跡/)
+})
+test('前版と試験中断を拒否し未完の目録を作らない',t=>{
+  const {run,plan,save,out,verify,write,dir}=approved(t)
+  run('run',out)
+  plan.revision='R2'
+  save()
+  assert.throws(verify,/対象版/)
+  write(plan.tests[0],'process.exit(2)')
+  assert.throws(()=>run('run',join(dir,'partial')),/中断/)
+  assert.equal(fs.existsSync(join(dir,'partial')),false)
+})
+const oracles={
+  unit:{checks:3,mismatches:0},
+  integration:{entries:1,audits:1},
+  api:{status:400},
+  e2e:{device:'desktop',engine:'webkit',reloadConfirmed:true},
+  security:{hidden:true,denied:true},
+  concurrency:{attempts:2,successes:1,commits:1},
+  performance:{size:10000,requests:1000,parallel:4,durationMs:1000,p95Ms:200,failureRate:0},
+  recovery:{checkpoint:'audit',restored:[]},
+  accessibility:{device:'desktop',engine:'webkit',keyboard:true,focus:true},
+  migration:{compared:100,mismatches:0},
+  regression:{replays:1,added:0},
+  acceptance:{completed:true,duplicateRejected:true}
+}
+function measuredFixture(t){
+  const p=approved(t)
+  const records=[]
+  for(const level of levels){
+    const row=p.plan.plan[level][0]
+    row.measurement={condition:'fixture '+level,basis:'spec '+level,kind:'synthetic',oracle:oracles[level]}
+    records.push({id:row.id,status:'pass',observed:structuredClone(oracles[level])})
+  }
+  p.save()
+  const proof={format:'ai-se/observations/v2',origin:'reported',context:p.run('snapshot').context,
+    environment:'fixture',coverage:p.plan.coverage,records}
+  function replay(data=proof){
+    const bytes=JSON.stringify(data)
+    const evidence=digest(bytes)
+    p.write(evidence+'.json',bytes)
+    p.write('report.json',{format:data.format,origin:data.origin,evidence})
+    return p.run('verify',join(p.dir,'report.json'))
+  }
+  return {...p,proof,replay}
+}
+test('共通証跡の12区分を再判定。合成と未測定は保留',t=>{
+  const {proof,replay}=measuredFixture(t)
+  assert.equal(replay().readyForReview,false)
+  assert.equal(replay().table.filter(x=>x.verdict==='synthetic').length,12)
+  proof.records[3].observed=null
+  assert.equal(replay().table[3].verdict,'unmeasured')
+  proof.records[5].observed.commits=2
+  assert.equal(replay().table[5].verdict,'mismatch')
+  proof.records[6].observed.p95Ms=200.01
+  assert.equal(replay().table[6].verdict,'mismatch')
+  proof.records[6].observed.failureRate=1.01
+  assert.throws(()=>replay(),/観測値/)
+})
+function addCaptures(proof){
+  proof.format='ai-se/observations/v3'
+  proof.execution={id:'01234567-89ab-4def-abcd-0123456789ab',started:1,finished:2,
+    files:['lib.mjs'],commandHash:digest('synthetic runner')}
+  const samples=[
+    ['assertions',[true,true,true]],['readback',[[1],[7]]],['response',[400]],
+    ['ui',['macos',15,20,true]],['access',[true,true]],
+    ['transactions',[[true,true],[false,false]]],
+    ['timings',Array.from({length:1000},()=>[200,true])],
+    ['restore',['audit']],['assistive',['macos',15,20,true,true]],
+    ['comparison',Array(100).fill(true)],['replay',[1,1]],['workflow',[true,true]]
+  ]
+  proof.records.forEach((row,i)=>{
+    const [sensor,values]=samples[i]
+    row.capture={kind:'measured',sensor,samples:values}
+  })
+}
+test('判定器の合成入力で全行一致と一行不足を区別',t=>{
+  const {plan,save,run,replay,proof}=measuredFixture(t)
+  for(const level of levels)plan.plan[level][0].measurement.kind='measured'
+  save()
+  proof.context=run('snapshot').context
+  assert.equal(replay().readyForReview,false)
+  assert.equal(replay().counts.unsubstantiated,12)
+  addCaptures(proof)
+  assert.equal(replay().readyForReview,true)
+  assert.equal(replay().accepted,false)
+  for(const row of proof.records){
+    const copy=structuredClone(proof)
+    Object.assign(copy.records.find(r=>r.id===row.id),{observed:null,capture:null})
+    assert.equal(replay(copy).readyForReview,false)
+  }
+})
+test('ハッシュを再計算しても改名・別ID・skip・増減・自由文を拒否',t=>{
+  const {proof,replay}=measuredFixture(t)
+  for(const mutate of [a=>a[1].observed=a[0].observed,a=>a[1].id='unknown',
+    a=>a[0].status='skip',a=>a.push(a[0]),a=>a.pop(),a=>a[0].observed.secret='example']){
+    const copy=structuredClone(proof)
+    mutate(copy.records)
+    assert.throws(()=>replay(copy),/観測項目|必須試験数|未定義/)
+  }
+})
+test('Nodeの診断と直前の試験IDを照合、別IDは拒否',t=>{
+  const {dir,run,out,verify,plan,save,write}=approved(t)
+  plan.plan.unit[0].measurement={condition:'境界値の確認',basis:'SPEC-U',kind:'synthetic',oracle:{checks:1,mismatches:0}}
+  save()
+  const tests=fs.readFileSync(join(dir,plan.tests[0]),'utf8')
+  const code=tests.replace('()=>assert', 't=>{t.diagnostic(\'AISE {"id":"case_unit","observed":{"checks":1,"mismatches":0}}\');assert').replace('false))','false)})')
+  write(plan.tests[0],code)
+  run('run',out)
+  assert.equal(verify().table[0].verdict,'synthetic')
+  write(plan.tests[0],code.replace('"case_unit"','"other"'))
+  assert.throws(()=>run('run'),/観測ID/)
+})
+test('下限は任意、同値を許可し変更後に旧結果を無効化',t=>{
+  const {run,write,out,verify,plan,save}=approved(t)
+  assert.equal(run('preflight').thresholds.floor,null)
+  run('run',out)
+  write('.ai-se/coverage-floor.json',plan.coverage)
+  assert.throws(verify,/対象版/)
+  assert.deepEqual(run('preflight').thresholds.floor,plan.coverage)
+  write('.ai-se/coverage-floor.json',{...plan.coverage,lines:99})
+  assert.throws(()=>run('preflight'),/下限/)
+  plan.coverage.lines=99
+  save()
+  assert.equal(run('preflight').thresholds.plan.lines,99)
+  write('.ai-se/coverage-floor.json',null)
+  assert.throws(()=>run('preflight'),/coverage/)
+})
+test('scope は移動の両端と最新計画を検査',t=>{
+  const {dir,plan,save}=approved(t)
+  const scope=(...paths)=>invoke(['scope',dir,...paths])
+  scope('lib.mjs','check.test.mjs')
+  assert.throws(()=>scope('other','lib.mjs'),/対象外/)
+  assert.throws(()=>scope('lib.mjs','other'),/対象外/)
+  plan.controls.assets=''
+  save()
+  assert.throws(()=>scope('lib.mjs'),/未記入/)
+})
+test('計画本文だけの変更で再照合を拒否。逆戻りには管理が必要',t=>{
+  const {plan,save,out,run,verify}=approved(t)
+  run('run',out)
+  plan.controls.rollback+=' (改訂)'
+  save()
+  assert.throws(verify,/対象版/)
+})
+test('別要件に受入だけを追加しても12区分の網羅に昇格しない',t=>{
+  const {plan,save,run,replay,proof}=measuredFixture(t)
+  for(const level of levels)plan.plan[level][0].measurement.kind='measured'
+  plan.requirements.push({id:'F02',expected:'追加条件の確認'})
+  const second=structuredClone(plan.plan.acceptance[0])
+  second.measurement.condition='別要件に固有の手順'
+  plan.plan.acceptance.push({...second,id:'second',requirement:'F02'})
+  addCaptures(proof)
+  proof.records.push({...proof.records.at(-1),id:'second'})
+  save()
+  proof.context=run('snapshot').context
+  const v=replay()
+  assert.equal(v.readyForReview,false)
+  assert.deepEqual(v.duplicates,[])
+  assert.deepEqual(v.gaps,[{requirement:'F02',missing:levels.filter(l=>l!=='acceptance')}])
+})
+test('既存の証跡出力先なら試験を実行する前に止める',t=>{
+  const {dir,run,out,write,plan}=approved(t)
+  fs.mkdirSync(out)
+  fs.appendFileSync(join(dir,plan.tests[0]),"\nimport fs from 'node:fs';fs.writeFileSync('ran','1')")
+  assert.throws(()=>run('run',out),/EEXIST/)
+  assert.equal(fs.existsSync(join(dir,'ran')),false)
+})
+test('実行ごとの識別、目録の独立照合、目録改変と版の取り違え',t=>{
+  const {dir,run,out}=approved(t)
+  const a=run('run',out),b=run('run')
+  assert.notEqual(a.execution.id,b.execution.id)
+  assert.notEqual(a.evidenceHash,b.evidenceHash)
+  const report=join(out,'report.json')
+  const check=pin=>invoke(['verify',dir,report,pin])
+  assert.deepEqual(check(a.reportHash).execution,a.execution)
+  assert.throws(()=>check(b.reportHash),/目録/)
+  fs.appendFileSync(report,' ')
+  assert.throws(()=>check(a.reportHash),/目録/)
+})
+test('試験中に一度変更して同じバイト列に戻したソースと計画を拒否',t=>{
+  const {dir,run,out,plan,write}=approved(t)
+  const original=fs.readFileSync(join(dir,plan.tests[0]),'utf8')
+  for(const path of ['lib.mjs','.ai-se/quality.json','.ai-se/policies/organization.json']){
+    write(plan.tests[0],original+"\nimport fs from 'node:fs';const p='"+path+"';const b=fs.readFileSync(p);fs.appendFileSync(p,' ');fs.writeFileSync(p,b)")
+    assert.throws(()=>run('run',out),/試験中/)
+    assert.equal(fs.existsSync(out),false)
+  }
+})
+test('中断した出力と実行中の出力先競合で既存証拠を維持',t=>{
+  const {dir,plan,run,out,verify}=approved(t)
+  fs.appendFileSync(join(dir,plan.tests[0]),"\nimport fs from 'node:fs';fs.mkdirSync('proof');fs.writeFileSync('proof/keep','prior')")
+  assert.throws(()=>run('run',out),/EEXIST/)
+  assert.equal(fs.readFileSync(join(out,'keep'),'utf8'),'prior')
+  assert.throws(verify,/結果ファイル/)
+})
+test('全12区分で試料の矛盾を拒否し、合成の申告を実測に昇格しない',t=>{
+  const {plan,save,run,replay,proof}=measuredFixture(t)
+  for(const level of levels)plan.plan[level][0].measurement.kind='measured'
+  save()
+  proof.context=run('snapshot').context
+  addCaptures(proof)
+  for(const [i,row] of proof.records.entries()){
+    const copy=structuredClone(proof)
+    const target=copy.records[i]
+    target.capture.samples[0]=null
+    assert.throws(()=>replay(copy),/試料/,row.id)
+    target.capture={kind:'synthetic'}
+    const result=replay(copy)
+    assert.equal(result.readyForReview,false)
+    assert.equal(result.counts.synthetic,1)
+  }
+  proof.records[6].capture.samples[0][1]=false
+  assert.throws(()=>replay(),/試料/)
+})
+test('実行情報の測定対象不足・時刻逆転・実行種別の不一致を拒否',t=>{
+  const {proof,replay}=measuredFixture(t)
+  addCaptures(proof)
+  for(const mutate of [p=>p.execution.files=[],p=>p.execution.finished=0,
+    p=>p.execution.id='copy',p=>p.origin='node',p=>p.records[2].capture.sensor='ui']){
+    const copy=structuredClone(proof)
+    mutate(copy)
+    assert.throws(()=>replay(copy),/計測対象|時刻|実行ID|実行許可|区分/)
+  }
+})
+test('件数の逆転・試料から求めたp95との不一致を拒否',t=>{
+  const {proof,replay,plan}=measuredFixture(t)
+  for(const level of ['unit','migration']){
+    const q=structuredClone(plan)
+    q.plan[level][0].measurement.oracle.mismatches=101
+    assert.throws(()=>validate(q),/件数/)
+  }
+  addCaptures(proof)
+  proof.records[6].capture.samples=Array.from({length:1000},(_,i)=>[i<950?199:200,true])
+  assert.throws(()=>replay(),/試料/)
+  proof.records[6].observed.p95Ms=199
+  assert.equal(replay().table[6].verdict,'synthetic')
+})
+test('未作成の親子ファイル衝突と相対表記の照合',t=>{
+  const {plan,dir}=approved(t)
+  invoke(['scope',dir,'./lib.mjs','./check.test.mjs'])
+  assert.throws(()=>validate({...plan,sources:['lib','Lib/sub/other.mjs']}),/対象パス/)
+  assert.throws(()=>validate({...plan,tests:['lib.mjs/sub.mjs']}),/対象パス/)
+})
+test('明示した gate 操作は審査保留時に非ゼロで終了',t=>{
+  const {dir,run,out}=approved(t)
+  const direct=run('run',out)
+  const args=[join(base,'ai-se.mjs'),'quality','gate',dir,join(out,'report.json'),direct.reportHash]
+  const cli=spawnSync(process.execPath,args,{encoding:'utf8',timeout:5000})
+  assert.equal(cli.status,1)
+  assert.match(cli.stderr,/審査保留/)
+})
+test('判定器の整合する合成入力のみでgateの成功経路を検査',t=>{
+  const {dir,plan,save,run,proof,replay}=measuredFixture(t)
+  for(const level of levels)plan.plan[level][0].measurement.kind='measured'
+  save()
+  proof.context=run('snapshot').context
+  addCaptures(proof)
+  const {reportHash}=replay()
+  const decision=invoke(['gate',dir,join(dir,'report.json'),reportHash])
+  assert.equal(decision.pinned,true)
+  assert.equal(decision.accepted,false)
+  assert.equal(decision.origin,'reported')
+})
+test('組織許可がない時は子プロセスを起動しない',t=>{
+  const {dir,plan,save,run}=project(t)
+  save()
+  fs.appendFileSync(join(dir,plan.tests[0]),"\nimport fs from 'node:fs';fs.writeFileSync('ran','1')")
+  assert.throws(()=>run('run'),/許可/)
+  assert.equal(fs.existsSync(join(dir,'ran')),false)
+})
+test('Nodeから取得した単体試料の確認と実測計画への合成混入を検出',t=>{
+  const {dir,plan,save,run,write,out,verify}=approved(t)
+  plan.plan.unit[0].measurement={condition:'境界入力を3件確認',basis:'SPEC-BOUND',kind:'measured',oracle:{checks:3,mismatches:0}}
+  save()
+  const original=fs.readFileSync(join(dir,plan.tests[0]),'utf8')
+  const body="t=>{const samples=[!positive(-1),!positive(0),positive(1)];t.diagnostic('AISE '+JSON.stringify({id:'case_unit',observed:{checks:samples.length,mismatches:samples.filter(x=>!x).length},capture:{kind:'measured',sensor:'assertions',samples}}))}"
+  const testCode=original.replace('()=>assert.equal(positive(0),false)',body)
+  write(plan.tests[0],testCode)
+  const v=run('run',out)
+  assert.equal(v.counts.measured,1)
+  assert.equal(v.counts.unmeasured,11)
+  assert.deepEqual(verify().table,v.table)
+  assert.equal(v.readyForReview,false)
+  write(plan.tests[0],testCode.replace("kind:'measured',sensor:'assertions',samples","kind:'synthetic'"))
+  assert.equal(run('run').table[0].verdict,'synthetic')
+})
+test('不正な診断に含む自由文と試料を永続化しない',t=>{
+  const {dir,plan,save,run,write,out}=approved(t)
+  plan.plan.unit[0].measurement={condition:'境界入力の検査',basis:'SPEC-BOUND',kind:'measured',oracle:{checks:1,mismatches:0}}
+  save()
+  const source=fs.readFileSync(join(dir,plan.tests[0]),'utf8')
+  const data={id:'case_unit',observed:{checks:1,mismatches:0},capture:{kind:'measured',sensor:'assertions',samples:['PRIVATE-SENTINEL']}}
+  write(plan.tests[0],source.replace('()=>assert.equal(positive(0),false)',"t=>t.diagnostic('AISE "+JSON.stringify(data)+"')"))
+  assert.throws(()=>run('run',out),/試料/)
+  assert.equal(fs.existsSync(out),false)
+})
+test('試験IDだけ変更した実測記録の重複を保留し独立条件の共通ログは許可',t=>{
+  const {plan,save,run,proof,replay}=measuredFixture(t)
+  for(const level of levels)plan.plan[level][0].measurement.kind='measured'
+  addCaptures(proof)
+  const extra=structuredClone(plan.plan.unit[0])
+  extra.id='renamed'
+  plan.plan.unit.push(extra)
+  proof.records.push({...proof.records[0],id:extra.id})
+  save()
+  proof.context=run('snapshot').context
+  assert.equal(replay().readyForReview,false)
+  assert.deepEqual(replay().duplicates,[['case_unit','renamed']])
+  extra.measurement.condition='別の上限値を照合'
+  save()
+  proof.context=run('snapshot').context
+  assert.equal(replay().readyForReview,true)
 })

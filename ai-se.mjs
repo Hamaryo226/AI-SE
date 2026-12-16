@@ -21,7 +21,7 @@ const usage = [
   'AI-SE '+release+' | node ai-se.mjs',
   '  install|update|uninstall|rollback DIR [--products=codex,claude,copilot] [--apply]',
   '  install|update DIR --preview [--products=codex,claude,copilot] [--apply]',
-  '  quality init DIR [--apply] | quality preflight|snapshot|run DIR | quality verify DIR REPORT.json',
+  '  quality init DIR [--apply] | quality preflight|snapshot DIR | quality scope DIR PATH... | quality run DIR [NEW_DIR] | quality verify|gate DIR REPORT.json [SHA256]',
   '  fleet FILE [--apply]   (version, operation, targets[{dir,products}])',
   '  doctor DIR [--codex]',
   '  identity DIR [PUBLIC.pem]',
