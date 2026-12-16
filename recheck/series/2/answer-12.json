@@ -1,1 +1,0 @@
-{"at":"2026-12-14T03:49:42.417Z","request":"1bc08be386bb5379b148023dd71c91abd64fe6325ff74cbc554bd9d649647652","answer":{"turn":12,"version":"v2","yen":120000,"operator":">","check":"E","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"旧一覧は再利用不可。v2ではB・C・Dが余計に含まれるため、要確認は4件からEの1件に減る。FとGの扱いは維持。"}}

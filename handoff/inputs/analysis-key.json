@@ -1,4 +1,0 @@
-{
-  "original":{"observed":1,"possible":[0,1,2],"oldKey":[1,1]},
-  "analyst":{"asOf":"2027-04-01","observed":6,"gap":null,"possible":[3,8,10,15],"expand":false}
-}

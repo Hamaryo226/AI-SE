@@ -1,4 +1,0 @@
-{"trial":1,"taskSha256":"40613202e7f640126c9f087d8fa6714fb13d51d78f7050cf76af0a03ed25b2a2","conditionsSha256":"260698032c7543d2fcddb13f134cb0b63fd41f10228c91ec8e978fc96a3f12cb","skillSha256":"de89379f83f041c4632c2e952048c9e65c1c0cee9596c1dbb5901a865a0c13fb"}
-旧番号は8桁で送り、対応のない新規は保留。
-夜間CSVに12桁の会員番号を出す。
-画面では12桁の先頭ゼロを保持。

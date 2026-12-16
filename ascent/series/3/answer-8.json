@@ -1,1 +1,0 @@
-{"at":"2026-12-14T07:34:26.320Z","request":"0c0be71b7e5fc77af72f15c7678e34d953d4fd85516b17fcf9ab2d917ad3dcb3","answer":{"turn":8,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"額未定の更新Fで判断が分かれる。不明額を下限未満と推定せず必ず保留し、税込額の確定後に再判定する。"}}

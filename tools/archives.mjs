@@ -1,5 +1,5 @@
 // Optional offline upgrade test against the previously inspected preview archives.
-import {mkdirSync,writeFileSync,readFileSync} from 'node:fs'
+import {existsSync,mkdirSync,writeFileSync,readFileSync} from 'node:fs'
 import {join,dirname} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import assert from 'node:assert/strict'
@@ -26,7 +26,9 @@ function save(file,data){
 }
 export async function legacy(version,folder,temp){
   assert.ok(Object.hasOwn(archives,version))
-  const bytes=readFileSync(join(folder,'AI-SE-'+version+'-preview.zip'))
+  const name='AI-SE-'+version+'-preview.zip'
+  const flat=join(folder,name)
+  const bytes=readFileSync(existsSync(flat)?flat:join(folder,'releases','legacy',name))
   assert.equal(digest(bytes),archives[version],'検証対象外のZIP')
   const files=unpack(bytes)
   const index=JSON.parse(files.get('evidence/local.json'))

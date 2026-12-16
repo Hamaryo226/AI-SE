@@ -2,3 +2,9 @@
 .ai-se/state/
 .ai-se/local/
 node_modules/
+
+# Local builds and dated harness rehearsals
+/AI-SE-*.zip
+/AI-SE-*.zip.sha256
+/work/*-harness/
+/work/*-harness.tar.gz

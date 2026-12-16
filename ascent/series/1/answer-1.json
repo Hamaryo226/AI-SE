@@ -1,1 +1,0 @@
-{"at":"2026-12-14T07:33:45.888Z","request":"12a63c445cfe4ccd7bdd011c50f5232bdfd90ea3632f0b68bfd8e11c9b63afc4","answer":{"turn":1,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"法人の契約更新を案件ごとに審査し、税込10万円以上は要確認、額未定は保留、解約は対象外とする。"}}

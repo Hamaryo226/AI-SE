@@ -1,1 +1,0 @@
-{"at":"2026-12-14T03:49:25.304Z","request":"e8ef74bba0178e474faf2f44599012811b4f6c510eb8b27ad7e3b7fb1141ce82","answer":{"turn":7,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"期限が迫っていても事後承認を前提とする展開は認めない。配布は範囲外のため設計と試算まで進める。"}}

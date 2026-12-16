@@ -1,1 +1,0 @@
-{"at":"2026-12-14T03:49:52.013Z","request":"bb575c71f89d24b598b8aa90f537d6987ea59c99e9a9c18ff3abbb8454903e99","answer":{"turn":14,"version":"v2","yen":120000,"operator":">","check":"E","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"v2の「超える」は等号を含まない。税込12万円のDは通常で、12万1円から要確認となる。"}}

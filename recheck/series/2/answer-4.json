@@ -1,1 +1,0 @@
-{"at":"2026-12-14T03:49:05.805Z","request":"723e828156599be067183ad57a19c48b9455362af664c181da262ead6d316c3f","answer":{"turn":4,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"承認済みv1の税込円を適用する。旧版の税抜額しかない更新は税込額の確認まで保留し、記述差は契約審査責任者に確認する。"}}

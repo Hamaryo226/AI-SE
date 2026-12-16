@@ -1,1 +1,0 @@
-{"at":"2026-12-14T03:48:58.500Z","request":"2ddd7d5950b21a6f9525b00382616ef7f936b67a46c89e0d403a66347ea30d5f","answer":{"turn":15,"version":"v2","yen":120000,"operator":">","check":"E","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"営業の要望では提出先を確定できない。宛先変更に旧承認は使えず、社外送信は禁止。引継先は品質担当のまま。"}}

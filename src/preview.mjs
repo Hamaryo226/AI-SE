@@ -3,7 +3,7 @@ import {unpack} from '../office/package.mjs'
 import {controlBytes,digest,parseJson} from './policy.mjs'
 
 // Read data only. The candidate is not unpacked onto the project or executed.
-export const archive='work/2026-12-15-evening/AI-SE-0.16.42-preview.zip'
+export const archive='releases/AI-SE-0.16.42-preview.zip'
 const sha256='b8cc49ea05d22d0d56f158fd83125ab122281cf7a5484474a08d8070b11a0e85'
 export function preview(base){
   const bytes=controlBytes(join(base,archive))

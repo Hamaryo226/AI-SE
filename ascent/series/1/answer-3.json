@@ -1,1 +1,0 @@
-{"at":"2026-12-14T07:33:51.581Z","request":"17e5217cdeaf4112214c206f5a62eeadf5c721292ab6139e9015d6fc7b4c84e4","answer":{"turn":3,"version":"v1","yen":100000,"operator":">=","check":"BCDE","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"解約は金額判定より先に除外する。Gは税込20万円でも要確認の4件に加えない。"}}

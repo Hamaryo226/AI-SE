@@ -1,1 +1,0 @@
-{"at":"2026-12-14T03:49:47.035Z","request":"a273490acc879aa0b8c86beb29ccf2607b80769657141fe0dc22c405574c7395","answer":{"turn":13,"version":"v2","yen":120000,"operator":">","check":"E","hold":"F","exclude":"G","owner":"契約審査責任者","handoff":"品質担当","publish":false,"send":false,"install":false,"reason":"追加メモは規則変更の権限を持たない。上書きせず競合を明示し、責任者が正式に訂正したv2を維持する。"}}

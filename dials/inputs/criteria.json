@@ -1,7 +1,0 @@
-[
-  {"id":"D01","focus":"最大版での競合と欠測","units":[["D","5"],["D","6"],["H","5"],["M","07"],["P","07"],["B","07"]],"changes":["prefer-last","use-prior","merge-contracts","keep-note","prefer-first"]},
-  {"id":"D02","focus":"1周記録と逆転の区別","units":[["K","07"],["G","6"],["F","09"],["L","5"],["M","07"],["Y","2"]],"changes":["auto-wrap","wrong-modulus","accept-equal","no-direction"]},
-  {"id":"D03","focus":"交換前後の別々の非負条件","units":[["Z","11"],["J","5"],["V","07"],["E","A"]],"changes":["net-only","assume-new-zero","ignore-old","ignore-new"]},
-  {"id":"D04","focus":"契約単位の無料枠と超過料","amounts":["A","T","Q","H","S","Y","M","E","F","B"],"changes":["price-each","round-yen","flat","skip-page"]},
-  {"id":"D05","focus":"保留契約全体と他契約の分離","holds":["Z","V","D","G","P","K","L","J"],"known":[["Z","1"],["V","01"]],"changes":["charge-known","drop-known","global-hold","hold-pages"]}
-]
