@@ -6,12 +6,13 @@ import {once} from 'node:events'
 import {join} from 'node:path'
 import {tmpdir} from 'node:os'
 import assert from 'node:assert/strict'
-import {deploy,release,base} from '../src/distribution.mjs'
+import {deploy,release,base,standalone} from '../src/distribution.mjs'
 import {inspectSkill} from '../src/skill-review.mjs'
 import {inspectCodex} from '../src/codex.mjs'
 import {lifecycle,observeRoles} from './codex-lifecycle.mjs'
-const stages=process.argv[2]==='lifecycle'
-assert.ok(process.argv.length===2||stages&&process.argv.length===4)
+const portable=process.argv[2]==='standalone'
+const stages=process.argv[2]==='lifecycle'||portable
+assert.ok(process.argv.length===2||stages&&process.argv.length===(portable?3:4))
 async function sendLocal(request){
   const start=performance.now()
   const child=spawn('codex',['exec','--json','--ephemeral','--skip-git-repo-check','--sandbox','read-only','--model','gpt-5.4',request],
@@ -69,7 +70,24 @@ try{
     'base_url = "http://127.0.0.1:'+server.address().port+'/v1"','wire_api = "responses"','requires_openai_auth = false',
     'request_max_retries = 0','stream_max_retries = 0','[projects.'+JSON.stringify(root)+']','trust_level = "trusted"'
   ].join('\n'))
-  if(stages){
+  if(portable){
+    titles=Object.fromEntries(fs.readdirSync(join(base,'skills')).sort().map(name=>
+      [name,fs.readFileSync(join(base,'skills',name,'SKILL.md'),'utf8').match(/^# .+$/m)[0]]))
+    for(const selection of [['--agents=ai-se-reviewer'],['--skills=ai-se-impact'],[]]){
+      await standalone([root,'--product=codex',...selection,'--apply'])
+      const report=await inspectCodex(root,env)
+      assert.equal(report.skillErrors+report.hookErrors+report.hooks.length,0)
+      if(!selection.length)assert.ok(report.complete)
+      else assert.deepEqual(report.skills,selection[0].startsWith('--skills')?['ai-se-impact']:[])
+      current={selection,skills:report.skills,calls:0}
+      await sendLocal(report.skills.map(name=>'$'+name).join(' ')+' 架空の確認。操作や通信は行わずに終了。')
+      assert.deepEqual(current.loaded,report.skills)
+      assert.equal(current.exposure.paired,selection.length?1:24)
+      if(selection.length)assert.deepEqual(current.exposure.roleNames,['ai_se_reviewer'])
+      result.trials.push(current)
+      current=null
+    }
+  }else if(stages){
     titles={}
     result.lifecycle=await lifecycle(temp,root,env,process.argv[3],async()=>{
       current={calls:0}

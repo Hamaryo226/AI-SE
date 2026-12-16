@@ -14,6 +14,22 @@ const stages={
   release:'検証後の差分と未実施項目を確認する。人間による受入と提供可否の判断を別に記録する。',
   handover:'計画、版の指紋、再現手順、未確認条件、復旧手順と次の担当者を渡す。'
 }
+// Keep the domain checks without asking an unmanaged project to run the harness.
+export function standaloneGuide(path,body){
+  if(typeof body!=='string')throw Error('配布本文がありません '+path)
+  const stage=/^skills\/ai-se-([a-z-]+)\/SKILL\.md$/.exec(path)?.[1]
+  if(!stage&&!path.startsWith('roles/'))return body
+  if(stage==='skill-factory'){
+    const line=/^- AI-SE本体.*\(references\/commands\.md\).*$/m
+    if(!line.test(body))throw Error('スキル作成手順の単体版を確認してください')
+    body=body.replace(line,'- 候補のフォルダーと試験入力を別々に作る。評価手順に沿って条件ごとに発動と成果を集計し、未観測の項目を明記する。')
+      .replace('、AI-SE配布分は ai-se- から始める','、配布先の命名規約を守る')
+  }
+  const check=Object.hasOwn(stages,stage)?stages[stage]+'\n\n':''
+  return body.trimEnd()+'\n\n## 単体での進め方\n\n'+check+
+    '対象案件の指示と権限を守り、依頼内容、手元の資料、利用可能な試験手段から始める。'+
+    '他のスキルや担当者がいなくても、許可された範囲の成果、根拠、未確認事項と次の判断を依頼者に返す。独立確認や人間の承認を代行しない。\n'
+}
 export function guide(path,body){
   const stage=/^skills\/ai-se-([a-z-]+)\/SKILL\.md$/.exec(path)?.[1]
   if(!Object.hasOwn(stages,stage)&&!path.startsWith('roles/'))return body

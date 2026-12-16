@@ -5,6 +5,17 @@
 **開発ハーネス v1 ｜ 計画 v1・観測 v3 ｜ 正式受入前**
 日本語の[スキル15本](skills/)、[専門役割24種](roles/)、操作前後のHook、導入・診断・復旧CLIを収録。Node.js 24の標準機能で動作する。実行済みの範囲は[実行台帳](docs/worklog.md)を参照。
 
+## スキル・エージェントを単体で使う
+
+別の案件で使うものだけを選べる。次の例では既存の案件に影響調査スキルとレビュー担当を置く。まず `--apply` を外して配置予定を確認できる。
+
+```sh
+node ai-se.mjs standalone ../sample --product=codex --skills=ai-se-impact --agents=ai-se-reviewer --apply
+node ai-se.mjs standalone AI-SE-standalone.zip --apply
+```
+
+2行目は持ち出し用の全件ZIPを新規作成する独立したコマンド。展開後は [単体版の使い方](docs/standalone.md) に従い、スキル1フォルダーまたは製品別の役割1ファイルから使える。AI-SE本体、品質計画、Hookの導入は不要。既存の管理案件には次の手順を使う。
+
 ## 開発ハーネス v1
 
 [導入と試験判定](docs/harness.md) ｜ [品質計画の記入例](examples/quality.json)

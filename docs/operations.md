@@ -2,6 +2,8 @@
 
 [README](../README.md) ｜ [製品別の検証](verification.md) ｜ [結果](worklog.md)
 
+スキルやエージェントだけを別の案件に置く場合は [単体版の使い方](standalone.md) を参照。以下はハーネスで管理する案件向けの手順。
+
 中断時は[要約の作成と再開](continuity.md)で、作業ファイル、未反映差分、試験と禁止範囲を照合する。
 
 案件を切り替えるときは[案件分離](project-isolation.md)を確認する。操作前には[送信](transfer-check.md)と[依存導入](install-check.md)の対象別照合を使う。[Hookの対応範囲と代替制御](hook-coverage.md)を確認し、事後警告を実行前の停止と区別する。

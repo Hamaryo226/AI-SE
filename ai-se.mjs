@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { readFileSync,writeFileSync } from 'node:fs'
-import { deploy, deployPreview, doctor, fleet, release } from './src/distribution.mjs'
+import { deploy, deployPreview, doctor, fleet, release, standalone } from './src/distribution.mjs'
 import { read,digest } from './src/policy.mjs'
 import { checkRequest,keyFingerprint,policyIdentity } from './src/approval.mjs'
 import { createCandidate, score } from './src/factory.mjs'
@@ -19,6 +19,8 @@ import { checkpoint,resume } from './src/continuity.mjs'
 import {invoke as quality} from './src/harness.mjs'
 const usage = [
   'AI-SE '+release+' | node ai-se.mjs',
+  '  standalone NEW.zip [--apply]',
+  '  standalone DIR --product=codex|claude|copilot [--skills=ID,...] [--agents=ID,...] [--apply]',
   '  install|update|uninstall|rollback DIR [--products=codex,claude,copilot] [--apply]',
   '  install|update DIR --preview [--products=codex,claude,copilot] [--apply]',
   '  quality init DIR [--apply] | quality preflight|snapshot DIR | quality scope DIR PATH... | quality run DIR [NEW_DIR] | quality verify|gate DIR REPORT.json [SHA256]',
@@ -46,6 +48,7 @@ const usage = [
 ].join('\n')
 async function main([cmd,...args]) {
   if(!cmd||cmd==='--help')return usage
+  if(cmd==='standalone')return standalone(args)
   if(cmd==='quality')return quality(args)
   const apply=args.includes('--apply')
   const selected=args.find(a=>a.startsWith('--products='))

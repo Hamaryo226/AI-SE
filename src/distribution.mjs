@@ -1,4 +1,5 @@
-import {guide} from './guidance.mjs'
+import {guide,standaloneGuide} from './guidance.mjs'
+import {platforms,suffix,installStandalone} from './standalone.mjs'
 import fs from 'node:fs'
 import { join, dirname, resolve, relative, isAbsolute, sep } from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
@@ -7,11 +8,6 @@ import {parseJson, digest, loadPolicy } from './policy.mjs'
 
 export const base=resolve(import.meta.dirname,'..')
 export const release='0.15.0'
-const platforms={
-  codex: ['.agents/skills','.codex/agents','.codex/hooks.json'],
-  claude:['.claude/skills','.claude/agents','.claude/settings.json'],
-  copilot:['.github/skills','.github/agents','.github/hooks/ai-se.json']
-}
 export const products=Object.keys(platforms)
 const meta='.ai-se/state/'
 const manifest=meta+'release.json'
@@ -29,7 +25,6 @@ function validate(targets) {
       targets.some(t=>!products.includes(t))) throw Error('製品名は '+products.join(','))
 }
 const ownsSkills=(t,targets)=>t!=='copilot'||targets.length===1
-const suffix=t=>t==='copilot'?'.agent.md':t==='codex'?'.toml':'.md'
 function allowed(k,targets) {
   return runtime.includes(k)||targets.some(t=>{
     const [skills,agents,hooks]=platforms[t]
@@ -106,7 +101,7 @@ function addHooks(t,original,legacyNumbers=false) {
   }
   return json(config)
 }
-function bundle(targets,original,candidate) {
+function catalog(candidate) {
   const source=key=>candidate?candidate.files.get(key):get(base,key)
   // Only copy reviewed entries. The source checkout can also contain local settings and drafts.
   const list=candidate?[...candidate.files.keys()]:parseJson(get(base,'tools/sources.json'))
@@ -116,6 +111,35 @@ function bundle(targets,original,candidate) {
   const roles=list.filter(k=>k.startsWith('roles/'))
   if(!roles.length||!skills.length||skills.some(k=>!skills.includes(k.split('/').slice(0,2).join('/')+'/SKILL.md')))
     throw Error('配布項目不足')
+  if(roles.some(k=>!/^roles\/ai-se-[a-z0-9-]+\.md$/.test(k)))throw Error('役割ファイル名不正')
+  return {source,skills,roles}
+}
+export async function standalone(args){
+  const {source,skills,roles}=catalog()
+  const files=new Map()
+  for(const key of skills){
+    if(!allowed('.agents/'+key,['codex']))throw Error('配布項目不正 '+key)
+    if(key!=='skills/ai-se-skill-factory/references/commands.md')
+      files.set(key,Buffer.from(standaloneGuide(key,source(key))))
+  }
+  for(const key of roles){
+    const id=key.slice(6,-3), body=standaloneGuide(key,source(key))
+    for(const t of products)files.set('agents/'+t+'/'+id+suffix(t),Buffer.from(agent(t,id,body)))
+  }
+  if(!args[0]?.endsWith('.zip'))return installStandalone(args,files)
+  const [output,apply,...rest]=args
+  if(rest.length||(apply!==undefined&&apply!=='--apply')||output.startsWith('-'))throw Error('standalone NEW.zip [--apply]')
+  if(fs.lstatSync(output,{throwIfNoEntry:false}))throw Error('出力先が既にあります')
+  const {pack}=await import('../office/package.mjs')
+  files.set('manifest.json',Buffer.from(json(Object.fromEntries([...files].map(([k,v])=>[k,digest(v)])))))
+  files.set('install.mjs',Buffer.from(get(base,'src/standalone.mjs')))
+  files.set('README.md',Buffer.from(get(base,'docs/standalone.md')))
+  const bytes=pack(files)
+  if(apply)fs.writeFileSync(output,bytes,{flag:'wx'})
+  return {output,apply:!!apply,sha256:digest(bytes),files:files.size}
+}
+function bundle(targets,original,candidate) {
+  const {source,skills,roles}=catalog(candidate)
   const out={}
   for(const k of runtime){
     const key=runtimeSource(k)
@@ -126,7 +150,6 @@ function bundle(targets,original,candidate) {
     // VS Code also discovers .agents/skills and .claude/skills.
     if(ownsSkills(t,targets))for(const key of skills)out[folder+key.slice(6)]=guide(key,source(key))
     for(const key of roles) {
-      if(!/^roles\/ai-se-[a-z0-9-]+\.md$/.test(key))throw Error('役割ファイル名不正')
       const id=key.slice(6,-3)
       out[agents+'/'+id+suffix(t)]=agent(t,id,guide(key,source(key)))
     }
